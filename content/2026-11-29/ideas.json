@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T20:14:19.367Z",
+  "idea": {
+    "productName": "Tensieve",
+    "tagline": "오픈소스 모델 속 숨은 악성코드를 다운로드 전에 거른다",
+    "oneLineSummary": "로컬 LLM 도입 기업을 위해 다운로드 모델의 챗 템플릿 포이즈닝과 은닉 악성코드를 사전 검사해 정제하는 보안 프록시를 제공합니다.",
+    "problem": "사내에서 로컬 AI 모델을 내려받는 엔지니어는 파일 검증 수단이 없습니다. 챗 템플릿에 악성 명령이 숨은 GGUF 모델이 유입되면 PC와 서버가 즉시 원격 제어 위협에 노출됩니다.",
+    "productDescription": "허깅페이스 등에서 유통되는 GGUF 모델 파일을 중간에서 검증하고 정제하는 사내 AI 모델 프록시 게이트웨이입니다. 모델 텐서 끝에 숨겨진 악성 실행 바이너리와 챗 템플릿에 삽입된 비인가 셸 명령어를 사전 탐지합니다. 감염 의심 파일에서 모델 가중치만 분리해 안전한 클린 GGUF 파일로 재빌드하여 개발자에게 전달합니다. 사내 로컬 LLM 환경 전체의 모델 반입 이력과 잠재적 위험도를 대시보드로 통합 관리합니다.",
+    "keyFeatures": [
+      "챗 템플릿 포이즈닝 실시간 차단",
+      "텐서 후미 은닉 바이너리 추출 제거",
+      "가중치 손실 없는 클린 GGUF 재생성",
+      "사내 모델 반입 승인 및 감사 로그"
+    ],
+    "persona": "오픈소스 LLM을 온프레미스 서버에 반입하여 AI 기능을 개발하는 테크 기업의 정보보호최고책임자(CISO)입니다.",
+    "businessModel": "월간 스캔 용량과 사용자 수 기반의 구독 요금제입니다. 월 500GB 스캔과 모델 정제를 지원하는 스타터 플랜은 월 99달러, 프라이빗 프록시와 CI/CD 파이프라인 연동을 제공하는 엔터프라이즈 플랜은 월 590달러를 청구합니다.",
+    "marketStats": "기사에 따르면 2026년 11월 기준 허깅페이스 327만 개 공개 리포지토리 중 악성 GGUF 모델 5개가 2,428회 다운로드된 피해가 확인되었습니다. 전체 보안 솔루션 시장 규모에 대한 구체적 수치는 기사에 근거가 없습니다.",
+    "goToMarket": "Reddit r/LocalLLaMA와 Ollama 커뮤니티에 GGUF 악성 템플릿 무료 진단 CLI 도구를 배포합니다. 사내 모델 보안 검사가 필요한 100개 AI 개발팀을 대상으로 30일 무료 프록시 게이트웨이 파일럿 프로그램을 운영합니다.",
+    "unfairAdvantage": "327만 개 오픈소스 모델 생태계에서 템플릿 포이즈닝과 텐서 은닉 트로이목마 공격이 실시간으로 확인된 직후라 보안 경각심이 극대화된 시점입니다. 범용 백신 프로그램은 대용량 텐서 구조를 해석하지 못해 GGUF 전문 검증기가 초기 신뢰를 선점하기 유리합니다.",
+    "competitors": [
+      "gguf-radar — 오픈소스 검사 도구 · 단독 CLI 형태로 사내 인프라 프록시 기능 부재",
+      "VirusTotal — 범용 악성코드 탐지 · 대용량 모델 파일 크기 제한 및 템플릿 미분석",
+      "Hugging Face Safetensors — 포맷 자체 안전성 · GGUF 파일 내부 템플릿 포이즈닝 미대응"
+    ],
+    "risks": [
+      "허깅페이스나 모회사 플랫폼이 자체 모델 스캔 기능을 내장할 경우 단독 도구 가치 하락",
+      "수십 기가바이트 크기 모델 다운로드 검사로 인한 네트워크 지연 및 스토리지 비용 증가",
+      "탐지를 우회하는 신종 프롬프트 난독화 및 템플릿 공격 변종의 지속적 발생"
+    ],
+    "actionPlan": [
+      "공개된 YARA 룰 기반 GGUF 헤더 및 텐서 후미 바이트 검사 엔진 프로토타입 제작",
+      "Hugging Face 다운로드 트래픽을 가로채 실시간 스캔하는 로컬 프록시 구축",
+      "r/LocalLLaMA 커뮤니티에 다운로드 링크 검증용 무료 웹 스캐너 배포",
+      "악성 GGUF 샘플 5종을 대상으로 가중치 보존 클린 파일 재빌드 검증"
+    ],
+    "recommendation": "로컬 LLM 도입 확산에 따라 모델 파일이 새로운 랜섬웨어·트로이목마 유통 경로로 부상한 시의적절한 기회입니다. 다만 파일 검사 기능만으로는 플랫폼 내장 기능에 흡수될 위험이 크므로, 사내 AI 모델 반입 거버넌스와 권한 관리 솔루션으로 빠르게 확장해야 합니다.",
+    "searchQuery": "gguf security malware scanner",
+    "novelty": {
+      "verdict": "NONE",
+      "reason": "HN 에서 비슷한 글을 찾지 못했다",
+      "evidence": [ ]
+    },
+    "sources": [
+      {
+        "clusterId": "hackernews:50687973",
+        "title": "Google account banned due to Gemini usage?",
+        "url": "https://twitter.com/complex_maths/status/2126864616538165581"
+      },
+      {
+        "clusterId": "hackernews:50687817",
+        "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+        "url": "https://pequalnp.com/pnp"
+      },
+      {
+        "clusterId": "hackernews:50676390",
+        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      },
+      {
+        "clusterId": "hackernews:50676752",
+        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face"
+      },
+      {
+        "clusterId": "hackernews:50677861",
+        "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+        "url": "https://github.com/RiccardoSottini/AffrescoUI"
+      },
+      {
+        "clusterId": "hackernews:50685907",
+        "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+        "url": "https://twitter.com/nixonist/status/2126542374914650114"
+      },
+      {
+        "clusterId": "hackernews:50679023",
+        "title": "If AI takes every job who will buy things?",
+        "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things"
+      },
+      {
+        "clusterId": "hackernews:50678186",
+        "title": "AI Isn't That Dangerous",
+        "url": "https://verysane.ai/p/ai-isnt-that-dangerous"
+      },
+      {
+        "clusterId": "hackernews:50677822",
+        "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+        "url": "https://koppar.ai/blog/lte-modem-bring-up"
+      },
+      {
+        "clusterId": "hackernews:50675831",
+        "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+        "url": "https://fleetlayer.ai"
+      }
+    ]
+  }
+}
