@@ -1,0 +1,678 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-29T01:42:20.378Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "google-deepmind",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 3,
+      "filtered": 0
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 1,
+      "filtered": 1
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 3
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 26,
+      "filtered": 32
+    }
+  ],
+  "clusters": [
+    {
+      "id": "hackernews:50676390",
+      "representativeId": "hackernews:50676390",
+      "items": [
+        {
+          "id": "hackernews:50676390",
+          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "source": "hackernews",
+          "publishedAt": "2026-11-28T10:37:40.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 916,
+            "comments": 350,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50676390"
+          }
+        }
+      ],
+      "score": 5.0393255165905115,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.8393255165905116,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50676752",
+      "representativeId": "hackernews:50676752",
+      "items": [
+        {
+          "id": "hackernews:50676752",
+          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+          "source": "hackernews",
+          "publishedAt": "2026-11-28T11:57:04.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 260,
+            "comments": 85,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50676752"
+          }
+        }
+      ],
+      "score": 4.713336193461162,
+      "breakdown": {
+        "hnPoints": 1.7902116739716307,
+        "hnComments": 0.8399191397584053,
+        "mentions": 0.0,
+        "recency": 0.8832053797311261,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50673521",
+      "representativeId": "hackernews:50673521",
+      "items": [
+        {
+          "id": "hackernews:50673521",
+          "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+          "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+          "source": "hackernews",
+          "publishedAt": "2026-11-28T01:32:56.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 220,
+            "comments": 179,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50673521"
+          }
+        }
+      ],
+      "score": 4.507576381833644,
+      "breakdown": {
+        "hnPoints": 1.736691247198601,
+        "hnComments": 0.9791925866828481,
+        "mentions": 0.0,
+        "recency": 0.5916925479521951,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50677861",
+      "representativeId": "hackernews:50677861",
+      "items": [
+        {
+          "id": "hackernews:50677861",
+          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "url": "https://github.com/RiccardoSottini/AffrescoUI",
+          "source": "hackernews",
+          "publishedAt": "2026-11-28T14:09:39.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 103,
+            "comments": 79,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50677861"
+          }
+        }
+      ],
+      "score": 4.482120405740421,
+      "breakdown": {
+        "hnPoints": 1.4941885728712574,
+        "hnComments": 0.8262822354443189,
+        "mentions": 0.0,
+        "recency": 0.9616495974248449,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50679023",
+      "representativeId": "hackernews:50679023",
+      "items": [
+        {
+          "id": "hackernews:50679023",
+          "title": "If AI takes every job who will buy things?",
+          "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+          "source": "hackernews",
+          "publishedAt": "2026-11-28T16:09:11.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 52,
+            "comments": 166,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50679023"
+          }
+        }
+      ],
+      "score": 4.480703563994874,
+      "breakdown": {
+        "hnPoints": 1.2773181536656355,
+        "hnComments": 0.9650574313838309,
+        "mentions": 0.0,
+        "recency": 1.0383279789454078,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50669561",
+      "representativeId": "hackernews:50669561",
+      "items": [
+        {
+          "id": "hackernews:50669561",
+          "title": "I'm Scared of AI",
+          "url": "https://thesoapbox.email/archive/3",
+          "source": "hackernews",
+          "publishedAt": "2026-11-27T17:45:31.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 219,
+            "comments": 255,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50669561"
+          }
+        }
+      ],
+      "score": 4.373573471773381,
+      "breakdown": {
+        "hnPoints": 1.7352322018315154,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.43834126994186495,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50678186",
+      "representativeId": "hackernews:50678186",
+      "items": [
+        {
+          "id": "hackernews:50678186",
+          "title": "AI Isn't That Dangerous",
+          "url": "https://verysane.ai/p/ai-isnt-that-dangerous",
+          "source": "hackernews",
+          "publishedAt": "2026-11-28T14:42:41.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 59,
+            "comments": 71,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50678186"
+          }
+        }
+      ],
+      "score": 4.305898603894312,
+      "breakdown": {
+        "hnPoints": 1.3172282417918013,
+        "hnComments": 0.8064152812554853,
+        "mentions": 0.0,
+        "recency": 0.9822550808470256,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50677822",
+      "representativeId": "hackernews:50677822",
+      "items": [
+        {
+          "id": "hackernews:50677822",
+          "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+          "url": "https://koppar.ai/blog/lte-modem-bring-up",
+          "source": "hackernews",
+          "publishedAt": "2026-11-28T14:06:19.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 47,
+            "comments": 36,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50677822"
+          }
+        }
+      ],
+      "score": 4.085913921749255,
+      "breakdown": {
+        "hnPoints": 1.2454387323116143,
+        "hnComments": 0.6808806914263887,
+        "mentions": 0.0,
+        "recency": 0.9595944980112521,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50671275",
+      "representativeId": "hackernews:50671275",
+      "items": [
+        {
+          "id": "hackernews:50671275",
+          "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
+          "url": "https://github.com/skeeto/prospero",
+          "source": "hackernews",
+          "publishedAt": "2026-11-27T20:23:14.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 86,
+            "comments": 37,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50671275"
+          }
+        }
+      ],
+      "score": 3.8077114492834925,
+      "breakdown": {
+        "hnPoints": 1.4367672797783455,
+        "hnComments": 0.6859093004814019,
+        "mentions": 0.0,
+        "recency": 0.48503486902374515,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50675831",
+      "representativeId": "hackernews:50675831",
+      "items": [
+        {
+          "id": "hackernews:50675831",
+          "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+          "url": "https://fleetlayer.ai",
+          "source": "hackernews",
+          "publishedAt": "2026-11-28T08:37:09.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 31,
+            "comments": 21,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50675831"
+          }
+        }
+      ],
+      "score": 3.6746976577689194,
+      "breakdown": {
+        "hnPoints": 1.1149929226479118,
+        "hnComments": 0.5828521095705937,
+        "mentions": 0.0,
+        "recency": 0.7768526255504138,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50674489",
+      "representativeId": "hackernews:50674489",
+      "items": [
+        {
+          "id": "hackernews:50674489",
+          "title": "Claude silently added rules to ignore users skintone preferences in our app",
+          "url": "https://twitter.com/jakozloski/status/2126281598517576049",
+          "source": "hackernews",
+          "publishedAt": "2026-11-28T03:55:15.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 39,
+            "comments": 18,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50674489"
+          }
+        }
+      ],
+      "score": 3.5902731512733403,
+      "breakdown": {
+        "hnPoints": 1.1867824321280986,
+        "hnComments": 0.5552083144780106,
+        "mentions": 0.0,
+        "recency": 0.6482824046672311,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50673018",
+      "representativeId": "hackernews:50673018",
+      "items": [
+        {
+          "id": "hackernews:50673018",
+          "title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
+          "url": "https://tesseracted.com/experiments-llm-os",
+          "source": "hackernews",
+          "publishedAt": "2026-11-28T00:16:59.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 36,
+            "comments": 13,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50673018"
+          }
+        }
+      ],
+      "score": 3.422867970140147,
+      "breakdown": {
+        "hnPoints": 1.1617007267081247,
+        "hnComments": 0.4976250423777937,
+        "mentions": 0.0,
+        "recency": 0.5635422010542281,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50667744",
+      "representativeId": "hackernews:50667744",
+      "items": [
+        {
+          "id": "hackernews:50667744",
+          "title": "GPT 6.2 Astra solves a historical mystery",
+          "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+          "source": "hackernews",
+          "publishedAt": "2026-11-27T15:03:17.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 167,
+            "comments": 1,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50667744"
+          }
+        }
+      ],
+      "score": 3.3741734233071905,
+      "breakdown": {
+        "hnPoints": 1.6484763216730338,
+        "hnComments": 0.13070098600339122,
+        "mentions": 0.0,
+        "recency": 0.3949961156307652,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50675069",
+      "representativeId": "hackernews:50675069",
+      "items": [
+        {
+          "id": "hackernews:50675069",
+          "title": "Google adding official Google AI plan support to Pi coding agent",
+          "url": "https://github.com/earendil-works/pi/pull/12614",
+          "source": "hackernews",
+          "publishedAt": "2026-11-28T05:42:49.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 30,
+            "comments": 6,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50675069"
+          }
+        }
+      ],
+      "score": 3.3663214881584897,
+      "breakdown": {
+        "hnPoints": 1.1047787646979528,
+        "hnComments": 0.3669240563744024,
+        "mentions": 0.0,
+        "recency": 0.6946186670861346,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50670088",
+      "representativeId": "hackernews:50670088",
+      "items": [
+        {
+          "id": "hackernews:50670088",
+          "title": "Euclidean geometry in the asymptotic spectrum of tensors [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
+          "source": "hackernews",
+          "publishedAt": "2026-11-27T18:28:29.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 43,
+            "comments": 8,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50670088"
+          }
+        }
+      ],
+      "score": 3.282355083158021,
+      "breakdown": {
+        "hnPoints": 1.217445523292164,
+        "hnComments": 0.41431232324531164,
+        "mentions": 0.0,
+        "recency": 0.45059723662054524,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50671559",
+      "representativeId": "hackernews:50671559",
+      "items": [
+        {
+          "id": "hackernews:50671559",
+          "title": "Banks look to dump AI debt",
+          "url": "https://semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
+          "source": "hackernews",
+          "publishedAt": "2026-11-27T20:56:17.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 38,
+            "comments": 6,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50671559"
+          }
+        }
+      ],
+      "score": 3.240994390192711,
+      "breakdown": {
+        "hnPoints": 1.1786372134757952,
+        "hnComments": 0.3669240563744024,
+        "mentions": 0.0,
+        "recency": 0.4954331203425135,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50675303",
+      "representativeId": "hackernews:50675303",
+      "items": [
+        {
+          "id": "hackernews:50675303",
+          "title": "AI labs sitting on 'bombshell' revelations, experts warn",
+          "url": "https://theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+          "source": "hackernews",
+          "publishedAt": "2026-11-28T06:43:19.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 35,
+            "comments": 0,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50675303"
+          }
+        }
+      ],
+      "score": 3.0750065081597753,
+      "breakdown": {
+        "hnPoints": 1.1528859574457346,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7221205507140405,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "source": "simonwillison",
+          "publishedAt": "2026-11-28T17:45:40.000Z",
+          "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster design with Gemini 4 Neon Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt: Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance. Make the kakapo a bit more realistic, especially the face (image search for references) Then: [IMAGE] The text here doesn't fit the pill, fix it And: [IMAGE 2], [IMAGE 3] Also these Here's the full transcript , exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view. The end result is pretty solid: AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season . Whether or not you like the poster, the key thing about it is that everything is editable . You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually. It's not just SVG I have a well documented fondness for SVG generation, but it's not the only game in town. A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent. One of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code. Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code. In comparison to image models Most AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess. They still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system. They are also inherently flat . You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want. Update : There has been innovation here that I was unaware of when I wrote this article. Ideogram 4.0 for example claims \"bounding-box layout control\" through structured JSON prompting. Images created through generated code solve all of those problems. If you are generating photorealistic images then dedicated image models still have their place. For most of what I care about - explanatory diagrams, editable poster designs, UI components, visualizations, assets for games - code-driven images feel to me like a better bet. I thought Anthropic was at a disadvantage After Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands. OpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models - Google still does with Veo and now Omni , OpenAI sunset Sora . The business world still runs on PowerPoint, so if you're selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers. These days Claude can quite happily churn out visually compelling presentations and website designs, and Claude Design provides a full design system platform. All built around code-driven images! This feels like another variant of the bitter lesson : I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code. Tags: design , svg , ai , openai , generative-ai , llms , anthropic , claude , gemini , text-to-image , coding-agents",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.154657126785569,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.1046571267855692,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-11-28T20:45:00.000Z",
+          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.13940528510384,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.2394052851038404,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-11-28T17:46:47.000Z",
+          "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.0054490961661062,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.1054490961661063,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-11-28T14:00:00.000Z",
+          "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.855712123877479,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.9557121238774791,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+          "title": "datasette-charts-pie 0.1a0",
+          "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+          "source": "simonwillison",
+          "publishedAt": "2026-11-28T06:28:23.000Z",
+          "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Nov/27/datasette-charts",
+          "title": "datasette-charts 0.4a0",
+          "url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
+          "source": "simonwillison",
+          "publishedAt": "2026-11-27T23:57:17.000Z",
+          "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io . The new website includes a tutorial for plugin authors , and a gallery showing all of the core charts and annotations, each one linking to an interactive demo on Datasette Lite . Tags: datasette-charts , datasette , visualization , datasette-lite",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.765232622112004,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7152326221120042,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "representativeId": "theverge-ai:https://theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+          "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+          "url": "https://theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+          "source": "theverge-ai",
+          "publishedAt": "2026-11-27T14:00:00.000Z",
+          "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.2792746077054682,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.37927460770546817,
+        "sourceTrust": 0.8999999999999999
+      }
+    }
+  ],
+  "selectedIds": [
+    "hackernews:50676390",
+    "hackernews:50676752",
+    "hackernews:50673521",
+    "hackernews:50677861",
+    "hackernews:50679023"
+  ]
+}

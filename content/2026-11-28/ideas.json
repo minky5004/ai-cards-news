@@ -1,0 +1,122 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-29T01:49:45.941Z",
+  "idea": {
+    "productName": "PactLock",
+    "tagline": "AI가 제멋대로 한 약속은 고객 메일함에 안 간다",
+    "oneLineSummary": "고객 응대 AI가 무단으로 결제 연기나 금전적 약속을 확약하지 못하도록 사전에 검류하는 안전 발송 게이트웨이를 기업 고객지원팀에 제공합니다.",
+    "problem": "부동산·구독 기업이 AI 상담원을 쓰다가 무단 기한 연장 같은 법적 약속을 대신 승인해 큰 분쟁에 휘말립니다. 직원이 검토하지 않은 재정 합의가 고객에게 그대로 발송되는 위험을 막지 못합니다.",
+    "productDescription": "PactLock은 고객지원 AI 에이전트와 메일 발송 서버 사이에 설치하는 아웃바운드 검증 프록시입니다. AI가 생성한 초안에서 납부 기한 연장, 환불 확약, 계약 조건 변경과 같은 법적 구속력 있는 약속을 실시간으로 감지합니다. 위험 표현이 감지되면 발송을 즉각 보류하고 관리자 확인 대시보드로 전달해 사고를 원천 방지합니다. 기존 젠데스크, 인터콤, 사내 커스텀 에이전트 API에 웹훅 설정만으로 연동됩니다.",
+    "keyFeatures": [
+      "재정 기한·할인 확약 문장 실시간 차단",
+      "인간 관리자 승인 시에만 이메일 발송",
+      "임대차·구독 약관 위반 여부 자동 대조",
+      "발송 보류 건 원클릭 수정 후 즉시 전달"
+    ],
+    "persona": "연체 독촉 및 계약 갱신 이메일을 자동화했다가 AI 오답변으로 인한 법적 분쟁이나 강제 퇴거 소송을 우려하는 대규모 임대 관리 업체 운영 책임자",
+    "businessModel": "월 구독료 기반 B2B SaaS 형태로, 발송 전 검류 트래픽 기준 월 5,000건까지 199달러, 초과 건당 0.03달러를 청구합니다.",
+    "marketStats": "기사에 전체 시장 규모 근거는 없으나, 노스캐롤라이나 아파트 단지에서 AI가 체납 임대료 3,934.17달러 납부 기한을 승인했다가 임차인이 부당 퇴거당하는 실제 피해가 발생했습니다.",
+    "goToMarket": "부동산 관리 소프트웨어 커뮤니티와 프롭테크 포럼에서 AI 봇의 무단 납부 유예 사고 기사를 공유하며, 위험 이메일 차단 무료 진단 파일럿 100곳을 모집합니다.",
+    "unfairAdvantage": "일반 욕설·유해어 필터와 달리 계약법상 확약(Promissory estoppel) 요건 문맥만을 전담 탐지하는 정밀 룰셋을 보유합니다.",
+    "competitors": [
+      "Aporia — LLM 가드레일 솔루션 · 재정 계약 약속 특화 승인 워크플로 부재",
+      "Llama Guard — 오픈소스 안전 분류기 · 사내 계약 약관 대조 기능 미지원",
+      "NeMo Guardrails — 프로그래밍형 가드레일 · 이메일 발송 전 인간 승인 큐 별도 구축 필요"
+    ],
+    "risks": [
+      "안전한 일상 안내문까지 과잉 차단해 AI의 업무 처리 속도를 떨어뜨릴 위험",
+      "기업들이 법적 검토 자체를 외주 솔루션에 맡기기 꺼려 내부 규정화로 때울 위험",
+      "OpenAI 등 파운데이션 모델 제공사가 모델 레벨에서 계약 확약 거부 규칙을 기본 탑재할 위험"
+    ],
+    "actionPlan": [
+      "WRAL 보도 분쟁 이메일 원문 패턴을 수집해 결제·기한 확약 탐지 정규표현식 및 분류 모델 작성",
+      "SMTP/SendGrid 웹훅을 가로채 위험 문장 감지 시 슬랙으로 승인 요청을 보내는 프로토타입 구현",
+      "임대 관리사 10곳을 인터뷰해 실제 AI 상담원이 답한 고객 연체 협상 로그 검증",
+      "위험 탐지 시 즉시 발송 차단 데모 웹페이지 공개 및 Hacker News 배포"
+    ],
+    "recommendation": "최근 아파트 퇴거 사건처럼 AI의 무단 합의는 즉각적인 법적 리스크로 이어지므로 수요는 명확합니다. 다만 과잉 차단으로 인한 지원 지연 불만을 줄이고 기업 약관을 정확히 학습시키는 초기 튜닝 부담을 감수해야 합니다.",
+    "searchQuery": "ai outbound commitment guardrail email",
+    "novelty": {
+      "verdict": "NONE",
+      "reason": "HN 에서 비슷한 글을 찾지 못했다",
+      "evidence": [ ]
+    },
+    "sources": [
+      {
+        "clusterId": "hackernews:50676390",
+        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      },
+      {
+        "clusterId": "hackernews:50676752",
+        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face"
+      },
+      {
+        "clusterId": "hackernews:50673521",
+        "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+        "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai"
+      },
+      {
+        "clusterId": "hackernews:50677861",
+        "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+        "url": "https://github.com/RiccardoSottini/AffrescoUI"
+      },
+      {
+        "clusterId": "hackernews:50679023",
+        "title": "If AI takes every job who will buy things?",
+        "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things"
+      },
+      {
+        "clusterId": "hackernews:50669561",
+        "title": "I'm Scared of AI",
+        "url": "https://thesoapbox.email/archive/3"
+      },
+      {
+        "clusterId": "hackernews:50678186",
+        "title": "AI Isn't That Dangerous",
+        "url": "https://verysane.ai/p/ai-isnt-that-dangerous"
+      },
+      {
+        "clusterId": "hackernews:50677822",
+        "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+        "url": "https://koppar.ai/blog/lte-modem-bring-up"
+      },
+      {
+        "clusterId": "hackernews:50671275",
+        "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
+        "url": "https://github.com/skeeto/prospero"
+      },
+      {
+        "clusterId": "hackernews:50675831",
+        "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+        "url": "https://fleetlayer.ai"
+      },
+      {
+        "clusterId": "hackernews:50674489",
+        "title": "Claude silently added rules to ignore users skintone preferences in our app",
+        "url": "https://twitter.com/jakozloski/status/2126281598517576049"
+      },
+      {
+        "clusterId": "hackernews:50673018",
+        "title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
+        "url": "https://tesseracted.com/experiments-llm-os"
+      },
+      {
+        "clusterId": "hackernews:50667744",
+        "title": "GPT 6.2 Astra solves a historical mystery",
+        "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
+      },
+      {
+        "clusterId": "hackernews:50675069",
+        "title": "Google adding official Google AI plan support to Pi coding agent",
+        "url": "https://github.com/earendil-works/pi/pull/12614"
+      },
+      {
+        "clusterId": "hackernews:50670088",
+        "title": "Euclidean geometry in the asymptotic spectrum of tensors [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf"
+      }
+    ]
+  }
+}
