@@ -1,0 +1,1478 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T01:24:51.814Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 3
+    },
+    {
+      "name": "google-deepmind",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 5
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 9,
+      "filtered": 5
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 5,
+      "filtered": 0
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 7,
+      "filtered": 1
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 4,
+      "filtered": 0
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 3
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 36,
+      "filtered": 18
+    }
+  ],
+  "clusters": [
+    {
+      "id": "hackernews:50702803",
+      "representativeId": "hackernews:50702803",
+      "items": [
+        {
+          "id": "hackernews:50702803",
+          "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+          "url": "https://cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T17:23:22.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 49,
+            "comments": 2,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50702803"
+          }
+        },
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
+          "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-11-30T17:22:08.000Z",
+          "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+          "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-11-30T15:59:45.000Z",
+          "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 5.4336371508480905,
+      "breakdown": {
+        "hnPoints": 1.2585719416082857,
+        "hnComments": 0.2071561616226558,
+        "mentions": 1.6666666666666665,
+        "recency": 1.1012423809504825,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50707834",
+      "representativeId": "hackernews:50707834",
+      "items": [
+        {
+          "id": "hackernews:50707834",
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+          "url": "https://cirg.org/statements/1/?dedupe",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T22:55:32.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 273,
+            "comments": 174,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50707834"
+          }
+        }
+      ],
+      "score": 5.342643608826954,
+      "breakdown": {
+        "hnPoints": 1.805849691975343,
+        "hnComments": 0.9738806392359105,
+        "mentions": 0.0,
+        "recency": 1.3629132776157,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50701252",
+      "representativeId": "hackernews:50701252",
+      "items": [
+        {
+          "id": "hackernews:50701252",
+          "title": "Cryptanalytic result from Anthropic: paper title leaked",
+          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T15:41:36.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 511,
+            "comments": 706,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50701252"
+          }
+        }
+      ],
+      "score": 5.2316142756961455,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 1.0316142756961457,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50705136",
+      "representativeId": "hackernews:50705136",
+      "items": [
+        {
+          "id": "hackernews:50705136",
+          "title": "CrowdGPT – A Collaboratively Trained AI",
+          "url": "https://crowdgpt.net",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T19:48:01.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 294,
+            "comments": 116,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50705136"
+          }
+        }
+      ],
+      "score": 5.135945341639556,
+      "breakdown": {
+        "hnPoints": 1.8296077518398284,
+        "hnComments": 0.8979634430524636,
+        "mentions": 0.0,
+        "recency": 1.2083741467472642,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50698797",
+      "representativeId": "hackernews:50698797",
+      "items": [
+        {
+          "id": "hackernews:50698797",
+          "title": "People report Claude sabotages any ML-related projects/tasks",
+          "url": "https://reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T12:09:28.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1032,
+            "comments": 348,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50698797"
+          }
+        }
+      ],
+      "score": 5.1003038471175115,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.9003038471175113,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50699217",
+      "representativeId": "hackernews:50699217",
+      "items": [
+        {
+          "id": "hackernews:50699217",
+          "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+          "url": "https://weights-as-code.pages.dev",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T13:00:19.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 478,
+            "comments": 157,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50699217"
+          }
+        }
+      ],
+      "score": 5.070334978709774,
+      "breakdown": {
+        "hnPoints": 1.9855530484178134,
+        "hnComments": 0.9546113453393339,
+        "mentions": 0.0,
+        "recency": 0.9301705849526258,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50703563",
+      "representativeId": "hackernews:50703563",
+      "items": [
+        {
+          "id": "hackernews:50703563",
+          "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+          "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T18:11:45.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 174,
+            "comments": 158,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50703563"
+          }
+        }
+      ],
+      "score": 4.953385807871026,
+      "breakdown": {
+        "hnPoints": 1.6616095309697052,
+        "hnComments": 0.9558010127830588,
+        "mentions": 0.0,
+        "recency": 1.1359752641182617,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50707904",
+      "representativeId": "hackernews:50707904",
+      "items": [
+        {
+          "id": "hackernews:50707904",
+          "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+          "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T23:00:42.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 143,
+            "comments": 57,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50707904"
+          }
+        }
+      ],
+      "score": 4.931967193315039,
+      "breakdown": {
+        "hnPoints": 1.5988831265048995,
+        "hnComments": 0.7656438920523007,
+        "mentions": 0.0,
+        "recency": 1.3674401747578382,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50687973",
+      "representativeId": "hackernews:50687973",
+      "items": [
+        {
+          "id": "hackernews:50687973",
+          "title": "Google account banned due to Gemini usage?",
+          "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+          "source": "hackernews",
+          "publishedAt": "2026-11-29T14:01:07.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 595,
+            "comments": 373,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50687973"
+          }
+        },
+        {
+          "id": "hackernews:50695970",
+          "title": "Google CEO promises to review Gemini-related Google account bans",
+          "url": "https://twitter.com/sundarpichai/status/2127253022636130380",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T05:12:15.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 56,
+            "comments": 18,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50695970"
+          }
+        },
+        {
+          "id": "hackernews:50691211",
+          "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+          "url": "https://twitter.com/edandersen/status/2127012038471987306",
+          "source": "hackernews",
+          "publishedAt": "2026-11-29T19:27:42.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 51,
+            "comments": 6,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50691211"
+          }
+        }
+      ],
+      "score": 4.888807215760662,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.6888072157606613,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50699176",
+      "representativeId": "hackernews:50699176",
+      "items": [
+        {
+          "id": "hackernews:50699176",
+          "title": "AI is now smarter than me",
+          "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T12:56:40.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 197,
+            "comments": 213,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50699176"
+          }
+        }
+      ],
+      "score": 4.829329862645679,
+      "breakdown": {
+        "hnPoints": 1.7013357271491516,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.9279941354965272,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50693649",
+      "representativeId": "hackernews:50693649",
+      "items": [
+        {
+          "id": "hackernews:50693649",
+          "title": "Claude and I found a dwarf planet candidate",
+          "url": "https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "source": "hackernews",
+          "publishedAt": "2026-11-29T23:39:37.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 519,
+            "comments": 194,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50693649"
+          }
+        }
+      ],
+      "score": 4.750679405716079,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 0.9942855728605617,
+        "mentions": 0.0,
+        "recency": 0.5563938328555178,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50708911",
+      "representativeId": "hackernews:50708911",
+      "items": [
+        {
+          "id": "hackernews:50708911",
+          "title": "GPT-6 Astra sabotages AI safety efforts",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks",
+          "source": "hackernews",
+          "publishedAt": "2026-12-01T00:22:15.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 82,
+            "comments": 28,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50708911"
+          }
+        }
+      ],
+      "score": 4.697484416422206,
+      "breakdown": {
+        "hnPoints": 1.421624769510638,
+        "hnComments": 0.6349429060489095,
+        "mentions": 0.0,
+        "recency": 1.4409167408626582,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50691466",
+      "representativeId": "hackernews:50691466",
+      "items": [
+        {
+          "id": "hackernews:50691466",
+          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+          "source": "hackernews",
+          "publishedAt": "2026-11-29T19:54:02.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 639,
+            "comments": 593,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50691466"
+          }
+        }
+      ],
+      "score": 4.681398942345449,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.4813989423454489,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "openai:https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "representativeId": "openai:https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "title": "People must remain in control of the future",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "source": "openai",
+          "publishedAt": "2026-11-30T00:00:00.000Z",
+          "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+          "trust": 1.0,
+          "signals": {
+            "points": 132,
+            "comments": 208,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50704063"
+          }
+        }
+      ],
+      "score": 4.637038439101272,
+      "breakdown": {
+        "hnPoints": 1.5733179965731898,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.5637204425280822,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "hackernews:50694304",
+      "representativeId": "hackernews:50694304",
+      "items": [
+        {
+          "id": "hackernews:50694304",
+          "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+          "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T00:53:27.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 281,
+            "comments": 235,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50694304"
+          }
+        }
+      ],
+      "score": 4.598502461737716,
+      "breakdown": {
+        "hnPoints": 1.815108430290779,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.5833940314469368,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50701430",
+      "representativeId": "hackernews:50701430",
+      "items": [
+        {
+          "id": "hackernews:50701430",
+          "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+          "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T15:52:05.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 140,
+            "comments": 54,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50701430"
+          }
+        }
+      ],
+      "score": 4.586317881512658,
+      "breakdown": {
+        "hnPoints": 1.5921098457611964,
+        "hnComments": 0.7556294149979565,
+        "mentions": 0.0,
+        "recency": 1.0385786207535048,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50692564",
+      "representativeId": "hackernews:50692564",
+      "items": [
+        {
+          "id": "hackernews:50692564",
+          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+          "source": "hackernews",
+          "publishedAt": "2026-11-29T21:46:02.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 291,
+            "comments": 201,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50692564"
+          }
+        }
+      ],
+      "score": 4.543596151623699,
+      "breakdown": {
+        "hnPoints": 1.826319284175855,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.5172768674478444,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50698780",
+      "representativeId": "hackernews:50698780",
+      "items": [
+        {
+          "id": "hackernews:50698780",
+          "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+          "url": "https://github.com/0xSufi/fieldforge",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T12:05:44.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 99,
+            "comments": 14,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50698780"
+          }
+        }
+      ],
+      "score": 4.090354222691729,
+      "breakdown": {
+        "hnPoints": 1.481570526137868,
+        "hnComments": 0.5106344530534098,
+        "mentions": 0.0,
+        "recency": 0.8981492435004508,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50704827",
+      "representativeId": "hackernews:50704827",
+      "items": [
+        {
+          "id": "hackernews:50704827",
+          "title": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
+          "url": "https://twitter.com/OpenRouter/status/2127441848339988867",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T19:30:21.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 32,
+            "comments": 16,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50704827"
+          }
+        }
+      ],
+      "score": 4.053878528682045,
+      "breakdown": {
+        "hnPoints": 1.1248927484262843,
+        "hnComments": 0.5342354236036424,
+        "mentions": 0.0,
+        "recency": 1.1947503566521176,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50703208",
+      "representativeId": "hackernews:50703208",
+      "items": [
+        {
+          "id": "hackernews:50703208",
+          "title": "Compare AI models side by side in a spreadsheet format",
+          "url": "https://gentable.ai",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T17:47:14.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 45,
+            "comments": 12,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50703208"
+          }
+        }
+      ],
+      "score": 4.033638351027741,
+      "breakdown": {
+        "hnPoints": 1.231746497762165,
+        "hnComments": 0.4836511198071519,
+        "mentions": 0.0,
+        "recency": 1.118240733458424,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50687817",
+      "representativeId": "hackernews:50687817",
+      "items": [
+        {
+          "id": "hackernews:50687817",
+          "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+          "url": "https://pequalnp.com/pnp",
+          "source": "hackernews",
+          "publishedAt": "2026-11-29T13:43:04.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 94,
+            "comments": 87,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50687817"
+          }
+        }
+      ],
+      "score": 3.8887293254254773,
+      "breakdown": {
+        "hnPoints": 1.4650685012215396,
+        "hnComments": 0.8442540815773762,
+        "mentions": 0.0,
+        "recency": 0.37940674262656104,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50704044",
+      "representativeId": "hackernews:50704044",
+      "items": [
+        {
+          "id": "hackernews:50704044",
+          "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+          "url": "https://theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T18:46:45.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 53,
+            "comments": 1,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50704044"
+          }
+        }
+      ],
+      "score": 3.775814306216903,
+      "breakdown": {
+        "hnPoints": 1.2833317671094373,
+        "hnComments": 0.13070098600339122,
+        "mentions": 0.0,
+        "recency": 1.161781553104074,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50693631",
+      "representativeId": "hackernews:50693631",
+      "items": [
+        {
+          "id": "hackernews:50693631",
+          "title": "Porting Old Llamasoft Games to iOS",
+          "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios",
+          "source": "hackernews",
+          "publishedAt": "2026-11-29T23:37:49.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 47,
+            "comments": 10,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50693631"
+          }
+        }
+      ],
+      "score": 3.453341288509826,
+      "breakdown": {
+        "hnPoints": 1.2454387323116143,
+        "hnComments": 0.4521511235672025,
+        "mentions": 0.0,
+        "recency": 0.5557514326310087,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "mit-tech-review-ai:https://technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+      "representativeId": "mit-tech-review-ai:https://technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+      "items": [
+        {
+          "id": "mit-tech-review-ai:https://technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+          "title": "Here’s what you need to know about AI’s potential threat to encryption",
+          "url": "https://technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+          "source": "mit-tech-review-ai",
+          "publishedAt": "2026-11-30T16:40:30.000Z",
+          "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+          "title": "Anthropic says its AI hasn’t broken current encryption standards",
+          "url": "https://theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+          "source": "theverge-ai",
+          "publishedAt": "2026-11-30T23:06:28.000Z",
+          "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 3.2558438682896895,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.8333333333333333,
+        "recency": 1.3725105349563567,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+          "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-11-30T15:05:53.000Z",
+          "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+          "trust": 0.6,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+          "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+          "url": "https://theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+          "source": "theverge-ai",
+          "publishedAt": "2026-11-30T15:15:41.000Z",
+          "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.7479302836442923,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.8333333333333333,
+        "recency": 1.014596950310959,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-11-30T13:47:50.000Z",
+          "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+          "trust": 0.6,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+          "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+          "url": "https://theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+          "source": "theverge-ai",
+          "publishedAt": "2026-11-30T13:14:30.000Z",
+          "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.6923076859169006,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.8333333333333333,
+        "recency": 0.9589743525835672,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "representativeId": "huggingface:https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "title": "State of Open Source on Hugging Face: Fall 2026",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "source": "huggingface",
+          "publishedAt": "2026-11-30T22:15:02.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 2.6779435004559984,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.3279435004559985,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/allenai/olmicro",
+      "representativeId": "huggingface:https://huggingface.co/blog/allenai/olmicro",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/allenai/olmicro",
+          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "url": "https://huggingface.co/blog/allenai/olmicro",
+          "source": "huggingface",
+          "publishedAt": "2026-11-30T16:17:39.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 2.4057609953408043,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.0557609953408045,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
+          "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+          "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-11-30T22:19:21.000Z",
+          "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.381627601653832,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.3316276016538322,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
+          "title": "China’s new export rules may block US access to robotics hardware",
+          "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-11-30T22:07:30.000Z",
+          "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.3715385021077644,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.3215385021077648,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "representativeId": "huggingface:https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "source": "huggingface",
+          "publishedAt": "2026-11-30T15:10:01.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 2.3609136814200706,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.0109136814200708,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/nvidia/autofa",
+      "representativeId": "huggingface:https://huggingface.co/blog/nvidia/autofa",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/nvidia/autofa",
+          "title": "AutoFA: Towards Targeted AI Improvement",
+          "url": "https://huggingface.co/blog/nvidia/autofa",
+          "source": "huggingface",
+          "publishedAt": "2026-11-30T13:56:10.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 2.314117030796769,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.9641170307967692,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
+          "title": "Amazon takes another shot at productivity software, this time with AI agents",
+          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-11-30T20:13:36.000Z",
+          "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.278378779299741,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.2283787792997414,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "openai:https://openai.com/business/customer-stories/netomi-2026",
+      "representativeId": "openai:https://openai.com/business/customer-stories/netomi-2026",
+      "items": [
+        {
+          "id": "openai:https://openai.com/business/customer-stories/netomi-2026",
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "url": "https://openai.com/business/customer-stories/netomi-2026",
+          "source": "openai",
+          "publishedAt": "2026-11-30T08:00:00.000Z",
+          "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 2.2671051410860885,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7671051410860887,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Nov/30/week-progress",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Nov/30/week-progress",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Nov/30/week-progress",
+          "title": "Week Progress",
+          "url": "https://simonwillison.net/2026/Nov/30/week-progress",
+          "source": "simonwillison",
+          "publishedAt": "2026-11-30T19:57:27.000Z",
+          "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.265712247292252,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.2157122472922526,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "representativeId": "huggingface:https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+          "title": "Edge AI in wonderland",
+          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+          "source": "huggingface",
+          "publishedAt": "2026-11-30T11:16:32.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 2.2202317409057204,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.8702317409057202,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "mit-tech-review-ai:https://technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+      "representativeId": "mit-tech-review-ai:https://technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+      "items": [
+        {
+          "id": "mit-tech-review-ai:https://technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+          "title": "AI has helped crack the No. 1 problem in math. What now?",
+          "url": "https://technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+          "source": "mit-tech-review-ai",
+          "publishedAt": "2026-11-30T18:19:07.000Z",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.1913588130488915,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.1413588130488914,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
+          "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-11-30T21:17:40.000Z",
+          "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.1799402660606475,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.2799402660606476,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+          "title": "The College Board says SAT test taker data was breached with help from AI",
+          "url": "https://theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+          "source": "theverge-ai",
+          "publishedAt": "2026-11-30T20:32:52.000Z",
+          "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.1436624782496523,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.2436624782496524,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
+          "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-11-30T20:09:28.000Z",
+          "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.1251244722760303,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.2251244722760306,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+          "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+          "url": "https://theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+          "source": "theverge-ai",
+          "publishedAt": "2026-11-30T19:14:07.000Z",
+          "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.0823673480497695,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.1823673480497696,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "openai:https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "representativeId": "openai:https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "items": [
+        {
+          "id": "openai:https://openai.com/business/customer-stories/smart-biz-it-dots",
+          "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+          "source": "openai",
+          "publishedAt": "2026-11-30T00:00:00.000Z",
+          "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 2.063720442528082,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5637204425280822,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
+          "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+          "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-11-30T14:40:03.000Z",
+          "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.04165686085729,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.99165686085729,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+          "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-11-30T17:00:00.000Z",
+          "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.984850494290073,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.0848504942900732,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "mit-tech-review-ai:https://technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+      "representativeId": "mit-tech-review-ai:https://technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+      "items": [
+        {
+          "id": "mit-tech-review-ai:https://technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+          "title": "Greater Zurich: A frontier lab for physical AI",
+          "url": "https://technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+          "source": "mit-tech-review-ai",
+          "publishedAt": "2026-11-30T13:00:00.000Z",
+          "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.9799815585253469,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.9299815585253471,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+          "title": "Google backtracks on controversial AI training policy",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-11-30T16:44:41.000Z",
+          "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.974238353872198,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.074238353872198,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+          "url": "https://theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "source": "theverge-ai",
+          "publishedAt": "2026-11-30T15:10:04.000Z",
+          "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.9109461223094764,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.0109461223094764,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+          "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+          "url": "https://theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+          "source": "theverge-ai",
+          "publishedAt": "2026-11-30T15:03:11.000Z",
+          "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.9064898720761552,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.0064898720761553,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
+          "title": "This startup uses AI to predict building and bridge collapses from space",
+          "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-11-30T14:23:06.000Z",
+          "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.880927527936392,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.980927527936392,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "mit-tech-review-ai:https://technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
+      "representativeId": "mit-tech-review-ai:https://technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
+      "items": [
+        {
+          "id": "mit-tech-review-ai:https://technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
+          "title": "AI learns from us. How can we learn from AI?",
+          "url": "https://technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
+          "source": "mit-tech-review-ai",
+          "publishedAt": "2026-11-30T10:00:00.000Z",
+          "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.8785193783843865,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.8285193783843867,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Nov/29/lennys-podcast",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Nov/29/lennys-podcast",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Nov/29/lennys-podcast",
+          "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+          "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+          "source": "simonwillison",
+          "publishedAt": "2026-11-29T23:58:09.000Z",
+          "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...] But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well. And on fears of AI takeover (at 1:04:49 : The one thing I don't think agents have is agency. That I still think is a uniquely human trait, where you think about your position in the world and what you want to change about the world, and why you want to change it, and you go and you get things going, you make things happen. And human agency is also the reason I'm not so scared about terrifying AI takeovers, because humans adapt. As a species, we are very, very good at adapting to what is going on. If AI stuff gets super scary, I think I trust human beings, both the ones who are directly involved in labs and just general society, to react to that in a way that counteracts the bad things that are happening. That's a very optimistic take on all of this. But I do think it's important to remember that stuff does not just happen to people, people happen to everything else . We covered a whole lot of ground in the episode. Here's the YouTube version : Here's a Claude-assisted index of other interesting topics we covered: 7:17 AI mania 11:00 The game that got fun overnight 14:33 Maybe robots don't need world models 17:15 Finding the beep in the box 22:38 Advice for building a game: Three.js, mobile-friendly, and Robot Love 28:14 The default moat is gone 34:18 Deep Blue: it doesn't get easier, you just get faster 37:10 The job is management now 40:26 Has any career been upended this quickly? 42:19 Mathematicians are having it worse 44:33 OpenAI accidentally hacking Hugging Face 49:25 The million fridges problem 52:59 The Challenger disaster that didn't happen: prompt injection 57:58 Predictions for 2027: speed 1:01:09 Recursive self-improvement is already happening 1:04:49 Agents don't have agency 1:06:32 Prediction check: 50% of engineers writing 95% of their code with AI (we're there, at least among the engineers I can observe) 1:08:19 Prediction check: mid-career engineers in the most trouble (not sure, it may be juniors instead) 1:10:08 Prediction check: kākāpō will have an outstanding breeding season (spectacular) Tags: ai , prompt-injection , generative-ai , llms , podcast-appearances , coding-agents , deep-blue , november-2025-inflection",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.6130515144633917,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5630515144633919,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Nov/29/sqlite-utils",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Nov/29/sqlite-utils",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Nov/29/sqlite-utils",
+          "title": "sqlite-utils 4.2.2",
+          "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils",
+          "source": "simonwillison",
+          "publishedAt": "2026-11-29T22:28:22.000Z",
+          "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.5815237683423704,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5315237683423707,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+          "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-11-29T21:29:31.000Z",
+          "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.4118224629394986,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5118224629394987,
+        "sourceTrust": 0.8999999999999999
+      }
+    }
+  ],
+  "selectedIds": [
+    "hackernews:50702803",
+    "hackernews:50707834",
+    "hackernews:50701252",
+    "hackernews:50705136",
+    "hackernews:50698797"
+  ]
+}

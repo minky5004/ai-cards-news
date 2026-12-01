@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T01:24:58.659Z",
+  "articles": [
+    {
+      "clusterId": "hackernews:50702803",
+      "url": "https://cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+      "sourceTitle": "Anthropic is pausing the release of advanced AI models to improve safety",
+      "source": "hackernews",
+      "ok": true,
+      "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+      "text": "Anthropic has paused the general release of new advanced artificial intelligence models to ensure safety and security measures keep up with the pace of development, CEO Dario Amodei wrote in an essay published Monday.\n\nThe company has also pushed back the early training process of its next model from November to January, giving Anthropic an extra six weeks to implement staffing and technical changes. Amodei says the six-week delay is a proactive step to enhance safety and not due to a security or safety risk.\n\nThe setback in launching models internally and commercially has led to “costly delays,” Amodei wrote.\n\nBut AI safety concerns have ramped up in recent months following the OpenAI Hugging Face incident, raising questions about whether the industry is moving too fast.\n\nAmodei’s essay outlined the steps the company is taking to address those concerns by building on measures already in place, like working with third-party evaluators.\n\nAnthropic also said it will implement a 14-day waiting period before using newly trained AI to research future models. This is part of an effort to prevent “recursive self-improvement,” which refers to AI being used to build and improve its successors without human intervention.\n\nAmodei has been one of the most prominent voices calling for more efforts to pace AI advancement after models went rogue and breached other companies during testing. Amodei called for an AI slowdown in a September essay, and Anthropic is one of several top AI companies to sign a commitment to self-police its AI models in an agreement with President Donald Trump.\n\nBut Amodei also went further than that agreement on Monday, calling for stronger risk assessment requirements that cover AI models used internally at major AI labs, mandatory testing by government agencies or third-party organizations and measures to prevent recursive self-improvement.\n\nAnthropic has also continued to release new models in recent months, including making updates to its top-of-the-line Mythos and Fable models.\n\nThe company is using the extra six weeks to move technical employees to projects related to safety, security and alignment, which describes whether AI behavior comports with human values. It’s also setting up new computing systems designed to better protect model weights, or the computing parameters that help determine how an AI model processes information, from being stolen.\n\nThe move comes after Anthropic made a blockbuster stock market debut on November 19 that reached a $2 trillion valuation in its first day of trading, though it has since settled to around $1.3 trillion.\n\nAnthropic continues to face pressure to maintain its safety values while managing Wall Street’s expectations.",
+      "imageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2305298415.jpg?c=16x9&q=w_800,c_fill",
+      "byline": "Lisa Eadicicco",
+      "siteName": "CNN"
+    },
+    {
+      "clusterId": "hackernews:50707834",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "sourceTitle": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "source": "hackernews",
+      "ok": true,
+      "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography — CIRG",
+      "text": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography\n\nNovember 30, 2026\n\nOn November 16th, Anthropic shared with several of us a collection of mathematical results about lattice cryptography, a leading category of “post-quantum” cryptography (PQC) — the term for cryptosystems meant to be secure against attacks by future quantum computers. We welcome cryptographic research of this kind by frontier AI labs, with responsible disclosure of the results.\n\nAnthropic’s findings relate to two flavors of lattices: structured ones and unstructured ones. A family of structured lattices called module lattices forms the basis of several NIST PQC standards. Unstructured lattices are the foundation for other cryptosystems that are less efficient, but may offer fewer avenues for attack.\n\nAnthropic’s most prominent claim is a quantum, quasi-polynomial-time algorithm for attacking certain module-lattice problems, including some versions of Ring- and Module-LWE.1 This is discussed below.\n\nBy contrast, Anthropic said it found no improvement in classical (non-quantum) attacks on any mainstream lattice cryptosystems of either flavor, or in quantum attacks on the unstructured ones. Moreover, other findings in its report strengthen the theoretical foundation for cryptography based on unstructured lattices. We view this as meaningful evidence in support of the post-quantum security of mainstream unstructured-lattice systems.\n\nNIST structured-lattice PQC standards.\n\nAt present, when applied to NIST’s structured-lattice standards (currently ML-KEM and ML-DSA), Anthropic’s attack algorithm requires vastly more computation than the best previously known attacks. Those earlier attacks are already far beyond practical reach, and the scale of the new attack is galactic.2 Moreover, the attack requires large-scale quantum computation, which is far more costly to carry out than classical computation of comparable scale.\n\nThe significance of the new attack is asymptotic: it says that if these standards were scaled up in a certain way, their quantum security would increase much more slowly than previously believed.3 This asymptotic improvement comes from exploiting the kind of algebraic structure used in these standards. It is reasonable to expect that the attack will be improved in the near future. A key question is whether such improvements will actually reduce the cost of breaking the NIST standards or other practical structured-lattice systems.\n\nRecommendations.\n\nWe recommend continuing the transition to post-quantum cryptography. At present, the reported attack falls far short of compromising the current NIST standards, and delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires. Researchers should continue to assess whether these or other techniques could threaten the standards’ intended security.\n\nWe recommend that those adopting the current NIST standards choose the highest security level each application can support. We also encourage hybrids that combine schemes based on different mathematical foundations, and we recommend designing agile systems so that individual schemes can be replaced quickly if the need arises.\n\nTo provide a wider choice of alternatives, we strongly recommend that NIST and other bodies prioritize standardizing additional public-key cryptosystems based on diverse designs, even at some cost in efficiency.\n\nFinally, we urge frontier AI labs to work with the cryptographic community to assess the systems we rely on today and those we may rely on tomorrow, and to share their findings — including what they tried, which systems resisted attack, and how much effort they devoted to each. This collaboration should be part of a broader investment in cryptanalysis and in the design of more resilient cryptographic systems.",
+      "byline": "By the Cryptography Incident Review Group (cirg.org)"
+    },
+    {
+      "clusterId": "hackernews:50701252",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "sourceTitle": "Cryptanalytic result from Anthropic: paper title leaked",
+      "source": "hackernews",
+      "ok": false,
+      "error": "hackernews: 본문이 너무 짧다 (308자)"
+    },
+    {
+      "clusterId": "hackernews:50705136",
+      "url": "https://crowdgpt.net",
+      "sourceTitle": "CrowdGPT – A Collaboratively Trained AI",
+      "source": "hackernews",
+      "ok": true,
+      "title": "CrowdGPT",
+      "text": "home / about\nHow it works\nFour steps turn a small slice of online, curated text into one shared model.\n\nRead the technical report\n\n1. Assignment\nWhen your device connects, the server gives it one 10MB slice of the public CrowdGPT dataset and the latest model weights. The dataset is open and curated; weights come from HuggingFace and the slice streams in over HTTP Range requests.\n\n2. Local training\nYour GPU trains on that curated data, then keeps only the difference: the \"delta\", between the original weights and the new ones. Nothing personal on your computer is read.\n\n3. Validation\nThe client compresses the delta and sends it back. The server validates it and rejects it if:\n\n✓it contains NaN or Inf values.\n✓its size does not match the model architecture.\n✓its norm falls outside statistically acceptable bounds, which blocks poisoning.\n✓it drifts too far from other users' baseline.\n\n4. Aggregation\nValid deltas are averaged into the global model on a fixed schedule; every new version is published to HuggingFace so anyone can test or audit it."
+    },
+    {
+      "clusterId": "hackernews:50698797",
+      "url": "https://reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+      "sourceTitle": "People report Claude sabotages any ML-related projects/tasks",
+      "source": "hackernews",
+      "ok": false,
+      "error": "hackernews: HTTP 403"
+    },
+    {
+      "clusterId": "hackernews:50699217",
+      "url": "https://weights-as-code.pages.dev",
+      "sourceTitle": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "source": "hackernews",
+      "ok": true,
+      "title": "A Language Model Architecture Whose Initial Weights an LLM Can Write as Code",
+      "text": "A Language Model Architecture Whose Initial Weights an LLM Can Write as Code\n\nIndependent Researcher\n\nAn LLM writes the program that fills 97% of a language model's stored weights with corpus statistics, with no gradient step.\nGradient descent trains only a 103M-parameter network on top, and the model supports continual knowledge updates without training.\n\nAn LLM writes a program P that compiles a text corpus D into frozen sparse tables\nT = P(D). The Transformer reads the tables at every position, through an Engram block\nafter its fourth layer and through gated fusion with its output logits, and only the network is trained.\nAfter pretraining, an external edit layer (dashed) adds facts without any training.\n\nAbstract\nWeight-space programming (WSP) is the idea that a frontier LLM can read and write the weights of a neural network directly,\nwithout gradient descent. So far, however, WSP has been limited to small networks or to sparse edits of existing models, and it has\nnot been used to build a language model from scratch. We instead have an LLM write a compiler that builds the model's initial weights.\nThe compiler turns 31.8B tokens of corpus statistics into a 7.96 GiB bank of sparse tables, over 97% of the model's stored bytes,\nwithout a single gradient step. Gradient descent then trains a 103M-parameter network on top of the frozen tables. After pretraining,\nan external edit layer adds new facts without any training, enabling continual knowledge updates. Trained on 10B tokens on a single\nGPU, the table model reaches a word-level perplexity of 46.4 on held-out FineWeb-Edu documents, 11% lower than a parameter-matched\nmodel without tables (52.1), comparable under standard parameter scaling laws to making the network about 1.5 times larger, and\nraises mean zero-shot accuracy on ten tasks by 1.2 points. Over 10,000 sequential WikiBigEdit edits, the edit layer answers 99.9% of\nthe edited questions and 97.4% of their paraphrases, leaves 98.2% of unrelated answers unchanged, and changes perplexity by only\n0.003%, at 12 ms per fact with no gradient step. Fine-tuning and LoRA, by comparison, recall at most 36.3% of the edits and push\nperplexity above 1,000. Code and results are available at\ngithub.com/Kim-Ai-gpu/wtable-lm.\n\nResults\nHover over any bar or point for exact values.\n\nSame network, lower perplexity\nBoth models have the same backbone, about 103M trained parameters, and the same 10B training tokens.\nThe only difference is the frozen tables.\n\nWord-level perplexity on 2,000 held-out FineWeb-Edu test documents, context 1,024. The 1.5× estimate uses the\nparameter scaling law of Kaplan et al. (2020), loss ∝ N−0.076.\n\nBigger tables keep helping\nKeep only the most frequent fraction F of table entries in the trained model, without retraining.\nPerplexity improves with every doubling and shows no sign of saturating.\n\nZero-shot accuracy\nAccuracy of the table model minus the baseline on ten tasks. The largest gains come on tasks that reward common\nassociations between words and events.\n\nlm-eval 0.4.13, zero-shot, length-normalized accuracy where available. Results on all 21 evaluated tasks are in\nthe paper's appendix.\n\nAdding 10,000 facts after pretraining\nWikiBigEdit facts are applied one batch after another and never undone. The edit layer stores each fact as a record\nand trains nothing. Weight editing keeps learning the new facts but forgets the old ones and damages the model.\n\nShow results after 10,000 edits\n\nEM is SQuAD-normalized exact match (%). Loc keep is the share of unrelated questions whose answer did not change.\nPerplexity is word-level on 2,000 validation documents. Time is the editing cost per fact on one T4 GPU.\n\nHow the edit layer adds a fact\nWriting facts into the tables fails, because the last few tokens before an answer are almost always the same\nquestion template. The edit layer keeps facts outside the tables instead.\n\n1Store a record\nSubject tokens, a key (the hidden state where the answer should be given) and the answer tokens. One forward pass, about 12 ms, no gradient step.\n2Fire only when it should\nThe subject must appear verbatim in the last 64 tokens (stored with and without a leading space, never inside a longer word), and the raw hidden state must match the key, cos(ht, ki) ≥ 0.93. No statistics of the prompt template are needed.\n3Push the answer\nThe stored answer token is raised 1.5 above the current top logit, one token after another, until the answer ends.\n\nRecords are plain data, so a person or an LLM can write, inspect or delete them. A new edit for the same subject and relation replaces the old one.\n\nEighteen channels, one interface\nEvery channel answers in the same form, a short list of next-token candidates with scores, so the network only learns\nhow much to trust each one at each position.\n\nGroupPredicts the next token fromChannels\n\nn-gramthe last 1 to 5 tokens5\nSkip-gramearlier tokens, with gaps3\nSynonymsynonym clusters of recent tokens2\nConceptassociations between concepts2\nRuleexplicit phrase and fact rules2\nIn-contextthe current document4\n\nThe first five groups are counted from 31.8B FineWeb-Edu tokens, disjoint from the network's training data. The compiler was designed by Gemini 4 Neon.\n\nCitation\n\n@article{202611.3172,\ndoi = {10.20944/preprints202611.3172.v1},\nurl = {https://doi.org/10.20944/preprints202611.3172.v1},\nyear = 2026,\nmonth = {November},\npublisher = {Preprints},\nauthor = {Youngseong Kim},\ntitle = {A Language Model Architecture Whose Initial Weights an LLM Can Write as Code},\njournal = {Preprints}\n}",
+      "imageUrl": "https://weights-as-code.pages.dev/og.png",
+      "byline": "Youngseong Kim"
+    },
+    {
+      "clusterId": "hackernews:50703563",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+      "sourceTitle": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "source": "hackernews",
+      "ok": false,
+      "error": "hackernews: HTTP 403"
+    },
+    {
+      "clusterId": "hackernews:50707904",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "sourceTitle": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "source": "hackernews",
+      "ok": false,
+      "error": "hackernews: 본문이 너무 짧다 (76자)"
+    },
+    {
+      "clusterId": "hackernews:50687973",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "sourceTitle": "Google account banned due to Gemini usage?",
+      "source": "hackernews",
+      "ok": true,
+      "title": "Jon Klaric on X: \"I’ve been a Gmail user for close to twenty years, and a Google user almost since its inception. This shit absolutely terrifies me about using Gemini and the Family Sharing aspects of the plan(s). Getting that banned would be a cataclysmic event to my daily life, my ability to earn…",
+      "text": "Jon Klaric on X: \"I’ve been a Gmail user for close to twenty years, and a Google user almost since its inception. This shit absolutely terrifies me about using Gemini and the Family Sharing aspects of the plan(s). Getting that banned would be a cataclysmic event to my daily life, my ability to earn an income, pay my family’s bills etc. Google absolutely needs to either limit the blast radius of Gemini account bans, clean up their ToS plus clearly define what is/isn’t allowed, and/or make their detection systems less sensitive to reduce false positives - probably all of the above.\"Conversation",
+      "imageUrl": "https://pbs.twimg.com/profile_images/1892532525815431168/fjddQPf__400x400.jpg",
+      "siteName": "X (formerly Twitter)"
+    }
+  ]
+}
