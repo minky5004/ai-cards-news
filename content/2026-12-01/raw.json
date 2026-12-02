@@ -1,0 +1,1175 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-02T10:22:53.277Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 1
+    },
+    {
+      "name": "google-deepmind",
+      "ok": true,
+      "itemCount": 2
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 2
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 9,
+      "filtered": 6
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 1,
+      "filtered": 0
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 6,
+      "filtered": 2
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 3,
+      "filtered": 1
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 6
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 35,
+      "filtered": 7
+    }
+  ],
+  "clusters": [
+    {
+      "id": "google-deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "representativeId": "google-deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "items": [
+        {
+          "id": "google-deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+          "source": "google-deepmind",
+          "publishedAt": "2026-12-01T17:01:46.000Z",
+          "trust": 1.0,
+          "signals": { }
+        },
+        {
+          "id": "hackernews:50717614",
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+          "source": "hackernews",
+          "publishedAt": "2026-12-01T17:06:27.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 249,
+            "comments": 71,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50717614"
+          }
+        }
+      ],
+      "score": 5.687371798610897,
+      "breakdown": {
+        "hnPoints": 1.7763586201476371,
+        "hnComments": 0.8064152812554853,
+        "mentions": 0.8333333333333333,
+        "recency": 0.7712645638744409,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "hackernews:50718410",
+      "representativeId": "hackernews:50718410",
+      "items": [
+        {
+          "id": "hackernews:50718410",
+          "title": "Amazon releases its first open-weight model, Ergo",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+          "source": "hackernews",
+          "publishedAt": "2026-12-01T17:52:57.000Z",
+          "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+          "trust": 0.8,
+          "signals": {
+            "points": 176,
+            "comments": 4,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50718410"
+          }
+        },
+        {
+          "id": "hackernews:50718402",
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://aboutamazon.com/amazon-ergo",
+          "source": "hackernews",
+          "publishedAt": "2026-12-01T17:52:30.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1491,
+            "comments": 597,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50718402"
+          }
+        },
+        {
+          "id": "hackernews:50710269",
+          "title": "Clairic and Clairic-flash are now open-weight",
+          "url": "https://blog.cloudflare.com/open-clairic",
+          "source": "hackernews",
+          "publishedAt": "2026-12-01T03:08:58.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 311,
+            "comments": 62,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50710269"
+          }
+        }
+      ],
+      "score": 4.99462896534215,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.7946289653421499,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50724017",
+      "representativeId": "hackernews:50724017",
+      "items": [
+        {
+          "id": "hackernews:50724017",
+          "title": "Code-driven AI illustrations are more useful than images from image models",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "source": "hackernews",
+          "publishedAt": "2026-12-02T01:56:11.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 225,
+            "comments": 119,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50724017"
+          }
+        }
+      ],
+      "score": 4.9301956518347545,
+      "breakdown": {
+        "hnPoints": 1.743888839386605,
+        "hnComments": 0.9027374110635835,
+        "mentions": 0.0,
+        "recency": 1.0835694013845663,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50716345",
+      "representativeId": "hackernews:50716345",
+      "items": [
+        {
+          "id": "hackernews:50716345",
+          "title": "Anthropic suspended us in the busiest week of the year",
+          "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
+          "source": "hackernews",
+          "publishedAt": "2026-12-01T15:41:50.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 472,
+            "comments": 351,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50716345"
+          }
+        }
+      ],
+      "score": 4.91199406238897,
+      "breakdown": {
+        "hnPoints": 1.9814977138143284,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.7304963485746419,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50717029",
+      "representativeId": "hackernews:50717029",
+      "items": [
+        {
+          "id": "hackernews:50717029",
+          "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+          "url": "https://requesty.ai/blog/claude-5-minute-prompt-cache",
+          "source": "hackernews",
+          "publishedAt": "2026-12-01T16:27:59.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 405,
+            "comments": 175,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50717029"
+          }
+        }
+      ],
+      "score": 4.85976940039,
+      "breakdown": {
+        "hnPoints": 1.9323576440056447,
+        "hnComments": 0.9749550675807676,
+        "mentions": 0.0,
+        "recency": 0.7524566888035874,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50712416",
+      "representativeId": "hackernews:50712416",
+      "items": [
+        {
+          "id": "hackernews:50712416",
+          "title": "Hetzner Inference API",
+          "url": "https://hetzner.com/ai/inference-api",
+          "source": "hackernews",
+          "publishedAt": "2026-12-01T08:51:47.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 542,
+            "comments": 183,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50712416"
+          }
+        }
+      ],
+      "score": 4.744803928725279,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 0.9833369659142545,
+        "mentions": 0.0,
+        "recency": 0.5614669628110247,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50707834",
+      "representativeId": "hackernews:50707834",
+      "items": [
+        {
+          "id": "hackernews:50707834",
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "url": "https://cirg.org/statements/1",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T22:55:32.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 804,
+            "comments": 437,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50707834"
+          }
+        }
+      ],
+      "score": 4.582939850725471,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.382939850725471,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50713966",
+      "representativeId": "hackernews:50713966",
+      "items": [
+        {
+          "id": "hackernews:50713966",
+          "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+          "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+          "source": "hackernews",
+          "publishedAt": "2026-12-01T12:13:00.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 221,
+            "comments": 188,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50713966"
+          }
+        }
+      ],
+      "score": 4.565402025998326,
+      "breakdown": {
+        "hnPoints": 1.738143705430992,
+        "hnComments": 0.9883925412423699,
+        "mentions": 0.0,
+        "recency": 0.6388657793249635,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50707904",
+      "representativeId": "hackernews:50707904",
+      "items": [
+        {
+          "id": "hackernews:50707904",
+          "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+          "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T23:00:42.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 313,
+            "comments": 162,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50707904"
+          }
+        }
+      ],
+      "score": 4.394386481855666,
+      "breakdown": {
+        "hnPoints": 1.8496886862125372,
+        "hnComments": 0.9604860156288831,
+        "mentions": 0.0,
+        "recency": 0.38421178001424605,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50707490",
+      "representativeId": "hackernews:50707490",
+      "items": [
+        {
+          "id": "hackernews:50707490",
+          "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+          "url": "https://bel.belfortlabs.com",
+          "source": "hackernews",
+          "publishedAt": "2026-11-30T22:27:19.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 258,
+            "comments": 100,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50707490"
+          }
+        }
+      ],
+      "score": 4.234039108942849,
+      "breakdown": {
+        "hnPoints": 1.7877369005991264,
+        "hnComments": 0.8702348058147612,
+        "mentions": 0.0,
+        "recency": 0.37606740252896126,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50715415",
+      "representativeId": "hackernews:50715415",
+      "items": [
+        {
+          "id": "hackernews:50715415",
+          "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+          "url": "https://gomodel.enterpilot.io",
+          "source": "hackernews",
+          "publishedAt": "2026-12-01T14:24:52.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 60,
+            "comments": 35,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50715415"
+          }
+        }
+      ],
+      "score": 3.893548779447469,
+      "breakdown": {
+        "hnPoints": 1.3225460314932675,
+        "hnComments": 0.675714295252094,
+        "mentions": 0.0,
+        "recency": 0.695288452702107,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50712458",
+      "representativeId": "hackernews:50712458",
+      "items": [
+        {
+          "id": "hackernews:50712458",
+          "title": "It seems a Gemini ban might not be limited to just Gemini",
+          "url": "https://flaviocopes.com/google-ai-account-bans",
+          "source": "hackernews",
+          "publishedAt": "2026-12-01T08:57:09.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 69,
+            "comments": 26,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50712458"
+          }
+        }
+      ],
+      "score": 3.7516941034525066,
+      "breakdown": {
+        "hnPoints": 1.3668214369599359,
+        "hnComments": 0.6214684848679675,
+        "mentions": 0.0,
+        "recency": 0.5634041816246033,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50708911",
+      "representativeId": "hackernews:50708911",
+      "items": [
+        {
+          "id": "hackernews:50708911",
+          "title": "GPT-6 Astra sabotages AI safety efforts",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks",
+          "source": "hackernews",
+          "publishedAt": "2026-12-01T00:22:15.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 89,
+            "comments": 36,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50708911"
+          }
+        }
+      ],
+      "score": 3.7334113472720696,
+      "breakdown": {
+        "hnPoints": 1.447674051455504,
+        "hnComments": 0.6808806914263887,
+        "mentions": 0.0,
+        "recency": 0.40485660439017657,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50721170",
+      "representativeId": "hackernews:50721170",
+      "items": [
+        {
+          "id": "hackernews:50721170",
+          "title": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
+          "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general",
+          "source": "hackernews",
+          "publishedAt": "2026-12-01T21:20:50.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 44,
+            "comments": 5,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50721170"
+          }
+        }
+      ],
+      "score": 3.6705789713058445,
+      "breakdown": {
+        "hnPoints": 1.2246754669259217,
+        "hnComments": 0.337857147626047,
+        "mentions": 0.0,
+        "recency": 0.9080463567538755,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50710011",
+      "representativeId": "hackernews:50710011",
+      "items": [
+        {
+          "id": "hackernews:50710011",
+          "title": "From one Claude Code session to a team of agents",
+          "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+          "source": "hackernews",
+          "publishedAt": "2026-12-01T02:30:07.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 59,
+            "comments": 32,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50710011"
+          }
+        }
+      ],
+      "score": 3.616018135115892,
+      "breakdown": {
+        "hnPoints": 1.3172282417918013,
+        "hnComments": 0.6593072851898583,
+        "mentions": 0.0,
+        "recency": 0.4394826081342322,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50710315",
+      "representativeId": "hackernews:50710315",
+      "items": [
+        {
+          "id": "hackernews:50710315",
+          "title": "Claude silently prevents security camera code from describing ethnicity, age",
+          "url": "https://twitter.com/anorthwall/status/2127113022972088758",
+          "source": "hackernews",
+          "publishedAt": "2026-12-01T03:16:40.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 44,
+            "comments": 12,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50710315"
+          }
+        }
+      ],
+      "score": 3.3611372478559627,
+      "breakdown": {
+        "hnPoints": 1.2246754669259217,
+        "hnComments": 0.4836511198071519,
+        "mentions": 0.0,
+        "recency": 0.45281066112288915,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "google-deepmind:https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "representativeId": "google-deepmind:https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "items": [
+        {
+          "id": "google-deepmind:https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+          "source": "google-deepmind",
+          "publishedAt": "2026-12-01T16:58:29.000Z",
+          "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 2.2673311293764185,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7673311293764187,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "openai:https://openai.com/index/openai-aws-reinvent-2026",
+      "representativeId": "openai:https://openai.com/index/openai-aws-reinvent-2026",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/openai-aws-reinvent-2026",
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "source": "openai",
+          "publishedAt": "2026-12-01T16:30:00.000Z",
+          "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 2.2534312259935287,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7534312259935289,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/allenai/dr-tulu2",
+      "representativeId": "huggingface:https://huggingface.co/blog/allenai/dr-tulu2",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/allenai/dr-tulu2",
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "source": "huggingface",
+          "publishedAt": "2026-12-01T15:56:55.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 2.0876022778304604,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7376022778304605,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "representativeId": "huggingface:https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "source": "huggingface",
+          "publishedAt": "2026-12-01T15:50:26.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 2.084539474825699,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7345394748256993,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
+          "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+          "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-01T23:59:01.000Z",
+          "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table. Tags: csv , youtube , datasette , inaturalist",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.0550755182115514,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.0050755182115518,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/1/datasette-2",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/1/datasette-2",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/1/datasette-2",
+          "title": "datasette 1.0a46",
+          "url": "https://simonwillison.net/2026/Dec/1/datasette-2",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-01T23:08:10.000Z",
+          "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez : Tags: datasette",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.022803666690419,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.9728036666904194,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/1/ty",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/1/ty",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/1/ty",
+          "title": "ty 1.0",
+          "url": "https://simonwillison.net/2026/Dec/1/ty",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-01T21:53:09.000Z",
+          "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.9770767562412777,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.9270767562412778,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
+          "title": "AT Protocol: The Spaces Public Beta is Now Live",
+          "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-01T20:48:54.000Z",
+          "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even millions of people. Your data continues to live on your own PDS - Personal Data Server - of which the free Bluesky-hosted bsky.social is by far the most popular. Under the new model you can now host private data within that PDS that is attached to a \"space\" - effectively a group that other users can become members of, which gives them permission to read that data from your PDS. This is more of a platform to build things on than an end-user feature, but it's going to be very interesting to see what people build with it. Tags: bluesky",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.9396254430302842,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.8896254430302843,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+          "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-01T19:17:08.000Z",
+          "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.8887430538484962,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.8387430538484962,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
+          "title": "You can now use Claude by talking to your Apple Watch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-01T23:25:16.000Z",
+          "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.8835388224101421,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.9835388224101422,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "representativeId": "theverge-ai:https://theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/tech/1048416/google-ai-training-settings-search-history",
+          "title": "Google will allow you to opt out of AI training without losing your search history",
+          "url": "https://theverge.com/tech/1048416/google-ai-training-settings-search-history",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-01T22:15:33.000Z",
+          "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
+          "trust": 0.6,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/tech/1048395/google-ai-search-roadmap-report",
+          "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+          "url": "https://theverge.com/tech/1048395/google-ai-search-roadmap-report",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-01T20:45:10.000Z",
+          "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.84050103460317,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.9405010346031701,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+          "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-01T21:21:29.000Z",
+          "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.808425247216463,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.9084252472164631,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+          "title": "Anthropic seemed poised to end privacy — then its research dropped",
+          "url": "https://theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-01T21:07:43.000Z",
+          "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.800434221850998,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.9004342218509981,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/1/josh-dunsterville",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/1/josh-dunsterville",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/1/josh-dunsterville",
+          "title": "Quoting Josh Dunsterville",
+          "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-01T16:10:18.000Z",
+          "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.7939651729224297,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7439651729224299,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
+          "title": "There’s a lot of open-source robotics data all of a sudden",
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-01T20:50:04.000Z",
+          "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.790291817413884,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.8902918174138841,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-01T18:59:25.000Z",
+          "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.729260050596718,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.8292600505967181,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+      "representativeId": "mit-tech-review-ai:https://technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+      "items": [
+        {
+          "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+          "title": "Securing the enterprise with AI detection and response",
+          "url": "https://technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+          "source": "mit-tech-review-ai",
+          "publishedAt": "2026-12-01T13:00:00.000Z",
+          "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
+          "title": "Raising the stakes for enterprise networks with AI modernization",
+          "url": "https://technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
+          "source": "mit-tech-review-ai",
+          "publishedAt": "2026-12-01T12:00:00.000Z",
+          "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.7084305987712374,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6584305987712376,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
+          "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+          "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-01T17:15:52.000Z",
+          "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.6759399265193404,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7759399265193405,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+      "representativeId": "mit-tech-review-ai:https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+      "items": [
+        {
+          "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+          "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+          "url": "https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+          "source": "mit-tech-review-ai",
+          "publishedAt": "2026-12-01T10:25:16.000Z",
+          "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.6461848760654563,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5961848760654564,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "representativeId": "theverge-ai:https://theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+          "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+          "url": "https://theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-01T14:55:32.000Z",
+          "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.6091086482275667,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7091086482275667,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+          "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+          "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-01T14:00:00.000Z",
+          "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.5842800744746794,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6842800744746795,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "representativeId": "theverge-ai:https://theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+          "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+          "url": "https://theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-01T11:48:41.000Z",
+          "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.5289727141509308,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6289727141509308,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
+          "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-01T08:30:00.000Z",
+          "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.4536719302000902,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5536719302000904,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/1/datasette",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/1/datasette",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/1/datasette",
+          "title": "datasette 1.0a45",
+          "url": "https://simonwillison.net/2026/Dec/1/datasette",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-01T00:04:32.000Z",
+          "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.4502792114945575,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.4002792114945576,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
+          "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+          "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-01T08:00:00.000Z",
+          "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.443113455030992,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5431134550309922,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+          "title": "Anthropic says its AI hasn’t broken current encryption standards",
+          "url": "https://theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+          "source": "theverge-ai",
+          "publishedAt": "2026-11-30T23:06:28.000Z",
+          "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.285636406958186,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.38563640695818624,
+        "sourceTrust": 0.8999999999999999
+      }
+    }
+  ],
+  "selectedIds": [
+    "google-deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+    "hackernews:50718410",
+    "hackernews:50724017",
+    "hackernews:50716345",
+    "hackernews:50717029"
+  ]
+}

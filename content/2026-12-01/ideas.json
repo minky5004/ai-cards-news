@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-02T10:29:23.390Z",
+  "idea": {
+    "productName": "CacheKeeper",
+    "tagline": "클로드 짧은 캐시 타이머 비용을 막는다",
+    "oneLineSummary": "개발자 에이전트의 5분 캐시 만료로 인한 비용 낭비를 막는 세션 유지 툴을 판다",
+    "problem": "클로드는 5분만 자리를 비워도 프롬프트 캐시가 만료되어 23.1%의 개발 비용이 낭비됩니다. 휴식 시간마다 캐시를 재구축하면서 불필요한 비용이 발생해 개발자들이 막혀 있습니다.",
+    "productDescription": "개발자가 잠시 자리를 비우거나 코딩 에이전트가 대기하는 동안 백그라운드 핑을 보내 클로드의 5분 프롬프트 캐시 만료를 방지하는 툴을 만듭니다. 30분 캐시를 지원하는 GPT 모델과의 비용 차이를 줄여주며, 불필요한 캐시 재구축 비용을 절감합니다. 세션 유지 상태를 모니터링하고 자동 핑 주기를 조절하는 기능을 제공합니다.",
+    "keyFeatures": [
+      "캐시 만료 직전 자동 백그라운드 핑",
+      "개발자 자리 비움 감지 및 세션 유지",
+      "캐시 재구축 비용 실시간 절감액 표시"
+    ],
+    "persona": "클로드 기반 코딩 에이전트와 Claude Code를 매일 사용하는 시니어 소프트웨어 개발자",
+    "businessModel": "월 구독형 모델이며 개발자 1인당 월 12달러로 과금합니다.",
+    "marketStats": "기사에 규모 근거 없음",
+    "goToMarket": "Hacker News와 요청티(Requesty) 등 코딩 에이전트 사용자 커뮤니티에 직접 홍보하여 초기 고객을 모읍니다.",
+    "unfairAdvantage": "5분 만에 캐시가 만료되는 클로드 고유의 특성과 실제 개발자 트래픽 데이터 분석을 직접 연결했기 때문입니다.",
+    "competitors": [
+      "Requesty — 프롬프트 캐시 통계 분석 제공 · 자동 핑 미지원"
+    ],
+    "risks": [
+      "Anthropic이 5분 캐시 타이머 기본 설정을 연장하는 경우",
+      "백그라운드 자동 핑을 이용한 남용 행위로 차단될 위험",
+      "VS Code 확장 프로그램이나 기존 에이전트 툴의 자체 기능으로 흡수될 위험"
+    ],
+    "actionPlan": [
+      "클로드 5분 캐시 만료 방지용 백그라운드 핑 프로토타입 작성",
+      "실제 코딩 세션에서 캐시 재구축 비용 절감 효과 테스트",
+      "Hacker News에 개발기 공유 및 초기 사용자 피드백 수집"
+    ],
+    "recommendation": "클로드의 짧은 캐시 타이머 문제를 정면으로 해결하는 실용적인 아이디어입니다. 다만 Anthropic의 API 정책 변화나 기본 캐시 시간 연장에 취약할 수 있으므로 빠른 검증이 필요합니다.",
+    "searchQuery": "claude prompt cache ttl cost",
+    "novelty": {
+      "verdict": "NONE",
+      "reason": "HN 에서 비슷한 글을 찾지 못했다",
+      "evidence": [ ]
+    },
+    "sources": [
+      {
+        "clusterId": "google-deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
+      },
+      {
+        "clusterId": "hackernews:50718410",
+        "title": "Amazon releases its first open-weight model, Ergo",
+        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust"
+      },
+      {
+        "clusterId": "hackernews:50724017",
+        "title": "Code-driven AI illustrations are more useful than images from image models",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations"
+      },
+      {
+        "clusterId": "hackernews:50716345",
+        "title": "Anthropic suspended us in the busiest week of the year",
+        "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year"
+      },
+      {
+        "clusterId": "hackernews:50717029",
+        "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+        "url": "https://requesty.ai/blog/claude-5-minute-prompt-cache"
+      },
+      {
+        "clusterId": "hackernews:50712416",
+        "title": "Hetzner Inference API",
+        "url": "https://hetzner.com/ai/inference-api"
+      },
+      {
+        "clusterId": "hackernews:50707834",
+        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+        "url": "https://cirg.org/statements/1"
+      },
+      {
+        "clusterId": "hackernews:50713966",
+        "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+        "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html"
+      },
+      {
+        "clusterId": "hackernews:50707904",
+        "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+        "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+      },
+      {
+        "clusterId": "hackernews:50707490",
+        "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+        "url": "https://bel.belfortlabs.com"
+      },
+      {
+        "clusterId": "hackernews:50715415",
+        "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+        "url": "https://gomodel.enterpilot.io"
+      },
+      {
+        "clusterId": "hackernews:50712458",
+        "title": "It seems a Gemini ban might not be limited to just Gemini",
+        "url": "https://flaviocopes.com/google-ai-account-bans"
+      },
+      {
+        "clusterId": "hackernews:50708911",
+        "title": "GPT-6 Astra sabotages AI safety efforts",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks"
+      },
+      {
+        "clusterId": "hackernews:50721170",
+        "title": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
+        "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general"
+      },
+      {
+        "clusterId": "hackernews:50710011",
+        "title": "From one Claude Code session to a team of agents",
+        "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html"
+      }
+    ]
+  }
+}
