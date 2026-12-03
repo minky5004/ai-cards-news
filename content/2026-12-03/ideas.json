@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T14:49:27.753Z",
+  "idea": {
+    "productName": "PQGuard",
+    "tagline": "포스트 양자 암호화 마이그레이션을 자동화합니다",
+    "oneLineSummary": "미국 정부와 주요 빅테크의 지침에 맞춰 조직의 시스템을 양자 내성 암호화 체계로 전환하는 도구를 개발자에게 팝니다.",
+    "problem": "NIST의 포스트 양자 암호화 표준 도입 지침이 발표되었으나, 기업들은 이를 기존 시스템에 적용할 구체적인 마이그레이션 경로를 찾지 못해 막혀 있습니다. 암호화 알고리즘 변경 과정에서 보안 공백이 발생할 우려가 큽니다.",
+    "productDescription": "아마존, 앤스로픽, 애플, 구글, 마이크로소프트 등이 참여한 공동 성명의 지침에 따라 NIST의 PQC 표준으로의 전환을 가속화하는 관리 플랫폼을 만듭니다. 네트워크 터널과 통신 규격에서 양자 내성 알고리즘 적용 여부를 진단하고 마이그레이션을 지원합니다. 와이어가드 등 기존 프로토콜과 결합하여 안전한 키 교환 경로를 구축하도록 돕습니다.",
+    "keyFeatures": [
+      "PQC 알고리즘 마이그레이션 진단",
+      "와이어가드 256비트 키 연동 지원",
+      "양자 취약점 자동 탐지"
+    ],
+    "persona": "보안 및 프라이버시 중심 제품을 다루며 인프라 암호화 전환을 책임지는 기업의 최고기술책임자(CTO)",
+    "businessModel": "엔터프라이즈 구독 모델로, 인프라 노드 수에 따라 월 500달러에서 2,000달러의 요금을 부과합니다.",
+    "marketStats": "기사에 규모 근거 없음",
+    "goToMarket": "포스트 양자 암호화 전환을 다루는 기술 메일링 리스트와 오픈소스 보안 커뮤니티에 초기 진단 도구를 무료 배포하여 고객 100명을 확보합니다.",
+    "unfairAdvantage": "오픈AI, 마이크로소프트, 구글 등 주요 빅테크가 공동으로 지지한 NIST의 PQC 표준 전환 시점에 맞춰 즉각적인 구현 도구를 제공합니다.",
+    "competitors": [
+      "WireGuard Project — 사전 공유 키 수동 설정 방식 제공",
+      "전통적 VPN 공급자 — 복합 키 교환 수동 구현 방식 적용",
+      "직접 경쟁 미확인"
+    ],
+    "risks": [
+      "NIST의 PQC 표준 채택 및 정부 지침의 이행 속도 지연",
+      "기존 레거시 시스템과의 호환성 문제",
+      "복잡한 암호화 알고리즘 변경에 대한 기업 보안 담당자의 피로감"
+    ],
+    "actionPlan": [
+      "NIST의 PQC 표준 알고리즘 목록 정의",
+      "와이어가드 프리셰어드 키 연동 시나리오 테스트",
+      "초기 전환 진단 스크립트 작성",
+      "보안 엔지니어 대상 피드백 수집"
+    ],
+    "recommendation": "미국 정부와 빅테크의 공동 성명이라는 명확한 규제 및 표준 변화를 타겟으로 삼아 실행 가능성이 높습니다. 다만 기업들이 실제 예산을 집행하기까지 시간이 걸릴 수 있어 초기 시장 진입 시 교육 비용이 발생할 수 있습니다.",
+    "searchQuery": "post quantum cryptography migration wireguard",
+    "novelty": {
+      "verdict": "NONE",
+      "reason": "HN 에서 비슷한 글을 찾지 못했다",
+      "evidence": [ ]
+    },
+    "sources": [
+      {
+        "clusterId": "openai:https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+      },
+      {
+        "clusterId": "hackernews:50733215",
+        "title": "AI adoption is an org design problem",
+        "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem"
+      },
+      {
+        "clusterId": "hackernews:50742477",
+        "title": "Anatomy of an AI Kill Chain",
+        "url": "https://ai-killchain.airwars.org"
+      },
+      {
+        "clusterId": "hackernews:50736464",
+        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+      },
+      {
+        "clusterId": "hackernews:50735572",
+        "title": "Anthropic and OpenAI should release their secret internal models",
+        "url": "https://dwarkesh.com/p/no-internal-external-gap"
+      },
+      {
+        "clusterId": "hackernews:50739428",
+        "title": "Sanders Declares a National Emergency on AI",
+        "url": "https://sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai"
+      },
+      {
+        "clusterId": "hackernews:50732125",
+        "title": "Gemini 4 Live and Gemini 4 Live Translate",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate"
+      },
+      {
+        "clusterId": "hackernews:50729515",
+        "title": "Objections to \"AI\"",
+        "url": "https://eugenrochko.com/robots"
+      },
+      {
+        "clusterId": "hackernews:50727922",
+        "title": "The bitter lesson ate your AI factory",
+        "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory"
+      },
+      {
+        "clusterId": "hackernews:50729675",
+        "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+        "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions"
+      },
+      {
+        "clusterId": "hackernews:50730923",
+        "title": "AI 'prepping' for the medium term",
+        "url": "https://anil.recoil.org/notes/ai-prepping"
+      },
+      {
+        "clusterId": "hackernews:50730306",
+        "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
+        "url": "https://pryzmera.com"
+      },
+      {
+        "clusterId": "hackernews:50736019",
+        "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+        "url": "https://therightsmonster.org"
+      },
+      {
+        "clusterId": "hackernews:50738805",
+        "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
+        "url": "https://tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana"
+      },
+      {
+        "clusterId": "hackernews:50730725",
+        "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+        "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu"
+      }
+    ]
+  }
+}
