@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T20:08:05.573Z",
+  "idea": {
+    "productName": "CipherShift",
+    "tagline": "취약한 타원곡선 암호를 찾아 양자내성 코드로 바꾼다",
+    "oneLineSummary": "사내 코드와 인프라에 숨은 레거시 암호화 알고리즘을 탐지하고 NIST 표준 양자내성암호로 자동 전환해 주는 개발 보안 솔루션을 기업 보안팀에 제공합니다.",
+    "problem": "AI의 암호 취약점 발견으로 양자내성암호 전환이 시급해졌습니다. 하지만 보안팀은 사내 코드와 서버에 흩어진 타원곡선 암호 라이브러리를 전수 추적하지 못하고 있습니다.",
+    "productDescription": "CipherShift는 깃허브 저장소와 클라우드 인프라 설정을 정적 분석하여 256비트 타원곡선 암호(ECC)를 전수 스캔합니다. 발견된 취약 암호 키와 레거시 프로토콜을 NIST 승인 양자내성암호(PQC) 라이브러리로 대체하는 수정 PR을 자동 생성합니다. 마이그레이션 일정 관리와 암호화 정책 준수 상태를 대시보드로 시각화하여 2027년 이전 규제 대응을 완료하도록 돕습니다.",
+    "keyFeatures": [
+      "사내 코드 타원곡선 암호 탐지",
+      "양자내성암호 대체 PR 자동 생성",
+      "인프라 TLS 암호화 스위트 감사",
+      "PQC 마이그레이션 일정 추적기"
+    ],
+    "persona": "미국 국방 규제나 정부 납품 기준을 맞춰야 하지만, 사내 백엔드 시스템과 네트워크 프로토콜의 레거시 암호 전수 조사에 일손이 부족한 B2B SaaS 기업의 CISO(최고정보보호책임자)입니다.",
+    "businessModel": "코드 저장소 및 서버 노드 수에 비례하는 구독형 B2B SaaS 모델입니다. 저장소 20개 기준 월 1,500달러의 스타터 플랜과 대규모 인프라 대상 연간 5만 달러 규모의 엔터프라이즈 라이선스를 제공합니다.",
+    "marketStats": "기사에 구체적인 시장 규모 수치는 언급되지 않았습니다. 다만 오픈AI와 앤트로픽이 주요 시스템 전환 시점을 2027년 상반기로 앞당기고 NSA가 양자내성암호(PQC) 조기 도입을 권고하면서 규제 대상 기업들의 즉각적인 전환 수요가 발생했습니다.",
+    "goToMarket": "오픈소스 레포지토리의 Curve25519 및 P-256 사용 실태를 무료로 검사해 주는 CLI 린터를 배포하여 초기 개발자 풀을 유입합니다. 동시에 NSA 자문 권고를 받는 정부 조달 업체 및 방산 계약자 커뮤니티를 직접 타깃하여 보안 감사 컨설팅과 함께 도입을 제안합니다.",
+    "unfairAdvantage": "오픈AI와 앤트로픽이 AI 모델을 통한 취약점 발견 사실을 공식 발표한 직후라 시장의 위기감이 극대화되어 있습니다. 기존 보안 도구들이 PQC 마이그레이션 전용 점검 룰셋을 완비하기 전에 선점하여 표준화된 점검 체계를 시장에 정착시킬 수 있습니다.",
+    "competitors": [
+      "Snyk — 취약점 감지 위주 · 양자내성암호 전용 대체 코드 미제공",
+      "SonarQube — 일반 정적 분석 도구 · 하드웨어 및 TLS 인프라 암호화 감사 부재",
+      "수작업 보안 감사 — 전문 인력 의존 · 수백 개 레포지토리 전수 점검 지연"
+    ],
+    "risks": [
+      "PQC 표준 라이브러리의 성능 저하 및 연산 비용 증가 이슈",
+      "깃허브나 주요 클라우드가 자체 무료 마이그레이션 도구 내장",
+      "기업들의 레거시 암호 교체 일정 지연 및 안일한 보안 인식"
+    ],
+    "actionPlan": [
+      "256비트 ECC 패턴을 탐지하는 오픈소스 정적 분석 AST 파서 프로토타입 개발",
+      "기존 오픈소스 프로젝트 100개를 대상으로 타원곡선 암호 사용 현황 벤치마크 리포트 작성",
+      "미국 정부 납품 보안 담당자 10명과 인터뷰를 진행하여 암호 전환 우선순위 및 예산 파악",
+      "자동 PQC 교체 PR 생성 기능을 탑재한 깃허브 액션 알파 버전 출시"
+    ],
+    "recommendation": "오픈AI와 앤트로픽의 공식 발표로 전 세계 암호 체계 전환 일정이 2027년으로 앞당겨져 확실한 초기 시장 진입 기회가 열렸습니다. 다만 단순 스캐너에 머물면 대형 클라우드 및 형상관리 플랫폼의 기본 기능에 흡수될 위험이 큽니다. 따라서 단순 탐지를 넘어 실제 코드베이스의 호환성을 깨뜨리지 않고 안전하게 PQC로 치환하는 자동 리팩터링 정밀도를 조기에 확보해야 합니다.",
+    "searchQuery": "post quantum cryptography migration",
+    "novelty": {
+      "verdict": "SIMILAR",
+      "reason": "HN 에서 비슷한 글 19건 · 근거는 상위 5건 — 최고 7점으로 크게 화제가 되지는 않았다",
+      "evidence": [
+        {
+          "title": "Google sets a timeline for post-quantum cryptography migration to 2029",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/cryptography-migration-timeline/",
+          "points": 7
+        },
+        {
+          "title": "AWS post-quantum cryptography migration plan",
+          "url": "https://aws.amazon.com/blogs/security/aws-post-quantum-cryptography-migration-plan/",
+          "points": 5
+        },
+        {
+          "title": "Post-Quantum Cryptography Migration at Meta: Framework, Lessons, and Takeaways",
+          "url": "https://engineering.fb.com/2026/04/16/security/post-quantum-cryptography-migration-at-meta-framework-lessons-and-takeaways/",
+          "points": 4
+        },
+        {
+          "title": "U.S. Federal Agencies Brace for $7.1B Post-Quantum Cryptography Migration",
+          "url": "https://thequantuminsider.com/2024/08/12/white-house-report-u-s-federal-agencies-brace-for-7-1-billion-post-quantum-cryptography-migration/",
+          "points": 4
+        },
+        {
+          "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+          "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+          "points": 4
+        }
+      ]
+    },
+    "sources": [
+      {
+        "clusterId": "openai:https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      },
+      {
+        "clusterId": "hackernews:50774578",
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "url": "https://mistral.ai/products/vibe"
+      },
+      {
+        "clusterId": "hackernews:50768834",
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "url": "https://echo.ls/dots-cwc"
+      },
+      {
+        "clusterId": "hackernews:50773686",
+        "title": "Claude refuses to share information on Dario Amodei's wife",
+        "url": "https://reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario"
+      },
+      {
+        "clusterId": "hackernews:50765531",
+        "title": "Who is accountable for the acts of AI systems?",
+        "url": "https://harvardmagazine.com/ai/ai-legal-responsibility"
+      },
+      {
+        "clusterId": "hackernews:50762585",
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "url": "https://an.dywa.ng/ecc.html"
+      },
+      {
+        "clusterId": "hackernews:50769342",
+        "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+      },
+      {
+        "clusterId": "hackernews:50764475",
+        "title": "Claude still falls for old jailbreak exploits",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+      },
+      {
+        "clusterId": "hackernews:50760520",
+        "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+        "url": "https://reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai"
+      },
+      {
+        "clusterId": "hackernews:50773105",
+        "title": "OpenAI mcpfs: MCP Filesystem Tools",
+        "url": "https://github.com/openai/mcpfs"
+      },
+      {
+        "clusterId": "hackernews:50760716",
+        "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+        "url": "https://theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+      },
+      {
+        "clusterId": "hackernews:50773867",
+        "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+        "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442"
+      },
+      {
+        "clusterId": "hackernews:50767519",
+        "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+        "url": "https://newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice"
+      },
+      {
+        "clusterId": "hackernews:50765700",
+        "title": "Measuring model capabilities for pacing the frontier",
+        "url": "https://anthropic.com/research/measuring-capabilities-pacing-frontier"
+      },
+      {
+        "clusterId": "hackernews:50774533",
+        "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+        "url": "https://ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada"
+      }
+    ]
+  }
+}
