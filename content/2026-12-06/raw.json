@@ -1,0 +1,885 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T20:01:02.882Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 1
+    },
+    {
+      "name": "google-deepmind",
+      "ok": false,
+      "itemCount": 0,
+      "error": "Invalid XML: Error on line 1: Content is not allowed in prolog."
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 3,
+      "filtered": 1
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 4,
+      "filtered": 1
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 3
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 32,
+      "filtered": 15
+    }
+  ],
+  "clusters": [
+    {
+      "id": "openai:https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "representativeId": "openai:https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "source": "openai",
+          "publishedAt": "2026-12-05T09:00:00.000Z",
+          "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+          "trust": 1.0,
+          "signals": {
+            "points": 90,
+            "comments": 3,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50775658"
+          }
+        },
+        {
+          "id": "hackernews:50775641",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://anthropic.com/news/joint-statement-cryptography",
+          "source": "hackernews",
+          "publishedAt": "2026-12-05T17:22:31.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1209,
+            "comments": 805,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50775641"
+          }
+        },
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+          "title": "Quoting Joint statement from OpenAI and Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-05T18:13:53.000Z",
+          "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠ . — Joint statement from OpenAI and Anthropic , on recent advances in cryptography Tags: anthropic , ai-security-research , openai , cryptography , ai",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-05T20:22:40.000Z",
+          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+          "trust": 0.6,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "url": "https://theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-05T19:49:32.000Z",
+          "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 7.603592347601323,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 2.5,
+        "recency": 0.603592347601323,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "hackernews:50777949",
+      "representativeId": "hackernews:50777949",
+      "items": [
+        {
+          "id": "hackernews:50777949",
+          "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+          "source": "hackernews",
+          "publishedAt": "2026-12-05T21:20:56.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 196,
+            "comments": 86,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50777949"
+          }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+          "title": "YouTube is demonetizing AI music",
+          "url": "https://theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-06T16:21:15.000Z",
+          "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 5.8777858225654835,
+      "breakdown": {
+        "hnPoints": 1.6997067669498997,
+        "hnComments": 0.8420990676715653,
+        "mentions": 0.8333333333333333,
+        "recency": 1.3026466546106847,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50783703",
+      "representativeId": "hackernews:50783703",
+      "items": [
+        {
+          "id": "hackernews:50783703",
+          "title": "LLM UI Smells and How to Avoid Them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "hackernews",
+          "publishedAt": "2026-12-06T13:36:11.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 436,
+            "comments": 193,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50783703"
+          }
+        }
+      ],
+      "score": 5.3210483272592235,
+      "breakdown": {
+        "hnPoints": 1.9560297359147707,
+        "hnComments": 0.9933161020136931,
+        "mentions": 0.0,
+        "recency": 1.17170248933076,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50784182",
+      "representativeId": "hackernews:50784182",
+      "items": [
+        {
+          "id": "hackernews:50784182",
+          "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+          "source": "hackernews",
+          "publishedAt": "2026-12-06T14:46:23.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 272,
+            "comments": 141,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50784182"
+          }
+        }
+      ],
+      "score": 5.16485271356729,
+      "breakdown": {
+        "hnPoints": 1.804673387366797,
+        "hnComments": 0.9344789981941682,
+        "mentions": 0.0,
+        "recency": 1.2257003280063246,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50781297",
+      "representativeId": "hackernews:50781297",
+      "items": [
+        {
+          "id": "hackernews:50781297",
+          "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+          "source": "hackernews",
+          "publishedAt": "2026-12-06T05:37:18.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 375,
+            "comments": 121,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50781297"
+          }
+        }
+      ],
+      "score": 4.875178505968532,
+      "breakdown": {
+        "hnPoints": 1.9076612051566586,
+        "hnComments": 0.9058542037499879,
+        "mentions": 0.0,
+        "recency": 0.8616630970618854,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50777628",
+      "representativeId": "hackernews:50777628",
+      "items": [
+        {
+          "id": "hackernews:50777628",
+          "title": "Anthropic is not living up to its ideals",
+          "url": "https://lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+          "source": "hackernews",
+          "publishedAt": "2026-12-05T20:43:01.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 392,
+            "comments": 273,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50777628"
+          }
+        }
+      ],
+      "score": 4.733415153771075,
+      "breakdown": {
+        "hnPoints": 1.921887767933943,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.611527385837132,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50774578",
+      "representativeId": "hackernews:50774578",
+      "items": [
+        {
+          "id": "hackernews:50774578",
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe",
+          "source": "hackernews",
+          "publishedAt": "2026-12-05T15:38:36.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 475,
+            "comments": 161,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50774578"
+          }
+        }
+      ],
+      "score": 4.645854413311267,
+      "breakdown": {
+        "hnPoints": 1.9835317708662574,
+        "hnComments": 0.9593256324940144,
+        "mentions": 0.0,
+        "recency": 0.5029970099509952,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50778976",
+      "representativeId": "hackernews:50778976",
+      "items": [
+        {
+          "id": "hackernews:50778976",
+          "title": "I gave Claude a $100 drone and some instructions",
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "source": "hackernews",
+          "publishedAt": "2026-12-05T23:13:03.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 310,
+            "comments": 118,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50778976"
+          }
+        }
+      ],
+      "score": 4.621100429228732,
+      "breakdown": {
+        "hnPoints": 1.846600160553064,
+        "hnComments": 0.9011594799780448,
+        "mentions": 0.0,
+        "recency": 0.6733407886976228,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50779417",
+      "representativeId": "hackernews:50779417",
+      "items": [
+        {
+          "id": "hackernews:50779417",
+          "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "url": "https://ghollbeck.github.io/claude-coke-blog",
+          "source": "hackernews",
+          "publishedAt": "2026-12-06T00:06:27.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 122,
+            "comments": 80,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50779417"
+          }
+        }
+      ],
+      "score": 4.2736132711185615,
+      "breakdown": {
+        "hnPoints": 1.548170907766744,
+        "hnComments": 0.8286246464906233,
+        "mentions": 0.0,
+        "recency": 0.6968177168611935,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50785466",
+      "representativeId": "hackernews:50785466",
+      "items": [
+        {
+          "id": "hackernews:50785466",
+          "title": "Mid-conversation system instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+          "source": "hackernews",
+          "publishedAt": "2026-12-06T17:08:35.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 51,
+            "comments": 10,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50785466"
+          }
+        }
+      ],
+      "score": 4.2661676588200805,
+      "breakdown": {
+        "hnPoints": 1.271189988341675,
+        "hnComments": 0.4521511235672025,
+        "mentions": 0.0,
+        "recency": 1.342826546911203,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50773686",
+      "representativeId": "hackernews:50773686",
+      "items": [
+        {
+          "id": "hackernews:50773686",
+          "title": "Claude refuses to share information on Dario Amodei's wife",
+          "url": "https://reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+          "source": "hackernews",
+          "publishedAt": "2026-12-05T14:04:26.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 161,
+            "comments": 82,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50773686"
+          }
+        }
+      ],
+      "score": 4.143498144784985,
+      "breakdown": {
+        "hnPoints": 1.6367761613027223,
+        "hnComments": 0.8332239394875417,
+        "mentions": 0.0,
+        "recency": 0.47349804399472123,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50780294",
+      "representativeId": "hackernews:50780294",
+      "items": [
+        {
+          "id": "hackernews:50780294",
+          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "source": "hackernews",
+          "publishedAt": "2026-12-06T02:30:00.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 105,
+            "comments": 35,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50780294"
+          }
+        }
+      ],
+      "score": 4.140097408702829,
+      "breakdown": {
+        "hnPoints": 1.5003167381952176,
+        "hnComments": 0.675714295252094,
+        "mentions": 0.0,
+        "recency": 0.7640663752555172,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50773867",
+      "representativeId": "hackernews:50773867",
+      "items": [
+        {
+          "id": "hackernews:50773867",
+          "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+          "source": "hackernews",
+          "publishedAt": "2026-12-05T14:23:49.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 148,
+            "comments": 59,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50773867"
+          }
+        }
+      ],
+      "score": 4.061326070866253,
+      "breakdown": {
+        "hnPoints": 1.6098643615435815,
+        "hnComments": 0.7720364250601922,
+        "mentions": 0.0,
+        "recency": 0.4794252842624783,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50780803",
+      "representativeId": "hackernews:50780803",
+      "items": [
+        {
+          "id": "hackernews:50780803",
+          "title": "Time to Replace the Managers with AI?",
+          "url": "https://openexecutive.ai",
+          "source": "hackernews",
+          "publishedAt": "2026-12-06T03:58:28.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 47,
+            "comments": 62,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50780803"
+          }
+        }
+      ],
+      "score": 4.035379002673565,
+      "breakdown": {
+        "hnPoints": 1.2454387323116143,
+        "hnComments": 0.781236379619714,
+        "mentions": 0.0,
+        "recency": 0.8087038907422363,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50773105",
+      "representativeId": "hackernews:50773105",
+      "items": [
+        {
+          "id": "hackernews:50773105",
+          "title": "OpenAI mcpfs: MCP Filesystem Tools",
+          "url": "https://github.com/openai/mcpfs",
+          "source": "hackernews",
+          "publishedAt": "2026-12-05T13:06:08.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 133,
+            "comments": 59,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50773105"
+          }
+        }
+      ],
+      "score": 4.003872789962952,
+      "breakdown": {
+        "hnPoints": 1.5757278876318657,
+        "hnComments": 0.7720364250601922,
+        "mentions": 0.0,
+        "recency": 0.45610847727089415,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50778581",
+      "representativeId": "hackernews:50778581",
+      "items": [
+        {
+          "id": "hackernews:50778581",
+          "title": "“I know better than you”: Evaluating silent instruction overrides",
+          "url": "https://roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "source": "hackernews",
+          "publishedAt": "2026-12-05T22:28:18.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 70,
+            "comments": 53,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50778581"
+          }
+        }
+      ],
+      "score": 3.977831428050604,
+      "breakdown": {
+        "hnPoints": 1.3713849028644205,
+        "hnComments": 0.7521694708713587,
+        "mentions": 0.0,
+        "recency": 0.6542770543148244,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50773386",
+      "representativeId": "hackernews:50773386",
+      "items": [
+        {
+          "id": "hackernews:50773386",
+          "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "hackernews",
+          "publishedAt": "2026-12-05T13:36:57.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 106,
+            "comments": 44,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50773386"
+          }
+        }
+      ],
+      "score": 3.8863475056813352,
+      "breakdown": {
+        "hnPoints": 1.503337595620365,
+        "hnComments": 0.7177906146760656,
+        "mentions": 0.0,
+        "recency": 0.4652192953849044,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50780801",
+      "representativeId": "hackernews:50780801",
+      "items": [
+        {
+          "id": "hackernews:50780801",
+          "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+          "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+          "source": "hackernews",
+          "publishedAt": "2026-12-06T03:58:14.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 37,
+            "comments": 32,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50780801"
+          }
+        }
+      ],
+      "score": 3.8381704855524914,
+      "breakdown": {
+        "hnPoints": 1.1702804072117703,
+        "hnComments": 0.6593072851898583,
+        "mentions": 0.0,
+        "recency": 0.8085827931508625,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50774533",
+      "representativeId": "hackernews:50774533",
+      "items": [
+        {
+          "id": "hackernews:50774533",
+          "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "url": "https://ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+          "source": "hackernews",
+          "publishedAt": "2026-12-05T15:34:07.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 82,
+            "comments": 12,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50774533"
+          }
+        }
+      ],
+      "score": 3.6068276476471244,
+      "breakdown": {
+        "hnPoints": 1.421624769510638,
+        "hnComments": 0.4836511198071519,
+        "mentions": 0.0,
+        "recency": 0.5015517583293342,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50774350",
+      "representativeId": "hackernews:50774350",
+      "items": [
+        {
+          "id": "hackernews:50774350",
+          "title": "Nepotism at Anthropic",
+          "url": "https://reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic",
+          "source": "hackernews",
+          "publishedAt": "2026-12-05T15:16:06.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 49,
+            "comments": 18,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50774350"
+          }
+        }
+      ],
+      "score": 3.5095658978210444,
+      "breakdown": {
+        "hnPoints": 1.2585719416082857,
+        "hnComments": 0.5552083144780106,
+        "mentions": 0.0,
+        "recency": 0.49578564173474815,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50775498",
+      "representativeId": "hackernews:50775498",
+      "items": [
+        {
+          "id": "hackernews:50775498",
+          "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+          "url": "https://xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa",
+          "source": "hackernews",
+          "publishedAt": "2026-12-05T17:04:27.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 60,
+            "comments": 6,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50775498"
+          }
+        }
+      ],
+      "score": 3.4209593573597,
+      "breakdown": {
+        "hnPoints": 1.3225460314932675,
+        "hnComments": 0.3669240563744024,
+        "mentions": 0.0,
+        "recency": 0.5314892694920297,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50774037",
+      "representativeId": "hackernews:50774037",
+      "items": [
+        {
+          "id": "hackernews:50774037",
+          "title": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
+          "url": "https://github.com/haschka/qe",
+          "source": "hackernews",
+          "publishedAt": "2026-12-05T14:41:55.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 36,
+            "comments": 11,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50774037"
+          }
+        }
+      ],
+      "score": 3.3152859262507723,
+      "breakdown": {
+        "hnPoints": 1.1617007267081247,
+        "hnComments": 0.46855813362943827,
+        "mentions": 0.0,
+        "recency": 0.4850270659132089,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50774430",
+      "representativeId": "hackernews:50774430",
+      "items": [
+        {
+          "id": "hackernews:50774430",
+          "title": "AI data centers are paying up to 20x more than homebuilders for land",
+          "url": "https://fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+          "source": "hackernews",
+          "publishedAt": "2026-12-05T15:23:40.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 30,
+            "comments": 2,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50774430"
+          }
+        }
+      ],
+      "score": 3.010134112018916,
+      "breakdown": {
+        "hnPoints": 1.1047787646979528,
+        "hnComments": 0.2071561616226558,
+        "mentions": 0.0,
+        "recency": 0.49819918569830723,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "title": "Apple could build an App Store for AI agents",
+          "url": "https://theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-06T19:11:59.000Z",
+          "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.353501160093536,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.453501160093536,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-06T16:32:36.000Z",
+          "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.212170382030941,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.3121703820309412,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/5/datasette-agent",
+          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-05T23:57:34.000Z",
+          "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite , youtube , ai , datasette , generative-ai , llms , datasette-agent , datasette-charts",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.742856219195648,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6928562191956483,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/5/datasette-llm",
+          "title": "datasette-llm 0.2a0",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-05T23:12:52.000Z",
+          "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , llms",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.723261565473359,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6732615654733591,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-05T18:51:03.000Z",
+          "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.4691244927697413,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5691244927697415,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "representativeId": "theverge-ai:https://theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+          "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+          "url": "https://theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-05T15:00:00.000Z",
+          "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.390689052055166,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.490689052055166,
+        "sourceTrust": 0.8999999999999999
+      }
+    }
+  ],
+  "selectedIds": [
+    "openai:https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "hackernews:50777949",
+    "hackernews:50783703",
+    "hackernews:50784182",
+    "hackernews:50781297"
+  ]
+}

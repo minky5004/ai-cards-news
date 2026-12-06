@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T20:07:25.732Z",
+  "idea": {
+    "productName": "PqShield",
+    "tagline": "오픈SSH 포스트 퀀텀 암호화로 마이그레이션을 앞당긴다",
+    "oneLineSummary": "오픈AI와 앤트로픽이 발견한 암호화 취약점과 오픈SSH의 최신 ML-DSA 지원에 맞춰 기업 시스템을 포스트 퀀텀 암호화로 전환하는 도구를 제공합니다.",
+    "problem": "연구원들이 오픈AI와 앤트로픽 모델을 테스트하다 암호화의 기초 수학적 취약점을 발견했습니다. 기업들은 다가올 2027년 상반기 이전 마이그레이션 압박 속에서 자체 시스템의 암호 체계를 교체해야 하는 과제에 막혀 있습니다.",
+    "productDescription": "오픈SSH의 복합 ML-DSA 87 및 ECDSA p384 지원 추가에 발맞추어, 기업 서버와 인프라의 암호화 표준을 포스트 퀀텀 알고리즘으로 자동 전환하는 도구를 만듭니다. 오픈AI와 앤트로픽이 강조한 바와 같이 2027년 상반기 마이그레이션 시한에 맞춰 핵심 시스템을 조기에 보호합니다. 암호화 수학적 원리의 변경에 따른 시스템 오류를 사전에 진단하고 대책을 세웁니다.",
+    "keyFeatures": [
+      "포스트 퀀텀 암호 자동 마이그레이션",
+      "오픈SSH ML-DSA 취약점 사전 진단",
+      "2027년 상반기 전환 시한 관리"
+    ],
+    "persona": "보안 및 인프라 마이그레이션을 책임지는 기업의 최고정보보호책임자(CISO)",
+    "businessModel": "서버 대수 및 마이그레이션 노드 수에 따른 월 구독 모델로, 기업당 월 500달러에서 2000달러를 과금합니다.",
+    "marketStats": "기사에 규모 근거 없음",
+    "goToMarket": "오픈SSH의 ML-DSA 87 및 ECDSA p384 업데이트에 관심을 가지는 보안 엔지니어 커뮤니티와 깃허브 오픈소스 기여자들을 대상으로 초기 고객을 확보합니다.",
+    "unfairAdvantage": "오픈AI와 앤트로픽의 공동 성명과 오픈SSH의 최신 포스트 퀀텀 암호화 업데이트 사실을 직접 결합하여 가장 시급한 보안 전환 수요를 선점합니다.",
+    "competitors": [
+      "수동 암호화 교체 — 오픈SSH 설정 및 수학적 원리 검증을 직접 수행해야 함",
+      "기존 인증서 관리 도구 — 포스트 퀀텀 표준(ML-DSA) 마이그레이션을 지원하지 않음"
+    ],
+    "risks": [
+      "정부 및 연구소의 권고안 변경에 따른 표준 수정 소요",
+      "오픈소스 오픈SSH의 급격한 코드 변경으로 인한 호환성 문제",
+      "기업들이 2027년 상반기까지 마이그레이션을 미루는 태도"
+    ],
+    "actionPlan": [
+      "오픈SSH의 ML-DSA 87 및 ECDSA p384 커밋 내역 분석",
+      "오픈AI와 앤트로픽이 지적한 수학적 암호 취약점 범위 문서화",
+      "초기 기업 대상 포스트 퀀텀 마이그레이션 진단 스크립트 작성",
+      "보안 커뮤니티에 취약점 대응 가이드 배포"
+    ],
+    "recommendation": "오픈AI와 앤트로픽의 공동 성명과 오픈SSH 업데이트라는 명확한 시의성을 확보하고 있습니다. 다만 기업들이 실제 마이그레이션 예산을 집행할 때까지 시간이 걸릴 수 있으므로 진단 도구 중심으로 접근해야 합니다.",
+    "searchQuery": "post quantum cryptography openssh mldsa migration",
+    "novelty": {
+      "verdict": "NONE",
+      "reason": "HN 에서 비슷한 글을 찾지 못했다",
+      "evidence": [ ]
+    },
+    "sources": [
+      {
+        "clusterId": "openai:https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      },
+      {
+        "clusterId": "hackernews:50777949",
+        "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+        "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors"
+      },
+      {
+        "clusterId": "hackernews:50783703",
+        "title": "LLM UI Smells and How to Avoid Them",
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+      },
+      {
+        "clusterId": "hackernews:50784182",
+        "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+        "url": "https://twitter.com/ns123abc/status/2128911006709457268"
+      },
+      {
+        "clusterId": "hackernews:50781297",
+        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+      },
+      {
+        "clusterId": "hackernews:50777628",
+        "title": "Anthropic is not living up to its ideals",
+        "url": "https://lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
+      },
+      {
+        "clusterId": "hackernews:50774578",
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "url": "https://mistral.ai/products/vibe"
+      },
+      {
+        "clusterId": "hackernews:50778976",
+        "title": "I gave Claude a $100 drone and some instructions",
+        "url": "https://oleksgorpynich.com/blog/claude-drone"
+      },
+      {
+        "clusterId": "hackernews:50779417",
+        "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+        "url": "https://ghollbeck.github.io/claude-coke-blog"
+      },
+      {
+        "clusterId": "hackernews:50785466",
+        "title": "Mid-conversation system instructions in the Gemini API",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
+      },
+      {
+        "clusterId": "hackernews:50773686",
+        "title": "Claude refuses to share information on Dario Amodei's wife",
+        "url": "https://reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario"
+      },
+      {
+        "clusterId": "hackernews:50780294",
+        "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+      },
+      {
+        "clusterId": "hackernews:50773867",
+        "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+        "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442"
+      },
+      {
+        "clusterId": "hackernews:50780803",
+        "title": "Time to Replace the Managers with AI?",
+        "url": "https://openexecutive.ai"
+      },
+      {
+        "clusterId": "hackernews:50773105",
+        "title": "OpenAI mcpfs: MCP Filesystem Tools",
+        "url": "https://github.com/openai/mcpfs"
+      }
+    ]
+  }
+}
