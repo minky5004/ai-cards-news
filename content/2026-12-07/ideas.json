@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-08T01:42:13.960Z",
+  "idea": {
+    "productName": "QueryGate",
+    "tagline": "검색창의 AI 요약을 걷어내고 원문 탐색만 남긴다",
+    "oneLineSummary": "구글 검색의 생성 AI 답변을 차단하고 1차 출처 탐색을 유도하는 공교육 기기 전용 네트워크 필터링 솔루션을 교육청에 제공합니다.",
+    "problem": "빅테크 검색 엔진이 정답 요약을 강제해 학생들의 비판적 사고와 탐색 훈련이 가로막힙니다. 학교는 구글 생태계에 묶여 있으면서도 무단 AI 도입에 맞설 대안 통제 수단이 부족합니다.",
+    "productDescription": "학교 배포 기기(크롬북 등)에서 구글 검색을 실행할 때 생성형 AI 오버뷰와 챗봇 영역만 실시간으로 격리·제거하는 DNS 프록시 게이트웨이입니다. 검색 결과에서 즉답을 가리는 대신 원문 문서와 공인 출처로 직접 이동하도록 유도하여 학생들의 비판적 사고 과정을 보존합니다. 학교 관리자는 구글 클래스룸 계정 연동을 통해 학년별, 과목별로 AI 허용 여부를 세부 제어할 수 있습니다. 빅테크 기업의 AI 강제 정책에 종속되지 않고 교육청 자체의 디지털 교육 가이드라인을 강제할 수 있는 독립 기술 계층을 제공합니다.",
+    "keyFeatures": [
+      "검색 결과 내 AI 요약 영역 원천 차단",
+      "원문 링크 기반 탐색 질문 자동 생성",
+      "구글 클래스룸 계정 단위 정책 적용",
+      "학생별 출처 탐색 시간 및 경로 분석"
+    ],
+    "persona": "구글 검색 내 AI 기능 차단 조치를 발표하고 빅테크의 서비스 중단 위협 속에서 대안을 찾고 있는 뉴욕시 교육청(NYC Schools) 정보화 총괄 디렉터입니다.",
+    "businessModel": "공립 학군 및 사립학교 대상 기기당 연간 3달러(학생 1인당 연 3~5달러 선)의 B2G SaaS 구독 라이선스로 과금합니다.",
+    "marketStats": "기사에 구체적인 시장 규모 수치 근거는 없습니다. 단, 기사 본문 기준 미국 최대 교육구인 뉴욕시 교육청이 학생 대상 생성형 AI 전면 규제 및 검색 내 AI 차단에 나선 상태입니다.",
+    "goToMarket": "뉴욕시 교육청이 소집한 70여 명의 교육자·학부모 태스크포스 위원들과 접촉해 파일럿 테스트를 제안하고, 크롬 엔터프라이즈 확장 프로그램 형태로 학군 내 시험 학급 100곳에 즉시 무료 배포합니다.",
+    "unfairAdvantage": "빅테크 플랫폼이 강제하는 AI 기능을 학교 네트워크 계층에서 우회 차단하는 특화 프록시 규칙 세트를 선제적으로 확보해 구글 검색 계정 정지 압박 없이도 교육 자율성을 지켜줍니다.",
+    "competitors": [
+      "GoGuardian — K-12 웹 유해사이트 차단 중심 · 검색 엔진 내부 AI 블록 미지원",
+      "Securly — 학교 보안 DNS 중심 · 검색 결과 내 생성형 AI 선택적 제거 기능 부재",
+      "DuckDuckGo — 자체 독립 검색 엔진 · 학교의 기존 구글 클래스룸 워크플로 대체 불가"
+    ],
+    "risks": [
+      "구글이 검색 결과 웹 프론트엔드 DOM 구조를 암호화하거나 변경해 스크래핑 기반 차단을 무력화할 위험",
+      "구글이 AI 오버뷰 비활성화 기기에 대해 학교 구글 워크스페이스 계정 연동 자체를 강제 해지할 규제적 위험",
+      "초·중·고 교육청의 조달 및 계약 심사 기간이 길어 초기 현금 흐름 확보가 지연될 위험"
+    ],
+    "actionPlan": [
+      "구글 검색의 AI Overview DOM 요소를 안정적으로 블라인드 처리하는 크롬 브라우저 확장 프로토타입 제작",
+      "뉴욕 공립학교 현직 교사 10명을 대상으로 AI 검색 답변 차단 시 학생 탐색 과제 수행도 인터뷰 진행",
+      "구글 클래스룸 API를 통한 학급 단위 정책 연동 기술 검증(PoC) 완료",
+      "뉴욕시 교육청 AI 실무 TF 공개 청문회에 솔루션 제안서 제출"
+    ],
+    "recommendation": "빅테크의 일방적인 AI 기능 강제와 공교육 현장의 교육 철학 간 충돌 지점을 정확히 공략한 시의적절한 사업입니다. 다만 구글이 플랫폼 접근 권한을 빌미로 학교를 직접 압박할 경우 게이트웨이 방식의 지속 가능성에 기술적 위험이 따르므로 단순 차단을 넘어 탐색 교육 도구로의 기능 확장이 필수적입니다.",
+    "searchQuery": "k12 search ai filter",
+    "novelty": {
+      "verdict": "SIMILAR",
+      "reason": "HN 에서 비슷한 글 6건 · 근거는 상위 5건 — 최고 147점으로 크게 화제가 되지는 않았다",
+      "evidence": [
+        {
+          "title": "Launch HN: Channel3 (YC S25) – A database of every product on the internet",
+          "url": "https://news.ycombinator.com/item?id=44962881",
+          "points": 147
+        },
+        {
+          "title": "Show HN: I built a search engine for all domains on the internet",
+          "url": "https://domainexplorer.io",
+          "points": 5
+        },
+        {
+          "title": "Show HN: Open-Source Configurable AI Agents for Company Research",
+          "url": "https://github.com/DimiMikadze/Mira",
+          "points": 3
+        },
+        {
+          "title": "Show HN: Modern office furniture catalog built with Next.js",
+          "url": "https://www.ofistek.com.tr/",
+          "points": 2
+        },
+        {
+          "title": "We built an AI-powered voice tool to boost sales",
+          "url": "https://news.ycombinator.com/item?id=43928374",
+          "points": 2
+        }
+      ]
+    },
+    "sources": [
+      {
+        "clusterId": "hackernews:50783703",
+        "title": "LLM UI smells and how to avoid them",
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+      },
+      {
+        "clusterId": "hackernews:50799662",
+        "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+        "url": "https://cohere.com/blog/transcribe-2"
+      },
+      {
+        "clusterId": "hackernews:50787397",
+        "title": "NSA weighing restrictions on AI-powered cryptography work",
+        "url": "https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06"
+      },
+      {
+        "clusterId": "hackernews:50788769",
+        "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+        "url": "https://twitter.com/game00dev/status/2129709935953076495"
+      },
+      {
+        "clusterId": "hackernews:50798847",
+        "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+        "url": "https://thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology"
+      },
+      {
+        "clusterId": "hackernews:50802529",
+        "title": "AI circular financing, mapped: is there an AI bubble?",
+        "url": "https://ai-circular-economy.com"
+      },
+      {
+        "clusterId": "hackernews:50792109",
+        "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+        "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+      },
+      {
+        "clusterId": "hackernews:50784182",
+        "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+        "url": "https://twitter.com/ns123abc/status/2128911006709457268"
+      },
+      {
+        "clusterId": "hackernews:50790856",
+        "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+        "url": "https://inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246"
+      },
+      {
+        "clusterId": "hackernews:50787125",
+        "title": "Learnings from running an LLM honeypot network",
+        "url": "https://vectoral.com/blog/llm-honeypot-network"
+      },
+      {
+        "clusterId": "hackernews:50785466",
+        "title": "Mid-conversation system instructions in the Gemini API",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
+      },
+      {
+        "clusterId": "hackernews:50785564",
+        "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+        "url": "https://opsh.dev"
+      },
+      {
+        "clusterId": "hackernews:50787683",
+        "title": "StudyBolt – Every AI study tool combined into one platform",
+        "url": "https://studybolt.ai"
+      },
+      {
+        "clusterId": "techcrunch-ai:https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+        "title": "Suno wants to redefine what counts as AI-generated music with new label",
+        "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label"
+      }
+    ]
+  }
+}
