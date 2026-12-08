@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T23:21:33.404Z",
+  "idea": {
+    "productName": "LoopSieve",
+    "tagline": "에이전트가 반복해 읽는 토큰 낭비를 절반으로 쳐낸다",
+    "oneLineSummary": "자율 코딩 에이전트 개발팀을 위해 도구 호출 시 누적되는 이전 작업 기록을 지능형으로 축약해 주는 API 프록시 소프트웨어를 판매합니다.",
+    "problem": "자율 에이전트가 도구를 호출할 때마다 이전 작업을 수십 번 다시 읽으며 요청당 8만 토큰 이상을 낭비합니다. 이로 인해 개발팀의 API 청구 비용이 매월 수백 달러씩 폭증합니다.",
+    "productDescription": "자율 에이전트 프레임워크와 LLM 공급자 사이에 위치하는 경량 컨텍스트 최적화 프록시를 구축합니다. 에이전트 루프가 도구 실행 결과와 이전 프롬프트를 재전송할 때 중복되거나 불필요해진 히스토리를 파싱해 핵심 상태만 압축합니다. 개발자는 기존 API 엔드포인트 URL만 변경하여 코드 수정 없이 즉시 토큰 소모량을 대폭 줄일 수 있습니다. 또한 민감한 소스코드 노출을 제어하는 인라인 마스킹 규칙을 함께 지원합니다.",
+    "keyFeatures": [
+      "반복 루프 히스토리 자동 압축",
+      "요청당 토큰 8만 개 낭비 방지",
+      "코드 수정 없는 엔드포인트 교체",
+      "민감 소스코드 인라인 필터링"
+    ],
+    "persona": "자율 코딩 에이전트 워크플로를 구축해 팀에 배포했으나 월 API 비용이 500달러를 넘어가 사내 확장에 제동이 걸린 5년 차 스타트업 테크 리드입니다.",
+    "businessModel": "월 구독형 SaaS 및 온프레미스 프록시 라이선스로 판매합니다. 절감된 토큰 비용의 15%를 수취하거나, 개발자당 월 29달러의 고정 요금제를 기본 모델로 제안합니다.",
+    "marketStats": "OpenRouter 통계에 따르면 2026년 11월 기준 전체 플랫폼 토큰 트래픽의 79%가 자율 에이전트에서 발생하며 주간 처리량은 250조 토큰에 달합니다. 또한 에이전트 요청당 평균 토큰 소모량은 86,200토큰으로 일반 인간 요청(3,500토큰)의 24배에 이릅니다. 전체 소프트웨어 시장 규모의 절대액 수치는 기사에 근거가 없습니다.",
+    "goToMarket": "에이전트 비용 폭증을 호소하는 OpenRouter 및 오픈소스 에이전트 디스코드와 GitHub 커뮤니티에서 오픈소스 프록시 CLI를 무료 배포해 100명의 개발자를 확보합니다.",
+    "unfairAdvantage": "2026년 들어 에이전트 트래픽 비중이 19%에서 79%로 급증하며 에이전트의 자기 재독 병목이 주요 비용 원인으로 떠오른 바로 지금, LLM 벤더가 스스로 매출을 깎는 압축 프록시를 내놓기 전에 독립 미들웨어로서 선점할 수 있습니다.",
+    "competitors": [
+      "OpenRouter — 다중 모델 라우팅 제공 · 에이전트 루프 컨텍스트 압축 미지원",
+      "GitHub Copilot — 통합 개발 환경 제공 · 에이전트 다중 도구 재독 토큰 낭비 미제거",
+      "LiteLLM — 멀티 LLM 호출 프록시 · 에이전트 특화 히스토리 프루닝 부재"
+    ],
+    "risks": [
+      "LLM 벤더의 자체 프롬프트 캐싱 할인 폭 대폭 확대",
+      "과도한 히스토리 압축으로 인한 에이전트 추론 루프 탈선",
+      "라우팅 대형 플랫폼의 에이전트 전용 필터 기능 내장"
+    ],
+    "actionPlan": [
+      "에이전트 루프 로그 1,000건 수집 및 중복 토큰 발생 패턴 분석",
+      "OpenAI 및 Anthropic 규격 호환 경량 로컬 프록시 PoC 구현",
+      "86,000토큰 요청 대상 40% 이상 압축률 벤치마크 검증",
+      "Hacker News 및 에이전트 개발자 디스코드에 결과 공개"
+    ],
+    "recommendation": "에이전트 트래픽 비중 79%라는 명확한 데이터와 개발자의 비용 고통이 맞물려 초기 수요 확보가 매우 유리합니다. 다만 압축 과정에서 미세한 컨텍스트 유실로 에이전트 작업 성공률이 떨어질 경우 신뢰를 잃을 수 있으므로 정밀한 상태 보존 압축 기술 구현이 필수적입니다.",
+    "searchQuery": "agent context pruning proxy",
+    "novelty": {
+      "verdict": "SIMILAR",
+      "reason": "HN 에서 비슷한 글 7건 · 근거는 상위 5건 — 최고 177점으로 크게 화제가 되지는 않았다",
+      "evidence": [
+        {
+          "title": "Show HN: Linen – Make your Slack community Google-searchable",
+          "url": "https://news.ycombinator.com/item?id=31168882",
+          "points": 177
+        },
+        {
+          "title": "Launch HN: Manufact (YC S25) – MCP Cloud",
+          "url": "https://manufact.com",
+          "points": 111
+        },
+        {
+          "title": "Show HN: Smooth CLI – Token-efficient browser for AI agents",
+          "url": "https://docs.smooth.sh/cli/overview",
+          "points": 109
+        },
+        {
+          "title": "Show HN: Selbstbild – What Fable 5 thinks of your HN comment history",
+          "url": "https://selbstbild.eu",
+          "points": 6
+        },
+        {
+          "title": "Show HN: Completely free Claude Sonnet 4.5, supported by contextual ads",
+          "url": "https://news.ycombinator.com/item?id=45840299",
+          "points": 5
+        }
+      ]
+    },
+    "sources": [
+      {
+        "clusterId": "hackernews:50810966",
+        "title": "Nano Banana 3",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3"
+      },
+      {
+        "clusterId": "hackernews:50812001",
+        "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+        "url": "https://ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380"
+      },
+      {
+        "clusterId": "hackernews:50809071",
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "url": "https://lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+      },
+      {
+        "clusterId": "hackernews:50810899",
+        "title": "State of AI, 2026",
+        "url": "https://openrouter.ai/state-of-ai/2026"
+      },
+      {
+        "clusterId": "hackernews:50806994",
+        "title": "Local LLM development is here?",
+        "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here"
+      },
+      {
+        "clusterId": "hackernews:50811663",
+        "title": "Copilot Fusion",
+        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
+      },
+      {
+        "clusterId": "hackernews:50809692",
+        "title": "Anthropic makes first payment in record £1.1B settlement",
+        "url": "https://independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html"
+      },
+      {
+        "clusterId": "hackernews:50813672",
+        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+      },
+      {
+        "clusterId": "hackernews:50799662",
+        "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+        "url": "https://cohere.com/blog/transcribe-2"
+      },
+      {
+        "clusterId": "hackernews:50811208",
+        "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+        "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+      },
+      {
+        "clusterId": "hackernews:50813038",
+        "title": "Why I worry about superhuman AI persuasion",
+        "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion"
+      },
+      {
+        "clusterId": "hackernews:50805459",
+        "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+        "url": "https://carol-lyh.github.io/Jeveration"
+      },
+      {
+        "clusterId": "hackernews:50798847",
+        "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+        "url": "https://thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology"
+      },
+      {
+        "clusterId": "arstechnica-ai:https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories",
+        "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+        "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories"
+      },
+      {
+        "clusterId": "hackernews:50802529",
+        "title": "AI circular financing, mapped: is there an AI bubble?",
+        "url": "https://ai-circular-economy.com"
+      }
+    ]
+  }
+}
