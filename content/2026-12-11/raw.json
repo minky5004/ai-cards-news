@@ -1,0 +1,1069 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-12T05:25:14.706Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 2
+    },
+    {
+      "name": "google-deepmind",
+      "ok": true,
+      "itemCount": 1
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 3
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 5,
+      "filtered": 5
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 2,
+      "filtered": 0
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 5,
+      "filtered": 5
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 1
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 6
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 38,
+      "filtered": 16
+    }
+  ],
+  "clusters": [
+    {
+      "id": "openai:https://openai.com/index/introducing-gpt-6-3-astra",
+      "representativeId": "openai:https://openai.com/index/introducing-gpt-6-3-astra",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/introducing-gpt-6-3-astra",
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "openai",
+          "publishedAt": "2026-12-11T19:00:00.000Z",
+          "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+          "trust": 1.0,
+          "signals": {
+            "points": 1279,
+            "comments": 721,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50857431"
+          }
+        },
+        {
+          "id": "hackernews:50859326",
+          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T21:12:51.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 340,
+            "comments": 145,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50859326"
+          }
+        },
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+          "title": "GPT-6.3 Astra",
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-11T22:30:41.000Z",
+          "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notably for OpenAI subscribers and API users: We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date. A 3x usage boost is a really big deal. I expect I'll be getting a whole lot done with the new Astra over the next few weeks. The model is also multi-modal beyond just image inputs. From the new model page : In the Responses API, you can send audio directly, use the video understanding tool to inspect a recording, or use persistent reasoning to let Astra work toward a goal across multiple tool calls. Video understanding is tool-based: you either upload the video to OpenAI first, or you implement your own client-side execution of their new video_read_call tool which then requests e.g. 2fps 768x432 frames from 1-3s and expects you to return four base64-encoded frame images plus the encoded audio/wav audio data. That persistent reasoning mode lets you run really long prompts - you can send the following JSON to the Responses API to give the model up to 24 hours to come to a conclusion: reasoning={\"experimental\": {\"persistent\": {\"deadline\": \"24h\"}}} I ran some pelicans at low, medium, high, xhigh, and max. Here's xhigh and max: I really like the illustration style here ( previous OpenAI models for comparison ). The max pelican messed up the layers a tiny bit - the rear leg and pedal appear in front of the back wheel. Still, a really good effort. Meanwhile, Twitter is filling up with all sorts of impressive examples of 3D scenes created using the new Astra. My favorite so far is this recreated video of the Sutro Baths in San Francisco, manifested by Sharif Shameem. Via Hacker News Tags: ai , openai , generative-ai , llms , pelican-riding-a-bicycle , llm-release , gpt",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "url": "https://theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-11T19:00:00.000Z",
+          "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 8.149581709560922,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 2.5,
+        "recency": 1.149581709560921,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "representativeId": "huggingface:https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "title": "The Open Data Behind Nemotron Models",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "source": "huggingface",
+          "publishedAt": "2026-12-10T19:15:09.000Z",
+          "trust": 0.9,
+          "signals": { }
+        },
+        {
+          "id": "hackernews:50850418",
+          "title": "OpenFace – A permanent archive for open-source AI models",
+          "url": "https://openface.co",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T08:57:01.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 940,
+            "comments": 180,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50850418"
+          }
+        },
+        {
+          "id": "hackernews:50847856",
+          "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T02:39:54.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 939,
+            "comments": 482,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50847856"
+          }
+        },
+        {
+          "id": "hackernews:50848000",
+          "title": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
+          "url": "https://politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T03:02:37.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 46,
+            "comments": 5,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50848000"
+          }
+        },
+        {
+          "id": "hackernews:50843120",
+          "title": "Grafana introduces open-weight models for Observability",
+          "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models",
+          "source": "hackernews",
+          "publishedAt": "2026-12-10T19:37:37.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 349,
+            "comments": 28,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50843120"
+          }
+        }
+      ],
+      "score": 5.865272026775784,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.8333333333333333,
+        "recency": 0.6819386934424508,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "hackernews:50855390",
+      "representativeId": "hackernews:50855390",
+      "items": [
+        {
+          "id": "hackernews:50855390",
+          "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T16:36:22.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 401,
+            "comments": 293,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50855390"
+          }
+        }
+      ],
+      "score": 5.044930104744125,
+      "breakdown": {
+        "hnPoints": 1.9291722818251509,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.915757822918974,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50852005",
+      "representativeId": "hackernews:50852005",
+      "items": [
+        {
+          "id": "hackernews:50852005",
+          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T12:28:05.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1904,
+            "comments": 921,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50852005"
+          }
+        }
+      ],
+      "score": 4.980865538918205,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.7808655389182044,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50848787",
+      "representativeId": "hackernews:50848787",
+      "items": [
+        {
+          "id": "hackernews:50848787",
+          "title": "Is your son an open source AI hacker?",
+          "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T05:00:21.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1111,
+            "comments": 195,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50848787"
+          }
+        }
+      ],
+      "score": 4.781089899100429,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 0.9952500847555874,
+        "mentions": 0.0,
+        "recency": 0.585839814344842,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50847550",
+      "representativeId": "hackernews:50847550",
+      "items": [
+        {
+          "id": "hackernews:50847550",
+          "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+          "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T01:58:35.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 522,
+            "comments": 280,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50847550"
+          }
+        }
+      ],
+      "score": 4.721332490571914,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.5213324905719139,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50858149",
+      "representativeId": "hackernews:50858149",
+      "items": [
+        {
+          "id": "hackernews:50858149",
+          "title": "Google raises Gemini 4 prices by 25%",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T19:42:24.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 38,
+            "comments": 8,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50858149"
+          }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+          "title": "Google’s new Gemini transcription models are built right into the app",
+          "url": "https://theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-10T19:29:32.000Z",
+          "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 4.658174246844173,
+      "breakdown": {
+        "hnPoints": 1.1786372134757952,
+        "hnComments": 0.41431232324531164,
+        "mentions": 0.8333333333333333,
+        "recency": 1.0318913767897329,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50849320",
+      "representativeId": "hackernews:50849320",
+      "items": [
+        {
+          "id": "hackernews:50849320",
+          "title": "How to make real pixel art games with AI",
+          "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T06:19:26.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 241,
+            "comments": 165,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50849320"
+          }
+        }
+      ],
+      "score": 4.546162409431933,
+      "breakdown": {
+        "hnPoints": 1.7658952929955811,
+        "hnComments": 0.963924925490933,
+        "mentions": 0.0,
+        "recency": 0.6163421909454184,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50855968",
+      "representativeId": "hackernews:50855968",
+      "items": [
+        {
+          "id": "hackernews:50855968",
+          "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T17:12:56.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 193,
+            "comments": 39,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50855968"
+          }
+        }
+      ],
+      "score": 4.527854600273624,
+      "breakdown": {
+        "hnPoints": 1.6947698063559247,
+        "hnComments": 0.6955812494409277,
+        "mentions": 0.0,
+        "recency": 0.9375035444767716,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50847451",
+      "representativeId": "hackernews:50847451",
+      "items": [
+        {
+          "id": "hackernews:50847451",
+          "title": "Pretraining data can play a large role in misalignment",
+          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T01:42:06.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 247,
+            "comments": 181,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50847451"
+          }
+        }
+      ],
+      "score": 4.47089703779079,
+      "breakdown": {
+        "hnPoints": 1.7737745182866997,
+        "hnComments": 0.9812761621849455,
+        "mentions": 0.0,
+        "recency": 0.5158463573191441,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50842509",
+      "representativeId": "hackernews:50842509",
+      "items": [
+        {
+          "id": "hackernews:50842509",
+          "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+          "url": "https://twitter.com/superalesha/status/2130956967006908910",
+          "source": "hackernews",
+          "publishedAt": "2026-12-10T18:59:11.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 213,
+            "comments": 196,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50842509"
+          }
+        }
+      ],
+      "score": 4.320849998945572,
+      "breakdown": {
+        "hnPoints": 1.7263361801499473,
+        "hnComments": 0.9962096881718906,
+        "mentions": 0.0,
+        "recency": 0.39830413062373465,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50850547",
+      "representativeId": "hackernews:50850547",
+      "items": [
+        {
+          "id": "hackernews:50850547",
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "url": "https://anthropic.com/news/risk-report-updates",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T09:13:04.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 122,
+            "comments": 107,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50850547"
+          }
+        }
+      ],
+      "score": 4.3200409703563825,
+      "breakdown": {
+        "hnPoints": 1.548170907766744,
+        "hnComments": 0.88287045687475,
+        "mentions": 0.0,
+        "recency": 0.6889996057148885,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50846892",
+      "representativeId": "hackernews:50846892",
+      "items": [
+        {
+          "id": "hackernews:50846892",
+          "title": "Artex: AI autonomous penetration testing system",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T00:31:36.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 201,
+            "comments": 77,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50846892"
+          }
+        }
+      ],
+      "score": 4.222304561196314,
+      "breakdown": {
+        "hnPoints": 1.7077703206818444,
+        "hnComments": 0.8215082674331989,
+        "mentions": 0.0,
+        "recency": 0.49302597308127016,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50860283",
+      "representativeId": "hackernews:50860283",
+      "items": [
+        {
+          "id": "hackernews:50860283",
+          "title": "AI is about to bestow income inequality we've never seen before",
+          "url": "https://theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T22:36:40.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 46,
+            "comments": 22,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50860283"
+          }
+        }
+      ],
+      "score": 4.183904188874404,
+      "breakdown": {
+        "hnPoints": 1.2386654515679114,
+        "hnComments": 0.5912340079040808,
+        "mentions": 0.0,
+        "recency": 1.1540047294024123,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50861666",
+      "representativeId": "hackernews:50861666",
+      "items": [
+        {
+          "id": "hackernews:50861666",
+          "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "url": "https://eraofai.org",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T01:34:36.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 31,
+            "comments": 12,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50861666"
+          }
+        }
+      ],
+      "score": 4.092253582022019,
+      "breakdown": {
+        "hnPoints": 1.1149929226479118,
+        "hnComments": 0.4836511198071519,
+        "mentions": 0.0,
+        "recency": 1.2936095395669556,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50841671",
+      "representativeId": "hackernews:50841671",
+      "items": [
+        {
+          "id": "hackernews:50841671",
+          "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+          "url": "https://youtube.com/watch?v=claxN4oxDuY",
+          "source": "hackernews",
+          "publishedAt": "2026-12-10T18:03:56.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 127,
+            "comments": 88,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50841671"
+          }
+        }
+      ],
+      "score": 3.9918027335199473,
+      "breakdown": {
+        "hnPoints": 1.5609900917070765,
+        "hnComments": 0.8463847445224318,
+        "mentions": 0.0,
+        "recency": 0.38442789729043886,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50842439",
+      "representativeId": "hackernews:50842439",
+      "items": [
+        {
+          "id": "hackernews:50842439",
+          "title": "Claude likes to silently change your contracts",
+          "url": "https://theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+          "source": "hackernews",
+          "publishedAt": "2026-12-10T18:55:46.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 95,
+            "comments": 24,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50842439"
+          }
+        }
+      ],
+      "score": 3.6728255753036327,
+      "breakdown": {
+        "hnPoints": 1.4684373168411968,
+        "hnComments": 0.606956582861508,
+        "mentions": 0.0,
+        "recency": 0.39743167560092785,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50842713",
+      "representativeId": "hackernews:50842713",
+      "items": [
+        {
+          "id": "hackernews:50842713",
+          "title": "Behind the Curtain: Unsafe AI Houses",
+          "url": "https://axios.com/2026/12/10/ai-nsa-safety-offices",
+          "source": "hackernews",
+          "publishedAt": "2026-12-10T19:12:12.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 34,
+            "comments": 39,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50842713"
+          }
+        }
+      ],
+      "score": 3.441049656895094,
+      "breakdown": {
+        "hnPoints": 1.1438228524303533,
+        "hnComments": 0.6955812494409277,
+        "mentions": 0.0,
+        "recency": 0.4016455550238127,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "google-deepmind:https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "representativeId": "google-deepmind:https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "items": [
+        {
+          "id": "google-deepmind:https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+          "title": "Easing power grid congestion",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+          "source": "google-deepmind",
+          "publishedAt": "2026-12-11T14:59:34.000Z",
+          "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 2.3605962123197703,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.8605962123197703,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+          "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+          "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-11T23:52:35.000Z",
+          "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. Tags: sqlite , youtube , graphql , datasette , datasette-agent",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/11/datasette-graphql",
+          "title": "datasette-graphql 3.2a0",
+          "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-11T21:16:05.000Z",
+          "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.261624240013664,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.211624240013664,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+          "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-12T00:11:21.000Z",
+          "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.12630588960549,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.2263058896054901,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "openai:https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "representativeId": "openai:https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "items": [
+        {
+          "id": "openai:https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "source": "openai",
+          "publishedAt": "2026-12-11T00:00:00.000Z",
+          "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 1.9831276397960589,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.483127639796059,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/training-swarms-part-2",
+      "representativeId": "huggingface:https://huggingface.co/blog/training-swarms-part-2",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/training-swarms-part-2",
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "source": "huggingface",
+          "publishedAt": "2026-12-11T00:00:00.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 1.833127639796059,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.483127639796059,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/hf-s3ream",
+      "representativeId": "huggingface:https://huggingface.co/blog/hf-s3ream",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/hf-s3ream",
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "source": "huggingface",
+          "publishedAt": "2026-12-11T00:00:00.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 1.833127639796059,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.483127639796059,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+          "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-11T16:05:06.000Z",
+          "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.7975644294848379,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.8975644294848381,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+          "title": "Unpatched critical vulnerabilities in orjson",
+          "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-11T08:30:19.000Z",
+          "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson . According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more. Tags: json , python , security",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.7203524526889127,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6703524526889127,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "representativeId": "theverge-ai:https://theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+          "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+          "url": "https://theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-11T13:00:00.000Z",
+          "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.6970259042039784,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7970259042039783,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-11T07:41:20.000Z",
+          "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.5496059675286826,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6496059675286826,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+          "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+          "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-10T23:29:13.000Z",
+          "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here's the relevant documentation . Tags: schema-migrations , sqlite , sqlite-utils",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/10/sqlite-utils",
+          "title": "sqlite-utils 4.3",
+          "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-10T23:17:18.000Z",
+          "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float --record -R is short for --record - in both cases it means that instead of applying the specified change to the database that change should instead be written to a migrations.py file. Having constructed that file, you can apply those migrations to a database like this: sqlite-utils migrate creatures.db Tags: sqlite-utils , schema-migrations , sqlite",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.523676239524506,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.4736762395245063,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
+          "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+          "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-10T19:48:22.000Z",
+          "summary": "Panos Panay hints at smart glasses and various form factors.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.4610775442926611,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.4110775442926614,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations",
+          "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+          "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-10T17:25:57.000Z",
+          "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.4251696909677518,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.3751696909677519,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "representativeId": "theverge-ai:https://theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+          "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "url": "https://theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-10T21:59:56.000Z",
+          "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.3472965256696083,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.4472965256696085,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "representativeId": "theverge-ai:https://theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "url": "https://theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-10T21:28:16.000Z",
+          "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.3382975348858035,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.4382975348858037,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
+          "title": "Google engineer resigns over ‘reckless pace of AI development’",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-10T21:14:59.000Z",
+          "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.3345768072650377,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.4345768072650379,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+          "title": "Gemini in Chrome can now automatically apply saved AI skills",
+          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-10T18:49:39.000Z",
+          "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.2958745386083155,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.3958745386083155,
+        "sourceTrust": 0.8999999999999999
+      }
+    }
+  ],
+  "selectedIds": [
+    "openai:https://openai.com/index/introducing-gpt-6-3-astra",
+    "huggingface:https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "hackernews:50855390",
+    "hackernews:50852005",
+    "hackernews:50848787"
+  ]
+}
