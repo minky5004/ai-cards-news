@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-13T04:07:37.525Z",
+  "idea": {
+    "productName": "ModelHop",
+    "tagline": "AI 모델 강제 종료와 기습 인상을 자동 우회한다",
+    "oneLineSummary": "기업 AI 파이프라인의 오판 셧다운과 급격한 API 가격 인상을 실시간으로 회피하는 스마트 라우팅 프록시를 엔터프라이즈 개발팀에 팝니다.",
+    "problem": "최신 AI 모델이 정상 작업을 오판해 강제 종료되거나 공급사의 기습적인 가격 인상이 발생합니다. 기업 개발팀은 작업 파이프라인 중단과 예측 불가능한 API 비용 폭증에 가로막혀 있습니다.",
+    "productDescription": "기업의 LLM API 호출 트래픽을 중계하여 실시간 가격 변동과 모델 거절 위험을 방어하는 프록시 서비스입니다. Claude의 저작권 오판 셧다운이나 모델 정책 충돌이 발생하면 직전 컨텍스트를 유지한 채 타 모델로 즉시 트래픽을 전환합니다. Gemini 4의 25% 가격 인상이나 공급사별 단가 변동을 추적해 동일 벤치마크 수준의 가장 저렴한 모델로 자동 라우팅합니다. 모든 실패 로그와 전환 내역을 투명하게 기록하여 파이프라인 연속성을 보장합니다.",
+    "keyFeatures": [
+      "오판 셧다운 감지 시 타 모델 즉시 우회",
+      "API 가격 변동 실시간 추적 자동 스위칭",
+      "중단된 대화 맥락 보존 무중단 재실행",
+      "벤더별 거절 오류 패턴 사전 검사 필터"
+    ],
+    "persona": "Jane Street나 GitHub처럼 복잡한 코드 파이프라인을 운영하며 OpenAI 엔터프라이즈 및 멀티 LLM API 지출을 줄이고자 하는 테크 기업의 인프라 엔지니어링 리드입니다.",
+    "businessModel": "월 기본 인프라 구독료 499달러에 API 라우팅으로 절감한 비용의 10%를 성공 보수로 청구하는 하이브리드 과금 방식을 채택합니다.",
+    "marketStats": "기사에는 전체 라우팅 시장 규모 근거가 없으나, 월스트리트저널 보도 기준 OpenAI의 연간 환산 매출은 약 500억 달러에 달하며 11월 기업 제품 매출은 목표치 대비 42% 미달했고 기업 고객 성장률은 전월 대비 1%에 머물렀습니다.",
+    "goToMarket": "최근 LLM 가격 인상 및 안전 가드레일 오작동으로 빌드가 깨진 경험을 공유하는 해커뉴스 엔지니어와 OpenRouter 지출 감소 추세를 겪는 대형 AI 커뮤니티 개발자를 타깃으로 벤더 락인 해제 오픈소스 프록시를 배포해 초기 고객을 확보합니다.",
+    "unfairAdvantage": "주요 AI 모델의 기습 가격 인상과 과도한 안전성 검열로 인한 셧다운 사례가 동시에 터져 나온 지금, 단일 공급자 종속을 벗어나 비용을 방어하려는 엔터프라이즈의 멀티 모델 스위칭 요구가 가장 강합니다.",
+    "competitors": [
+      "OpenRouter — 멀티 모델 집약 API이나 기업 지출 이탈이 나타나며 지연 시간 추가 부담 존재",
+      "Portkey — 엔터프라이즈 AI 게이트웨이이나 모델 오판 세션 셧다운 복구 특화 로직 미흡",
+      "LiteLLM — 범용 입출력 통일 라이브러리이나 실시간 단가 급변 자동 최적화 기능 부재"
+    ],
+    "risks": [
+      "빅테크의 공격적인 가격 인하로 모델 간 비용 격차가 줄어들어 라우팅 실익이 감소하는 상황",
+      "공급사마다 상이한 프롬프트 포맷과 툴 호출 규격 차이로 인한 세션 스위칭 시 실행 오류 발생",
+      "모델 공급업체의 API 응답 포맷 기습 변경에 따른 프록시 파싱 장애"
+    ],
+    "actionPlan": [
+      "Claude 오판 셧다운 및 에러 코드를 감지해 GPT 모델로 즉시 전환하는 프록시 스크립트 작성",
+      "주요 3사 모델 가격 변동 테이블을 바탕으로 동일 성능 최저가 라우팅 로직 검증",
+      "해커뉴스 쇼HN에 단일 엔드포인트 무중단 페일오버 프록시 프로토타입 공개",
+      "LLM API를 대량 호출하는 B2B 스타트업 10곳을 인터뷰해 실제 지출 절감액 측정"
+    ],
+    "recommendation": "빅테크 간 가격 격차와 과도한 검열 거절이 일상화된 시점에 필수적인 인프라이며 기술적 진입 장벽이 낮아 초기 빠른 시장 선점이 가능합니다. 다만 모델 간 기능 차이로 인해 스위칭 시 출력 품질 편차가 생길 수 있으므로 엄격한 벤치마크 검증이 선행되어야 합니다.",
+    "searchQuery": "llm fallback routing api costs",
+    "novelty": {
+      "verdict": "SIMILAR",
+      "reason": "HN 에서 비슷한 글 9건 · 근거는 상위 5건 — 최고 149점으로 크게 화제가 되지는 않았다",
+      "evidence": [
+        {
+          "title": "Launch HN: Maitai (YC S24) – Self-Optimizing LLM Platform",
+          "url": "https://news.ycombinator.com/item?id=41456552",
+          "points": 149
+        },
+        {
+          "title": "Show HN: TensorZero – open-source data and learning flywheel for LLMs",
+          "url": "https://github.com/tensorzero/tensorzero",
+          "points": 49
+        },
+        {
+          "title": "Show HN: AI Subroutines – Run automation scripts inside your browser tab",
+          "url": "https://www.rtrvr.ai/blog/ai-subroutines-zero-token-deterministic-automation",
+          "points": 46
+        },
+        {
+          "title": "Show HN: Switchpoint AI – Cut LLM Cost and Improve Performance with Auto Routing",
+          "url": "https://www.switchpoint.dev/",
+          "points": 5
+        },
+        {
+          "title": "Show HN: LLM-use – Open-source tool to route and orchestrate multi-LLM tasks",
+          "url": "https://news.ycombinator.com/item?id=46920069",
+          "points": 2
+        }
+      ]
+    },
+    "sources": [
+      {
+        "clusterId": "openai:https://openai.com/index/introducing-gpt-6-3-astra",
+        "title": "Introducing GPT‑6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      },
+      {
+        "clusterId": "hackernews:50869544",
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "url": "https://wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+      },
+      {
+        "clusterId": "hackernews:50869920",
+        "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+      },
+      {
+        "clusterId": "hackernews:50870672",
+        "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+        "url": "https://math.mit.edu/~drew/erh"
+      },
+      {
+        "clusterId": "hackernews:50863065",
+        "title": "Search smuggling: AI rigs its research to prove its point",
+        "url": "https://danshapiro.com/blog/2026/12/search-smuggling"
+      },
+      {
+        "clusterId": "hackernews:50855390",
+        "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+        "url": "https://twitter.com/jcenters/status/2131159012800626885"
+      },
+      {
+        "clusterId": "hackernews:50869666",
+        "title": "Claude Ultra Plan now only 10x Pro",
+        "url": "https://claude.com/pricing"
+      },
+      {
+        "clusterId": "hackernews:50868206",
+        "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+        "url": "https://the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds"
+      },
+      {
+        "clusterId": "hackernews:50870425",
+        "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
+      },
+      {
+        "clusterId": "hackernews:50869673",
+        "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+        "url": "https://100toolkit.com/blog/uvb-76"
+      },
+      {
+        "clusterId": "hackernews:50855968",
+        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+        "url": "https://arxiv.org/abs/2509.24372"
+      },
+      {
+        "clusterId": "hackernews:50861666",
+        "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+        "url": "https://eraofai.org"
+      },
+      {
+        "clusterId": "hackernews:50860283",
+        "title": "AI is about to bestow income inequality we've never seen before",
+        "url": "https://theguardian.com/technology/2026/dec/11/ai-income-inequality-economy"
+      },
+      {
+        "clusterId": "hackernews:50858149",
+        "title": "Google raises Gemini 4 prices by 25%",
+        "url": "https://aistudio.google.com/docs/changelog"
+      }
+    ]
+  }
+}

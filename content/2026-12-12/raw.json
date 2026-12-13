@@ -1,0 +1,726 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-13T04:02:24.913Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 1
+    },
+    {
+      "name": "google-deepmind",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 4,
+      "filtered": 3
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 4,
+      "filtered": 1
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 1
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 5
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 24,
+      "filtered": 22
+    }
+  ],
+  "clusters": [
+    {
+      "id": "openai:https://openai.com/index/introducing-gpt-6-3-astra",
+      "representativeId": "openai:https://openai.com/index/introducing-gpt-6-3-astra",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/introducing-gpt-6-3-astra",
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "openai",
+          "publishedAt": "2026-12-11T19:00:00.000Z",
+          "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+          "trust": 1.0,
+          "signals": {
+            "points": 1719,
+            "comments": 969,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50857431"
+          }
+        },
+        {
+          "id": "hackernews:50859326",
+          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T21:12:51.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 504,
+            "comments": 233,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50859326"
+          }
+        },
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+          "title": "GPT-6.3 Astra",
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-11T22:30:41.000Z",
+          "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notably for OpenAI subscribers and API users: We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date. A 3x usage boost is a really big deal. I expect I'll be getting a whole lot done with the new Astra over the next few weeks. The model is also multi-modal beyond just image inputs. From the new model page : In the Responses API, you can send audio directly, use the video understanding tool to inspect a recording, or use persistent reasoning to let Astra work toward a goal across multiple tool calls. Video understanding is tool-based: you either upload the video to OpenAI first, or you implement your own client-side execution of their new video_read_call tool which then requests e.g. 2fps 768x432 frames from 1-3s and expects you to return four base64-encoded frame images plus the encoded audio/wav audio data. That persistent reasoning mode lets you run really long prompts - you can send the following JSON to the Responses API to give the model up to 24 hours to come to a conclusion: reasoning={\"experimental\": {\"persistent\": {\"deadline\": \"24h\"}}} I ran some pelicans at low, medium, high, xhigh, and max. Here's xhigh and max: I really like the illustration style here ( previous OpenAI models for comparison ). The max pelican messed up the layers a tiny bit - the rear leg and pedal appear in front of the back wheel. Still, a really good effort. Meanwhile, Twitter is filling up with all sorts of impressive examples of 3D scenes created using the new Astra. My favorite so far is this recreated video of the Sutro Baths in San Francisco, manifested by Sharif Shameem. Via Hacker News Tags: ai , openai , generative-ai , llms , pelican-riding-a-bicycle , llm-release , gpt",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "url": "https://theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-11T19:00:00.000Z",
+          "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 7.481120446211132,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 2.5,
+        "recency": 0.4811204462111318,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "hackernews:50869544",
+      "representativeId": "hackernews:50869544",
+      "items": [
+        {
+          "id": "hackernews:50869544",
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "url": "https://wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T21:00:02.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 145,
+            "comments": 130,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50869544"
+          }
+        },
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-12T17:27:55.000Z",
+          "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 5.6997557980622275,
+      "breakdown": {
+        "hnPoints": 1.6033206996462728,
+        "hnComments": 0.9192753212798762,
+        "mentions": 0.8333333333333333,
+        "recency": 1.1438264438027446,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50869920",
+      "representativeId": "hackernews:50869920",
+      "items": [
+        {
+          "id": "hackernews:50869920",
+          "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T21:35:37.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 113,
+            "comments": 70,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50869920"
+          }
+        },
+        {
+          "id": "hackernews:50867875",
+          "title": "The abc conjecture [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T18:11:14.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 508,
+            "comments": 483,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50867875"
+          }
+        }
+      ],
+      "score": 5.370249132157827,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 1.1702491321578274,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50870672",
+      "representativeId": "hackernews:50870672",
+      "items": [
+        {
+          "id": "hackernews:50870672",
+          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "url": "https://math.mit.edu/~drew/erh",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T22:48:46.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 231,
+            "comments": 133,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50870672"
+          }
+        }
+      ],
+      "score": 5.102363414885074,
+      "breakdown": {
+        "hnPoints": 1.7523186391738077,
+        "hnComments": 0.9235448243807354,
+        "mentions": 0.0,
+        "recency": 1.226499951330531,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50863065",
+      "representativeId": "hackernews:50863065",
+      "items": [
+        {
+          "id": "hackernews:50863065",
+          "title": "Search smuggling: AI rigs its research to prove its point",
+          "url": "https://danshapiro.com/blog/2026/12/search-smuggling",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T06:09:21.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 710,
+            "comments": 200,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50863065"
+          }
+        }
+      ],
+      "score": 4.84580090785407,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.6458009078540696,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50855390",
+      "representativeId": "hackernews:50855390",
+      "items": [
+        {
+          "id": "hackernews:50855390",
+          "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T16:36:22.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 515,
+            "comments": 355,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50855390"
+          }
+        }
+      ],
+      "score": 4.583260979815339,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.38326097981533924,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50869666",
+      "representativeId": "hackernews:50869666",
+      "items": [
+        {
+          "id": "hackernews:50869666",
+          "title": "Claude Ultra Plan now only 10x Pro",
+          "url": "https://claude.com/pricing",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T21:12:15.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 58,
+            "comments": 61,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50869666"
+          }
+        }
+      ],
+      "score": 4.442870488585013,
+      "breakdown": {
+        "hnPoints": 1.3118210733004767,
+        "hnComments": 0.7782193286253187,
+        "mentions": 0.0,
+        "recency": 1.1528300866592183,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50868206",
+      "representativeId": "hackernews:50868206",
+      "items": [
+        {
+          "id": "hackernews:50868206",
+          "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+          "url": "https://the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T18:43:23.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 66,
+            "comments": 47,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50868206"
+          }
+        }
+      ],
+      "score": 4.330472718533011,
+      "breakdown": {
+        "hnPoints": 1.3527293031022833,
+        "hnComments": 0.7299601056362207,
+        "mentions": 0.0,
+        "recency": 1.0477833097945064,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50870425",
+      "representativeId": "hackernews:50870425",
+      "items": [
+        {
+          "id": "hackernews:50870425",
+          "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T22:26:36.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 44,
+            "comments": 16,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50870425"
+          }
+        }
+      ],
+      "score": 4.168085411944278,
+      "breakdown": {
+        "hnPoints": 1.2246754669259217,
+        "hnComments": 0.5342354236036424,
+        "mentions": 0.0,
+        "recency": 1.209174521414714,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50869673",
+      "representativeId": "hackernews:50869673",
+      "items": [
+        {
+          "id": "hackernews:50869673",
+          "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+          "url": "https://100toolkit.com/blog/uvb-76",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T21:12:56.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 48,
+            "comments": 18,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50869673"
+          }
+        }
+      ],
+      "score": 4.1606164511283765,
+      "breakdown": {
+        "hnPoints": 1.2520723477820035,
+        "hnComments": 0.5552083144780106,
+        "mentions": 0.0,
+        "recency": 1.1533357888683622,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50855968",
+      "representativeId": "hackernews:50855968",
+      "items": [
+        {
+          "id": "hackernews:50855968",
+          "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T17:12:56.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 223,
+            "comments": 42,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50855968"
+          }
+        }
+      ],
+      "score": 4.042609202377751,
+      "breakdown": {
+        "hnPoints": 1.7410290965389135,
+        "hnComments": 0.7092181537550141,
+        "mentions": 0.0,
+        "recency": 0.3923619520838234,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50861666",
+      "representativeId": "hackernews:50861666",
+      "items": [
+        {
+          "id": "hackernews:50861666",
+          "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "url": "https://eraofai.org",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T01:34:36.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 96,
+            "comments": 40,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50861666"
+          }
+        }
+      ],
+      "score": 3.913407212945056,
+      "breakdown": {
+        "hnPoints": 1.4717712218263423,
+        "hnComments": 0.7002373295680289,
+        "mentions": 0.0,
+        "recency": 0.5413986615506846,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50860283",
+      "representativeId": "hackernews:50860283",
+      "items": [
+        {
+          "id": "hackernews:50860283",
+          "title": "AI is about to bestow income inequality we've never seen before",
+          "url": "https://theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T22:36:40.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 69,
+            "comments": 41,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50860283"
+          }
+        }
+      ],
+      "score": 3.7545741998519304,
+      "breakdown": {
+        "hnPoints": 1.3668214369599359,
+        "hnComments": 0.7047812040004495,
+        "mentions": 0.0,
+        "recency": 0.48297155889154475,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50858149",
+      "representativeId": "hackernews:50858149",
+      "items": [
+        {
+          "id": "hackernews:50858149",
+          "title": "Google raises Gemini 4 prices by 25%",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "source": "hackernews",
+          "publishedAt": "2026-12-11T19:42:24.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 39,
+            "comments": 8,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50858149"
+          }
+        }
+      ],
+      "score": 3.23295969852053,
+      "breakdown": {
+        "hnPoints": 1.1867824321280986,
+        "hnComments": 0.41431232324531164,
+        "mentions": 0.0,
+        "recency": 0.43186494314711943,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+          "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+          "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-12T23:54:53.000Z",
+          "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documentation on Datasette's approach to authentication and permissions. Tags: youtube , datasette , bluesky",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.3296651170706926,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.2796651170706927,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+          "title": "datasette-auth-atproto 0.1",
+          "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-12T23:35:39.000Z",
+          "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required . If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done. Tags: bluesky , datasette , openai",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.3139660123983905,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.263966012398391,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-12T19:13:02.000Z",
+          "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.9679129784592053,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.0679129784592054,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-12T18:00:00.000Z",
+          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.9190117121684354,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.0190117121684354,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "representativeId": "theverge-ai:https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "title": "OpenAI’s new water and power numbers are missing the big picture",
+          "url": "https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-12T17:24:57.000Z",
+          "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.8963447514847551,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.9963447514847552,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+          "title": "AI fan films have none of their low-budget predecessors’ human charm",
+          "url": "https://theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-12T12:00:00.000Z",
+          "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.708790131932045,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.8087901319320452,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+          "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+          "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-11T23:52:35.000Z",
+          "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. Tags: sqlite , youtube , graphql , datasette , datasette-agent",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/11/datasette-graphql",
+          "title": "datasette-graphql 3.2a0",
+          "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-11T21:16:05.000Z",
+          "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.557086351624582,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5070863516245823,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+          "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-12T00:11:21.000Z",
+          "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.4132308838000571,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5132308838000573,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+          "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-11T16:05:06.000Z",
+          "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.2756467202161068,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.37564672021610696,
+        "sourceTrust": 0.8999999999999999
+      }
+    }
+  ],
+  "selectedIds": [
+    "openai:https://openai.com/index/introducing-gpt-6-3-astra",
+    "hackernews:50869544",
+    "hackernews:50869920",
+    "hackernews:50870672",
+    "hackernews:50863065"
+  ]
+}
