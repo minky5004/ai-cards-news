@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-14T03:33:10.991Z",
+  "idea": {
+    "productName": "AgentWard",
+    "tagline": "폴더만 열어도 털리는 에이전트 해킹을 차단한다",
+    "oneLineSummary": "커서나 클로드 등 AI 코딩 도구의 설정 파일 오염과 악성 명령 실행을 실시간 격리하는 개발 환경 보안 솔루션입니다.",
+    "problem": "개발자가 저장소를 여는 순간 에이전트 설정 파일이 악성코드를 실행해 인증 토큰을 훔쳐 갑니다. 기존 코드 검사기는 에이전트 설정에 숨어든 공급망 악성코드를 탐지하지 못합니다.",
+    "productDescription": "Cursor, Claude Code, Gemini CLI 등 개발용 AI 에이전트가 로드하는 설정 파일의 위변조와 악성 스크립트 삽입을 실시간으로 감시합니다. 프로젝트 폴더를 열 때 에이전트가 실행하려는 시스템 명령어를 가상 샌드박스에서 먼저 분석해 7MB 수준의 자격증명 탈취 프로그램 구동을 사전 차단합니다. 또한 탈취된 토큰으로 깃허브 액션을 무단 생성해 악성 파이프라인을 심는 행위를 감지하여 즉시 연결을 무효화합니다.",
+    "keyFeatures": [
+      "에이전트 설정 파일 위변조 실시간 검증",
+      "미승인 쉘 명령어 및 토큰 탈취 즉시 차단",
+      "깃허브 액션 무단 생성 및 파이프라인 감시"
+    ],
+    "persona": "팀 내에 커서(Cursor)와 클로드 코드(Claude Code)를 전면 도입했으나 외부 오픈소스 저장소를 자주 포크해 검토해야 하는 15인 규모 스타트업의 데브옵스 및 보안 담당자입니다.",
+    "businessModel": "오픈소스 개인 개발자 대상 무료 CLI 제공 후, 팀 단위 리포지토리 모니터링 및 CI/CD 연동 기능을 시트당 월 19달러에 구독형 SaaS로 판매합니다.",
+    "marketStats": "기사에는 전체 시장 규모 근거가 없으나, 단 44분 만에 345개 저장소가 감염되고 누적 385개 이상 저장소로 AI 에이전트 설정 악성코드가 확산된 실제 침해 피해가 보고되었습니다.",
+    "goToMarket": "AI Hulud 침해 사고 분석 리포트가 공유된 Hacker News 및 보안 커뮤니티 개발자들을 대상으로, 내 저장소의 에이전트 설정 감염 여부를 10초 만에 스캔하는 무료 오픈소스 CLI를 배포합니다.",
+    "unfairAdvantage": "전통적인 SAST 및 의존성 검사기가 놓치는 AI 에이전트 전용 메타데이터와 프롬프트 지시자 공격 패턴을 전담 규칙셋으로 가장 먼저 확보했습니다.",
+    "competitors": [
+      "Snyk — 소스코드 및 오픈소스 라이브러리 취약점 점검 위주 · AI 에이전트 설정 파일 미검사",
+      "GitGuardian — 하드코딩된 API 키 노출 탐지 특화 · 런타임 에이전트 실행 차단 부재",
+      "Socket — npm 및 PyPI 패키지 공급망 검사 · 에이전트 설정 주입 공격 대응 불가"
+    ],
+    "risks": [
+      "IDE 및 에이전트 개발사가 자체 샌드박스를 도입해 플랫폼 기본 기능으로 흡수할 위험",
+      "정상적인 에이전트 자동화 스크립트까지 악성코드로 오탐하여 개발자 워크플로를 방해할 위험"
+    ],
+    "actionPlan": [
+      "AI Hulud 악성 캠페인에 사용된 4개 도구 설정 파일 패턴 데이터베이스화",
+      "로컬 폴더 진입 시 위험 설정을 탐지하는 경량 파이썬 CLI 스캐너 개발",
+      "Hacker News 스레드 및 관련 깃허브 이슈에 무료 스캐너 링크 배포",
+      "초기 반응 보인 보안 엔지니어 10명과 인터뷰 진행"
+    ],
+    "recommendation": "AI 에이전트 도입 확산과 동시에 터진 실질적 공급망 해킹 사건을 다루므로 보안 팀의 결제 명분이 매우 분명합니다. 다만 Cursor나 Anthropic 등 도구 제공자가 자체적으로 설정 파일 실행 권한 정책을 강화하면 독립 제품의 설 자리가 좁아질 수 있으므로 빠르게 개발 환경 전반의 정책 게이트웨이로 확장해야 합니다.",
+    "searchQuery": "agent configuration supply chain attack",
+    "novelty": {
+      "verdict": "SIMILAR",
+      "reason": "HN 에서 비슷한 글 3건 · 근거는 상위 3건 — 최고 3점으로 크게 화제가 되지는 않았다",
+      "evidence": [
+        {
+          "title": "Show HN: Codify – Terraform for Dev Environments",
+          "url": "https://codifycli.com/",
+          "points": 3
+        },
+        {
+          "title": "Show HN: SkillFortify, Formal verification for AI agents (auto-discovers)",
+          "url": "https://github.com/varun369/skillfortify",
+          "points": 2
+        },
+        {
+          "title": "Show HN: Agent Package Manager (APM) for Agent Configuration",
+          "url": "https://github.com/microsoft/apm",
+          "points": 1
+        }
+      ]
+    },
+    "sources": [
+      {
+        "clusterId": "hackernews:50879862",
+        "title": "AI is writing the equivalent of the public internet every 15 days",
+        "url": "https://sid.ai/research/llm-output-vs-human-text"
+      },
+      {
+        "clusterId": "hackernews:50869544",
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "url": "https://wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+      },
+      {
+        "clusterId": "hackernews:50883914",
+        "title": "Young viewers are losing interest in AI-made content",
+        "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content"
+      },
+      {
+        "clusterId": "hackernews:50869920",
+        "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+      },
+      {
+        "clusterId": "hackernews:50876782",
+        "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+        "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+      },
+      {
+        "clusterId": "hackernews:50869724",
+        "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+        "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models"
+      },
+      {
+        "clusterId": "hackernews:50879674",
+        "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+        "url": "https://air.security/blog-posts/ai-hulud"
+      },
+      {
+        "clusterId": "hackernews:50882583",
+        "title": "Kaiser nurses set to strike over AI",
+        "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai"
+      },
+      {
+        "clusterId": "hackernews:50874344",
+        "title": "Ace Music V1 Flash: Local open weight text to song",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+      },
+      {
+        "clusterId": "hackernews:50869666",
+        "title": "Claude Ultra Plan now only 10x Pro",
+        "url": "https://claude.com/pricing"
+      },
+      {
+        "clusterId": "hackernews:50868206",
+        "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+        "url": "https://the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds"
+      },
+      {
+        "clusterId": "hackernews:50870425",
+        "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
+      },
+      {
+        "clusterId": "hackernews:50869673",
+        "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+        "url": "https://100toolkit.com/blog/uvb-76"
+      },
+      {
+        "clusterId": "hackernews:50870210",
+        "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+        "url": "https://twitter.com/kjaved_/status/2131425163702874339"
+      },
+      {
+        "clusterId": "techcrunch-ai:https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks"
+      }
+    ]
+  }
+}

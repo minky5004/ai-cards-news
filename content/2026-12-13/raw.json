@@ -1,0 +1,692 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-14T03:28:56.146Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "google-deepmind",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 5,
+      "filtered": 2
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 2,
+      "filtered": 0
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 4
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 25,
+      "filtered": 17
+    }
+  ],
+  "clusters": [
+    {
+      "id": "hackernews:50879862",
+      "representativeId": "hackernews:50879862",
+      "items": [
+        {
+          "id": "hackernews:50879862",
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "url": "https://sid.ai/research/llm-output-vs-human-text",
+          "source": "hackernews",
+          "publishedAt": "2026-12-13T19:06:06.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 364,
+            "comments": 245,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50879862"
+          }
+        }
+      ],
+      "score": 5.184372083605644,
+      "breakdown": {
+        "hnPoints": 1.898108793656042,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 1.0862632899496019,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50869544",
+      "representativeId": "hackernews:50869544",
+      "items": [
+        {
+          "id": "hackernews:50869544",
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "url": "https://wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T21:00:02.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 206,
+            "comments": 170,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50869544"
+          }
+        },
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-12T17:27:55.000Z",
+          "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 5.182277683909431,
+      "breakdown": {
+        "hnPoints": 1.7156367016191527,
+        "hnComments": 0.9695206377233223,
+        "mentions": 0.8333333333333333,
+        "recency": 0.4637870112336231,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50883914",
+      "representativeId": "hackernews:50883914",
+      "items": [
+        {
+          "id": "hackernews:50883914",
+          "title": "Young viewers are losing interest in AI-made content",
+          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
+          "source": "hackernews",
+          "publishedAt": "2026-12-14T01:37:28.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 83,
+            "comments": 89,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50883914"
+          }
+        }
+      ],
+      "score": 4.870406224505222,
+      "breakdown": {
+        "hnPoints": 1.4254777371434515,
+        "hnComments": 0.8484916006794568,
+        "mentions": 0.0,
+        "recency": 1.3964368866823142,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50869920",
+      "representativeId": "hackernews:50869920",
+      "items": [
+        {
+          "id": "hackernews:50869920",
+          "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T21:35:37.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 122,
+            "comments": 87,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50869920"
+          }
+        },
+        {
+          "id": "hackernews:50867875",
+          "title": "The abc conjecture [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T18:11:14.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 619,
+            "comments": 580,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50867875"
+          }
+        }
+      ],
+      "score": 4.674500611821681,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.47450061182168113,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50876782",
+      "representativeId": "hackernews:50876782",
+      "items": [
+        {
+          "id": "hackernews:50876782",
+          "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+          "source": "hackernews",
+          "publishedAt": "2026-12-13T14:26:20.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 269,
+            "comments": 41,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50876782"
+          }
+        }
+      ],
+      "score": 4.613626802184607,
+      "breakdown": {
+        "hnPoints": 1.801118445648789,
+        "hnComments": 0.7047812040004495,
+        "mentions": 0.0,
+        "recency": 0.9077271525353683,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50869724",
+      "representativeId": "hackernews:50869724",
+      "items": [
+        {
+          "id": "hackernews:50869724",
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T21:18:38.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 463,
+            "comments": 161,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50869724"
+          }
+        }
+      ],
+      "score": 4.603999518818343,
+      "breakdown": {
+        "hnPoints": 1.97531722370339,
+        "hnComments": 0.9593256324940144,
+        "mentions": 0.0,
+        "recency": 0.469356662620938,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50879674",
+      "representativeId": "hackernews:50879674",
+      "items": [
+        {
+          "id": "hackernews:50879674",
+          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "url": "https://air.security/blog-posts/ai-hulud",
+          "source": "hackernews",
+          "publishedAt": "2026-12-13T18:47:49.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 91,
+            "comments": 58,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50879674"
+          }
+        }
+      ],
+      "score": 4.497203577000764,
+      "breakdown": {
+        "hnPoints": 1.4547450822917476,
+        "hnComments": 0.7688672468575888,
+        "mentions": 0.0,
+        "recency": 1.073591247851428,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50882583",
+      "representativeId": "hackernews:50882583",
+      "items": [
+        {
+          "id": "hackernews:50882583",
+          "title": "Kaiser nurses set to strike over AI",
+          "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai",
+          "source": "hackernews",
+          "publishedAt": "2026-12-13T22:58:35.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 38,
+            "comments": 17,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50882583"
+          }
+        }
+      ],
+      "score": 4.18470987085932,
+      "breakdown": {
+        "hnPoints": 1.1786372134757952,
+        "hnComments": 0.5450133092487028,
+        "mentions": 0.0,
+        "recency": 1.2610593481348213,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50874344",
+      "representativeId": "hackernews:50874344",
+      "items": [
+        {
+          "id": "hackernews:50874344",
+          "title": "Ace Music V1 Flash: Local open weight text to song",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+          "source": "hackernews",
+          "publishedAt": "2026-12-13T09:30:38.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 41,
+            "comments": 65,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50874344"
+          }
+        }
+      ],
+      "score": 3.943304996564802,
+      "breakdown": {
+        "hnPoints": 1.2024791526138692,
+        "hnComments": 0.7900082711932495,
+        "mentions": 0.0,
+        "recency": 0.7508175727576833,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50869666",
+      "representativeId": "hackernews:50869666",
+      "items": [
+        {
+          "id": "hackernews:50869666",
+          "title": "Claude Ultra Plan now only 10x Pro",
+          "url": "https://claude.com/pricing",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T21:12:15.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 68,
+            "comments": 73,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50869666"
+          }
+        }
+      ],
+      "score": 3.8412117008209576,
+      "breakdown": {
+        "hnPoints": 1.3621923074258677,
+        "hnComments": 0.8115816774297799,
+        "mentions": 0.0,
+        "recency": 0.4674377159653097,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50868206",
+      "representativeId": "hackernews:50868206",
+      "items": [
+        {
+          "id": "hackernews:50868206",
+          "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+          "url": "https://the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T18:43:23.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 70,
+            "comments": 61,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50868206"
+          }
+        }
+      ],
+      "score": 3.774448658109649,
+      "breakdown": {
+        "hnPoints": 1.3713849028644205,
+        "hnComments": 0.7782193286253187,
+        "mentions": 0.0,
+        "recency": 0.42484442661990984,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50870425",
+      "representativeId": "hackernews:50870425",
+      "items": [
+        {
+          "id": "hackernews:50870425",
+          "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T22:26:36.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 67,
+            "comments": 23,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50870425"
+          }
+        }
+      ],
+      "score": 3.6470383959068022,
+      "breakdown": {
+        "hnPoints": 1.3574955969752556,
+        "hnComments": 0.5992591196328295,
+        "mentions": 0.0,
+        "recency": 0.4902836792987171,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50869673",
+      "representativeId": "hackernews:50869673",
+      "items": [
+        {
+          "id": "hackernews:50869673",
+          "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+          "url": "https://100toolkit.com/blog/uvb-76",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T21:12:56.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 58,
+            "comments": 21,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50869673"
+          }
+        }
+      ],
+      "score": 3.562315945779843,
+      "breakdown": {
+        "hnPoints": 1.3118210733004767,
+        "hnComments": 0.5828521095705937,
+        "mentions": 0.0,
+        "recency": 0.467642762908772,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50870210",
+      "representativeId": "hackernews:50870210",
+      "items": [
+        {
+          "id": "hackernews:50870210",
+          "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+          "url": "https://twitter.com/kjaved_/status/2131425163702874339",
+          "source": "hackernews",
+          "publishedAt": "2026-12-12T22:03:58.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 31,
+            "comments": 13,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50870210"
+          }
+        }
+      ],
+      "score": 3.2958311924787336,
+      "breakdown": {
+        "hnPoints": 1.1149929226479118,
+        "hnComments": 0.4976250423777937,
+        "mentions": 0.0,
+        "recency": 0.48321322745302775,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-13T15:00:00.000Z",
+          "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+          "trust": 0.6,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-12T19:13:02.000Z",
+          "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.660887512021534,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.8333333333333333,
+        "recency": 0.9275541786882006,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+          "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+          "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-13T23:45:15.000Z",
+          "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.3494003961233423,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.2994003961233425,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-13T22:16:51.000Z",
+          "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination: Astra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace: The kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue. OpenAI retired their video generation model, Sora, earlier this year . So how did Astra create this animated video? Unsurprisingly, the answer is code, combined with their static image generation model. Astra started out by using the image_gen tool to create several reference images. Annoyingly, that tool doesn't expose the exact version of the underlying image model, but I expect it's ChatGPT Images 2.6 , which was released on November 4th. Here's one of those reference images: I extracted the prompts it sent to the image generator into this markdown file . Some highlights: Almost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. [...] Rescuer is an anthropomorphic white pelican with a long orange gular pouch and beak on a professional bodybuilder's spectacularly jacked physique with white feathers, wearing a bright red tank top and gold chain. Comically muscular, extremely heroic. Why a pelican on a bicycle? For a moment I thought it might have learned about my benchmark from the model weights, but it turned out the ChatGPT memory feature had injected notes about pelicans on bicycles (and an alarmingly long list of other pieces of personal context) invisibly into the conversation without me asking it to. I continue to dislike this feature . When I asked why it had picked a pelican, it said: It was a deliberate Easter egg for you. I know from previous conversations that a pelican riding a bicycle is your signature AI image-generation benchmark. Making him a ridiculously muscular single father of 47 who cycles across a flooded Dubai seemed like the natural evolution of that benchmark. Astra has a dry sense of humor which I am rather enjoying. But let's talk about the code In Astra's own words : I generated six images, then wrote a custom animation engine in C++ specifically for this 30-second video. Astra is the first model I've used which seems keen to use C++! I had it provide me a zip file with all of the build scripts, which I've pushed to this GitHub repository . It used 1,635 lines of C++, 660 of Python, and 158 of JavaScript. There are some neat tricks in there. The video is crafted from six generated images ( 0 , 1 , 2 , 3 , 4 , 5 ), each of which is a triptych (the model's own term) of three panels, as seen above. The C++ code then animates them. tears.h is a fluid simulation engine for the tears (there are a lot of tears in this video). money.h generates rotating coins and fluttering bank notes entirely in code. cycling.h extracts and then deforms the leg parts of a pelican image to make it appear like it's cycling. When I asked how it worked, Astra built me this explainer video showing how each of the animated scenes is constructed: The audio narration was created using CMU's Flite speech synthesis engine, driven by Python ctypes in speech.py . The musical score is composed using Python, with FluidSynth (again via ctypes ) and the TimGM6mb.sf2 sound font providing the instruments. The captions are rendered by this type.js Node script , using OpenSans-ExtraBold.ttf and NotoColorEmoji.ttf . Here's the list of captions: const captions = [ [ 0 , 0 , 925 , 'THIS KITTEN' , '🥺' ] , [ 0 , 2 , 1010 , 'GOT 0 LIKES' , '💔' , 'red' ] , [ 0 , 5 , 1005 , 'ON HIS BIRTHDAY' , '😭' ] , [ 1 , 0 , 915 , 'HE CRIED' , '😭' , 'blue' ] , [ 1 , 2 , 919 , 'SO HARD...' , '😭' ] , [ 2 , 0 , 928 , 'HIS TEARS' , '💦' , 'blue' ] , [ 2 , 2 , 929 , 'FLOODED' , null ] , [ 2 , 3 , 932 , 'DUBAI' , '😱' , 'red' ] , [ 3 , 0 , 982 , 'THE RICH' , '💸' , 'green' ] , [ 3 , 2 , 982 , 'ESCAPED' , null ] , [ 3 , 3 , 982 , 'ON PRIVATE' , null ] , [ 3 , 5 , 982 , 'BANANAS' , '🍌' ] , [ 4 , 0 , 853 , 'BUT THIS' , null ] , [ 4 , 2 , 855 , 'PELICAN' , '😳' ] , [ 4 , 3 , 941 , 'A SINGLE DAD' , null ] , [ 4 , 6 , 932 , 'OF 47' , '🤯' ] , [ 5 , 0 , 939 , 'PEDALED' , null ] , [ 5 , 1 , 956 , '6,000 MILES' , '🔥' , 'green' , [ 1 , 3 ] ] , [ 5 , 4 , 937 , 'THROUGH THE TEARS' , '💦' , 'blue' ] , [ 6 , 0 , 973 , 'JUST TO' , null ] , [ 6 , 2 , 974 , 'GIVE HIM...' , null ] , [ 7 , 0 , 99 , 'ONE LIKE' , '❤️' ] , [ 8 , 0 , 922 , '20 YEARS LATER' , null ] , [ 9 , 0 , 886 , 'THAT KITTEN' , null ] , [ 9 , 2 , 900 , 'BECAME...' , '👑' ] , [ 10 , 0 , 1081 , 'THE CEO' , '💰' , 'green' ] , [ 10 , 4 , 1081 , 'OF WATER' , '💧' , 'blue' ] , [ 11 , 0 , 913 , 'EVERY TIME' , null ] , [ 11 , 2 , 913 , 'YOU SCROLL' , '📱' ] , [ 12 , 0 , 945 , 'HE FIRES' , '🔥' , 'red' ] , [ 12 , 2 , 949 , 'A DOLPHIN' , '💔' ] , [ 13 , 0 , 840 , 'TYPE “AMEN”' , '🙏' , 'green' ] , [ 13 , 2 , 880 , 'TO SAVE GARY' , '😭' ] ] ; There are a lot of component parts to all of this! I used \"Ultra\" mode for the video, and most of my experiments so far with GPT-6.3 Astra - both in ChatGPT Work and in Codex - have used Ultra mode. I'm on the $200/month OpenAI plan and I am finding that the 3x usage allowance for 6.3 compared to 6.2 means defaulting to Ultra is still staying well within my credit budget. Game projects come with a clear aesthetic I decided to let it loose on my Battle Drones RTS project , which was mainly assembled by Claude Opus 5.5. I fired up Codex and said: In ~/dev/battledrones start your own worktree branch and be ambitious and wildly creative in improving this game - make it much more fun and give the graphics a significant upgrade too I haven't merged the branch into main yet, but you can see what it came up with on the PR or via this Cloudflare Pages preview . It's definitely got more of a sense of \"fun\" now - it added a weird Afterglow \"arcade mode\" where you control an individual Goliath, and applied a number of different graphical upgrades - my favorite is the new tire tracks left by the tanks. It also redesigned the launch screen to look like this: Then David Cramer shared this image of his game project, also by Astra, saying \"I've seen a half dozen that look like this today\": It turns out Astra has a very obvious preferred aesthetic for game projects, which really stands out once you've seen a few examples. Does it Blend? I love trying these models with Blender , so I fired up a fresh Codex session and prompted: You have Blender on this machine. Use it to create a short extremely realistic 3D video of a kakapo parrot - research online for reference images first I was impressed by the initial frame - really great feathers! - but when I clicked \"play\", the face started moving in a way that didn't seem to connect with the body. I opened up the Blender file it had created (130MB! presumably because of all those feathers) and found that it had only bothered with the areas of the bird that would be in the shot: I expect I could get a better result if I encouraged Astra to find some videos of Kākāpō and use its video analysis abilities for extra inspiration. And some stuff other people have built Twitter is flooded with impressive GPT-6.3 Astra 3D projects right now. Here are a few that caught my eye, imported (by Astra driving a browser in Codex) from my Twitter bookmarks: A 184-acre garden with 38,219 trees in Three.js Victor E. Nunez ( @victornunez ) · December 13, 2026 San Francisco’s Sutro Baths recreated in Blender Sharif Shameem ( @sharifshameem ) · December 11, 2026 An abandoned swimming pool you can explore in your browser Thomas Ricouard ( @Dimillian ) · December 12, 2026 An infinite city of neo-Gothic towers in a stormy ocean Ethan Mollick ( @emollick ) · December 11, 2026 A time-lapse of the Sagrada Família’s 144-year construction krish ( @krishnerkar ) · December 12, 2026 From five bouncing balls to a 3D neon maze Riley Goodside ( @goodside ) · December 12, 2026 A voice-controlled version of Daft Punk’s “Around the World” Matt Webb ( @genmon ) · December 13, 2026 A cat knocking a glass of water off a table Gabriel Chua ( @gabrielchua ) · December 11, 2026 Tags: 3d , ai , openai , generative-ai , llms , blender , slop , gpt",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.277730746628593,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.2277307466285934,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+          "title": "Claude users’ biggest request is AI safety",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-13T19:33:17.000Z",
+          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.005380893546134,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.1053808935461342,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+          "title": "There’s more to the AI viking slop that’s circulating the internet",
+          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-13T16:00:00.000Z",
+          "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.8639692378461012,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.9639692378461013,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+          "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+          "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-12T23:54:53.000Z",
+          "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documentation on Datasette's approach to authentication and permissions. Tags: youtube , datasette , bluesky",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.5688654828201278,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.518865482820128,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+          "title": "datasette-auth-atproto 0.1",
+          "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-12T23:35:39.000Z",
+          "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required . If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done. Tags: bluesky , datasette , openai",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.5624999709241059,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5124999709241062,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-12T18:00:00.000Z",
+          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.3131784143995164,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.4131784143995166,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "representativeId": "theverge-ai:https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "title": "OpenAI’s new water and power numbers are missing the big picture",
+          "url": "https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-12T17:24:57.000Z",
+          "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.3039876477354027,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.4039876477354028,
+        "sourceTrust": 0.8999999999999999
+      }
+    }
+  ],
+  "selectedIds": [
+    "hackernews:50879862",
+    "hackernews:50869544",
+    "hackernews:50883914",
+    "hackernews:50869920",
+    "hackernews:50876782"
+  ]
+}
