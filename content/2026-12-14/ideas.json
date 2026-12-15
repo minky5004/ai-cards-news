@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-15T09:50:13.547Z",
+  "idea": {
+    "productName": "TremorJam",
+    "tagline": "맥북 모션 센서 도청을 미세 진동으로 막는다",
+    "oneLineSummary": "내장 가속도계 기반의 키스트로크 탈취 공격을 무력화하는 맥OS 보안 유틸리티를 애플 실리콘 맥북 사용자에게 판매합니다.",
+    "problem": "애플 실리콘 맥북 사용자는 센서 권한 창 없이도 모션 데이터로 타이핑이 복원되는 취약점에 노출되어 있습니다. 별도 경고 표시가 전혀 뜨지 않아 사용자가 비밀번호 탈취 여부를 알 수 없습니다.",
+    "productDescription": "맥OS 26 환경에서 권한 없이 작동하는 가속도계 기반 키 탈취 공격(keytremor)을 방어하는 백그라운드 보안 도구입니다. 백그라운드 프로세스가 내장 모션 센서를 800Hz로 지속 폴링하거나 HIDIdleTime 카운터를 조회하는 이상 징후를 실시간으로 탐지합니다. 키보드 입력 순간 햅틱 트랙패드와 내장 스피커로 비가청 미세 진동 노이즈를 주입해 센서의 진동 파형 분석을 무력화합니다.",
+    "keyFeatures": [
+      "800Hz 고주파 센서 접근 실시간 탐지",
+      "타이핑 시 햅틱 트랙패드 미세 노이즈 주입",
+      "비인가 프로세스의 모션 데이터 유출 차단",
+      "외부 키보드 연결 시 자동 절전 모드 전환"
+    ],
+    "persona": "맥북 내장 키보드로 마스터 비밀번호와 고객 개인정보를 직접 입력하는 핀테크 스타트업 보안 담당자입니다.",
+    "businessModel": "개인용 평생 라이선스는 기기당 19달러에 일회성 판매하며, 중앙 관제 대시보드를 포함한 기업용 라이선스는 기기당 월 3달러 구독제로 제공합니다.",
+    "marketStats": "기사에 규모 근거 없음. 다만 애플 실리콘 칩셋과 모션 센서가 탑재된 맥북 전 모델이 이번 센서 도청 취약점의 잠재적 영향권에 있습니다.",
+    "goToMarket": "keytremor 및 BRUTUS 취약점이 공유된 해커뉴스 및 맥 보안 오픈소스 커뮤니티에서 실증 데모 영상과 방어율 벤치마크를 공개해 초기 100명의 파워 유저를 모읍니다.",
+    "unfairAdvantage": "애플 공식 패치가 출시되기 전까지 모션 센서 접근 권한 체계의 공백을 선제적으로 메우는 즉시 실행형 소프트웨어 솔루션입니다.",
+    "competitors": [
+      "LuLu — 네트워크 아웃바운드 차단용 · 하드웨어 센서 사이드채널 미대응",
+      "OverSight — 마이크 및 카메라 접근 감지용 · 모션 센서 감시 기능 부재",
+      "BlockBlock — 지속성 설치 악성코드 감지용 · 런타임 센서 데이터 폴링 미감지"
+    ],
+    "risks": [
+      "애플이 차기 맥OS 업데이트에서 모션 센서에 명시적 권한 승인 창을 도입할 경우 제품 가치 급감",
+      "햅틱 및 오디오 노이즈 발생으로 인한 맥북 배터리 소모 증가 및 사용자 타이핑 이질감 발생"
+    ],
+    "actionPlan": [
+      "keytremor 오픈소스 리포지토리를 클론해 모션 센서 수치 재밍 스크립트 작성",
+      "HIDIdleTime 및 800Hz 센서 호출 프로세스 탐지 데몬 프로토타입 구현",
+      "햅틱 노이즈 주입 시 keytremor 인식 성공률이 87.9%에서 10% 이하로 떨어지는지 검증"
+    ],
+    "recommendation": "OS 차원의 권한 구멍을 기민하게 파고든 시의적절한 보안 유틸리티입니다. 다만 애플이 보안 패치를 적용하면 제품 수명이 즉시 끝날 수 있으므로 단발성 유틸리티 판매로 빠르게 회수해야 합니다.",
+    "searchQuery": "accelerometer keystroke attack defense",
+    "novelty": {
+      "verdict": "NONE",
+      "reason": "HN 에서 비슷한 글을 찾지 못했다",
+      "evidence": [ ]
+    },
+    "sources": [
+      {
+        "clusterId": "hackernews:50893169",
+        "title": "Gemini Agent",
+        "url": "https://gemini.google/overview/agent"
+      },
+      {
+        "clusterId": "openai:https://openai.com/index/meet-skydive",
+        "title": "Meet Skydive",
+        "url": "https://openai.com/index/meet-skydive"
+      },
+      {
+        "clusterId": "hackernews:50899404",
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast"
+      },
+      {
+        "clusterId": "hackernews:50896804",
+        "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+        "url": "https://github.com/ds-kimi/keytremor"
+      },
+      {
+        "clusterId": "hackernews:50894420",
+        "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+        "url": "https://twitter.com/paulg/status/2132515722815316160"
+      },
+      {
+        "clusterId": "hackernews:50883914",
+        "title": "Young viewers are losing interest in AI-made content",
+        "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content"
+      },
+      {
+        "clusterId": "hackernews:50899093",
+        "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html"
+      },
+      {
+        "clusterId": "hackernews:50890044",
+        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+      },
+      {
+        "clusterId": "hackernews:50902382",
+        "title": "Beal's Conjecture Solved [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+      },
+      {
+        "clusterId": "hackernews:50899739",
+        "title": "Brazil's Nubank will provide an MCP server for AI agents",
+        "url": "https://nu-mcp.nubank.com.br/?lang=en"
+      },
+      {
+        "clusterId": "hackernews:50886353",
+        "title": "How AI is impacting Math 55 at Harvard",
+        "url": "https://wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa"
+      },
+      {
+        "clusterId": "hackernews:50891904",
+        "title": "LLM Memory Calculator",
+        "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator"
+      },
+      {
+        "clusterId": "hackernews:50888828",
+        "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+        "url": "https://designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio"
+      },
+      {
+        "clusterId": "hackernews:50893372",
+        "title": "3M open-weight models, and what's inside one",
+        "url": "https://ngrok.com/blog/open-weight-models"
+      },
+      {
+        "clusterId": "hackernews:50889685",
+        "title": "AI Wealth Is Transforming Philanthropy",
+        "url": "https://newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy"
+      }
+    ]
+  }
+}
