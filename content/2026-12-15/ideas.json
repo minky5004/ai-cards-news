@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-16T05:42:08.685Z",
+  "idea": {
+    "productName": "KeyJam",
+    "tagline": "맥 모션 센서 타이핑 도청을 즉시 차단합니다",
+    "oneLineSummary": "맥북 내장 모션 센서의 키로깅 공격을 감지하고 차단하는 보안 프로그램을 macOS 사용자에게 파는가",
+    "problem": "애플 실리콘 맥북의 모션 센서가 타이핑 진동을 읽어 키를 훔쳐갑니다. 권한 프롬프트도 없이 앱이 센서에 접근해 비밀번호가 유출될 위험이 큽니다.",
+    "productDescription": "맥북 내장 가속도계와 자이로스코프를 악용한 모션 센서 키로깅 시도를 실시간으로 감지하고 차단하는 보안 프로그램을 만듭니다. macOS에서 권한 없이 타이핑 진동을 읽어가는 비정상적인 접근을 모니터링합니다. 키를 누를 때 발생하는 미세한 섀시 진동 패턴 분석을 기반으로 방어 기능을 제공합니다.",
+    "keyFeatures": [
+      "모션 센서 접근 실시간 감지",
+      "키로깅 진동 패턴 차단",
+      "권한 없는 센서 호출 방어"
+    ],
+    "persona": "macOS 26 환경에서 사내 보안을 책임지는 IT 인프라 관리자",
+    "businessModel": "맥북 한 대당 연간 19달러의 구독형 라이선스로 판매합니다",
+    "marketStats": "기사에 규모 근거 없음",
+    "goToMarket": "GitHub의 keytremor 오픈소스 저장소 이슈와 레포지토리를 주시하는 보안 커뮤니티 개발자들을 대상으로 초기 고객을 모읍니다",
+    "unfairAdvantage": "맥북 내부 모션 센서 취약점을 다룬 실제 공격 코드와 방어 연구 사례를 직접 분석하고 대응책을 구현하고 있습니다",
+    "competitors": [
+      "Keytremor — 공격 코드와 방어 테스트를 제공하는 오픈소스 저장소"
+    ],
+    "risks": [
+      "애플이 macOS 업데이트에서 센서 권한 프롬프트를 직접 강화할 경우 제품의 존재 가치가 낮아집니다",
+      "센서 샘플링 주기를 방해하는 과정에서 시스템 성능 저하가 발생할 수 있습니다"
+    ],
+    "actionPlan": [
+      "keytremor 레포지토리의 방어 코드 분석",
+      "macOS 800Hz 센서 데이터 차단 로직 구현",
+      "오픈소스 커뮤니티에 초기 버전 배포 후 피드백 수집"
+    ],
+    "recommendation": "맥북 모션 센서 취약점이라는 매우 구체적이고 시급한 위협을 정조준합니다. 다만 애플이 자체 보안 패치를 통해 이 문제를 기본 해결할 경우 사업 지속성에 타격을 입을 수 있습니다.",
+    "searchQuery": "macbook motion sensor keylogger vibration attack",
+    "novelty": {
+      "verdict": "NONE",
+      "reason": "HN 에서 비슷한 글을 찾지 못했다",
+      "evidence": [ ]
+    },
+    "sources": [
+      {
+        "clusterId": "hackernews:50893169",
+        "title": "Gemini Agent",
+        "url": "https://gemini.google/overview/agent"
+      },
+      {
+        "clusterId": "openai:https://openai.com/index/meet-skydive",
+        "title": "Meet Skydive",
+        "url": "https://openai.com/index/meet-skydive"
+      },
+      {
+        "clusterId": "hackernews:50899404",
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast"
+      },
+      {
+        "clusterId": "hackernews:50896804",
+        "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+        "url": "https://github.com/ds-kimi/keytremor"
+      },
+      {
+        "clusterId": "hackernews:50902382",
+        "title": "Beal's Conjecture Solved [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+      },
+      {
+        "clusterId": "hackernews:50894420",
+        "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+        "url": "https://twitter.com/paulg/status/2132515722815316160"
+      },
+      {
+        "clusterId": "hackernews:50899093",
+        "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html"
+      },
+      {
+        "clusterId": "hackernews:50899739",
+        "title": "Brazil's Nubank will provide an MCP server for AI agents",
+        "url": "https://nu-mcp.nubank.com.br/?lang=en"
+      },
+      {
+        "clusterId": "hackernews:50890044",
+        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+      },
+      {
+        "clusterId": "hackernews:50891904",
+        "title": "LLM Memory Calculator",
+        "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator"
+      },
+      {
+        "clusterId": "hackernews:50886353",
+        "title": "How AI is impacting Math 55 at Harvard",
+        "url": "https://wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa"
+      },
+      {
+        "clusterId": "hackernews:50888828",
+        "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+        "url": "https://designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio"
+      },
+      {
+        "clusterId": "hackernews:50893372",
+        "title": "3M open-weight models, and what's inside one",
+        "url": "https://ngrok.com/blog/open-weight-models"
+      },
+      {
+        "clusterId": "hackernews:50889685",
+        "title": "AI Wealth Is Transforming Philanthropy",
+        "url": "https://newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy"
+      },
+      {
+        "clusterId": "hackernews:50897003",
+        "title": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
+        "url": "https://math.mit.edu/~drew/alpoge-anon-claude"
+      }
+    ]
+  }
+}
