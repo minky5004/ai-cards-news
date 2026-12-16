@@ -1,0 +1,1777 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T20:53:03.371Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 4
+    },
+    {
+      "name": "google-deepmind",
+      "ok": true,
+      "itemCount": 5
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 5
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 13,
+      "filtered": 7
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 5,
+      "filtered": 0
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 10,
+      "filtered": 0
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 2,
+      "filtered": 1
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 6
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 45,
+      "filtered": 15
+    }
+  ],
+  "clusters": [
+    {
+      "id": "hackernews:50921426",
+      "representativeId": "hackernews:50921426",
+      "items": [
+        {
+          "id": "hackernews:50921426",
+          "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+          "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T15:54:59.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 451,
+            "comments": 180,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50921426"
+          }
+        },
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
+          "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-16T17:49:10.000Z",
+          "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-16T17:39:53.000Z",
+          "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+          "trust": 0.6,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "title": "Google scraps plan to force schools to allow AI summaries to use search",
+          "url": "https://theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-16T18:20:59.000Z",
+          "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 8.007641037550577,
+      "breakdown": {
+        "hnPoints": 1.9668874239161875,
+        "hnComments": 0.9802372523152534,
+        "mentions": 2.5,
+        "recency": 1.3605163613191358,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "google-deepmind:https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "representativeId": "google-deepmind:https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "items": [
+        {
+          "id": "google-deepmind:https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+          "source": "google-deepmind",
+          "publishedAt": "2026-12-16T20:03:38.000Z",
+          "trust": 1.0,
+          "signals": { }
+        },
+        {
+          "id": "google-deepmind:https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+          "title": "Gemini Decision 2: A frontier decision model",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+          "source": "google-deepmind",
+          "publishedAt": "2026-12-15T09:55:26.000Z",
+          "trust": 1.0,
+          "signals": { }
+        },
+        {
+          "id": "hackernews:50911482",
+          "title": "Gemini Decision 2",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+          "source": "hackernews",
+          "publishedAt": "2026-12-15T22:07:20.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 600,
+            "comments": 175,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50911482"
+          }
+        },
+        {
+          "id": "hackernews:50925298",
+          "title": "Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T20:07:25.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 56,
+            "comments": 5,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50925298"
+          }
+        },
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
+          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-15T21:34:10.000Z",
+          "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 7.598321629994404,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 0.9749550675807676,
+        "mentions": 1.6666666666666665,
+        "recency": 1.4566998957469692,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "hackernews:50921804",
+      "representativeId": "hackernews:50921804",
+      "items": [
+        {
+          "id": "hackernews:50921804",
+          "title": "AI undermines decades of research on effective problem solving",
+          "url": "https://fast.ai/posts/2026-12-09-problem-finding",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T16:23:17.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 218,
+            "comments": 94,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50921804"
+          }
+        },
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
+          "title": "AI agents are running into a busywork problem",
+          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-15T19:48:51.000Z",
+          "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+          "trust": 0.6,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+          "title": "OpenAI thinks AI agents need to get simpler",
+          "url": "https://theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-16T16:33:19.000Z",
+          "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 6.7287980312151205,
+      "breakdown": {
+        "hnPoints": 1.7337665093099754,
+        "hnComments": 0.8586866059087647,
+        "mentions": 1.6666666666666665,
+        "recency": 1.269678249329714,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "google-deepmind:https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "representativeId": "google-deepmind:https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "items": [
+        {
+          "id": "google-deepmind:https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+          "source": "google-deepmind",
+          "publishedAt": "2026-12-16T16:00:35.000Z",
+          "trust": 1.0,
+          "signals": { }
+        },
+        {
+          "id": "hackernews:50921547",
+          "title": "Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T16:03:28.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 546,
+            "comments": 253,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50921547"
+          }
+        }
+      ],
+      "score": 6.578918837054461,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.8333333333333333,
+        "recency": 1.2455855037211279,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "google-deepmind:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "representativeId": "google-deepmind:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "items": [
+        {
+          "id": "google-deepmind:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+          "source": "google-deepmind",
+          "publishedAt": "2026-12-15T18:01:30.000Z",
+          "trust": 1.0,
+          "signals": { }
+        },
+        {
+          "id": "hackernews:50908817",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
+          "source": "hackernews",
+          "publishedAt": "2026-12-15T18:36:08.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 127,
+            "comments": 128,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50908817"
+          }
+        },
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control",
+          "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+          "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-15T18:00:31.000Z",
+          "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 6.189227779749441,
+      "breakdown": {
+        "hnPoints": 1.5609900917070765,
+        "hnComments": 0.9163743153776699,
+        "mentions": 1.6666666666666665,
+        "recency": 0.5451967059980278,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "hackernews:50921788",
+      "representativeId": "hackernews:50921788",
+      "items": [
+        {
+          "id": "hackernews:50921788",
+          "title": "Allstate has been attacked almost continuously by AI tools",
+          "url": "https://allstate.com/serviceupdate",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T16:22:03.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 321,
+            "comments": 247,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50921788"
+          }
+        }
+      ],
+      "score": 5.318313017164132,
+      "breakdown": {
+        "hnPoints": 1.857782671653167,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 1.2605303455109653,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50917761",
+      "representativeId": "hackernews:50917761",
+      "items": [
+        {
+          "id": "hackernews:50917761",
+          "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T11:02:32.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 555,
+            "comments": 332,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50917761"
+          }
+        }
+      ],
+      "score": 5.226819133462087,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 1.0268191334620862,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50905062",
+      "representativeId": "hackernews:50905062",
+      "items": [
+        {
+          "id": "hackernews:50905062",
+          "title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
+          "url": "https://github.com/lymvista/DeskDive",
+          "source": "hackernews",
+          "publishedAt": "2026-12-15T14:07:37.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 31,
+            "comments": 7,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50905062"
+          }
+        },
+        {
+          "id": "hackernews:50920909",
+          "title": "Opensky – Open-source alternative to OpenAI Skydive",
+          "url": "https://github.com/saadkamal/opensky",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T15:19:06.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 313,
+            "comments": 90,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50920909"
+          }
+        }
+      ],
+      "score": 5.110881950928013,
+      "breakdown": {
+        "hnPoints": 1.8496886862125372,
+        "hnComments": 0.8505751761815542,
+        "mentions": 0.0,
+        "recency": 1.210618088533921,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50921838",
+      "representativeId": "hackernews:50921838",
+      "items": [
+        {
+          "id": "hackernews:50921838",
+          "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+          "url": "https://techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T16:24:50.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 163,
+            "comments": 155,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50921838"
+          }
+        }
+      ],
+      "score": 5.055717044298597,
+      "breakdown": {
+        "hnPoints": 1.640723682632624,
+        "hnComments": 0.9522092534365902,
+        "mentions": 0.0,
+        "recency": 1.2627841082293831,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50914441",
+      "representativeId": "hackernews:50914441",
+      "items": [
+        {
+          "id": "hackernews:50914441",
+          "title": "AI attack tools are making margin calls on tech debt",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T03:26:39.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 480,
+            "comments": 275,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50914441"
+          }
+        }
+      ],
+      "score": 4.953239585929123,
+      "breakdown": {
+        "hnPoints": 1.986893545990635,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.7663460399384878,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50922254",
+      "representativeId": "hackernews:50922254",
+      "items": [
+        {
+          "id": "hackernews:50922254",
+          "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+          "url": "https://requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T16:53:55.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 174,
+            "comments": 58,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50922254"
+          }
+        }
+      ],
+      "score": 4.917053081523559,
+      "breakdown": {
+        "hnPoints": 1.6616095309697052,
+        "hnComments": 0.7688672468575888,
+        "mentions": 0.0,
+        "recency": 1.2865763036962645,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50913048",
+      "representativeId": "hackernews:50913048",
+      "items": [
+        {
+          "id": "hackernews:50913048",
+          "title": "We call upon Congress to protect open source and open-weight A.I.",
+          "url": "https://openintelligence.foundation/protect-open-models",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T00:36:57.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1138,
+            "comments": 385,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50913048"
+          }
+        }
+      ],
+      "score": 4.887264934238091,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.6872649342380917,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50922761",
+      "representativeId": "hackernews:50922761",
+      "items": [
+        {
+          "id": "hackernews:50922761",
+          "title": "Why I believe Anthropic is not trustworthy",
+          "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T17:29:10.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 115,
+            "comments": 53,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50922761"
+          }
+        }
+      ],
+      "score": 4.7975045055779235,
+      "breakdown": {
+        "hnPoints": 1.5293200546442252,
+        "hnComments": 0.7521694708713587,
+        "mentions": 0.0,
+        "recency": 1.3160149800623393,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50911359",
+      "representativeId": "hackernews:50911359",
+      "items": [
+        {
+          "id": "hackernews:50911359",
+          "title": "AI was cheap until we couldn't work without it",
+          "url": "https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
+          "source": "hackernews",
+          "publishedAt": "2026-12-15T21:57:34.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 371,
+            "comments": 424,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50911359"
+          }
+        }
+      ],
+      "score": 4.724659248864393,
+      "breakdown": {
+        "hnPoints": 1.9042203279504022,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.6204389209139904,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50905666",
+      "representativeId": "hackernews:50905666",
+      "items": [
+        {
+          "id": "hackernews:50905666",
+          "title": "Go Contributions in the LLM Era",
+          "url": "https://go.dev/blog/llm-era",
+          "source": "hackernews",
+          "publishedAt": "2026-12-15T14:53:47.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 507,
+            "comments": 193,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50905666"
+          }
+        }
+      ],
+      "score": 4.666007042979567,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 0.9933161020136931,
+        "mentions": 0.0,
+        "recency": 0.47269094096587416,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50923471",
+      "representativeId": "hackernews:50923471",
+      "items": [
+        {
+          "id": "hackernews:50923471",
+          "title": "Anthropic Economic Index report: Undercurrents",
+          "url": "https://anthropic.com/research/economic-index-december-2026-report",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T18:13:35.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 43,
+            "comments": 41,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50923471"
+          }
+        }
+      ],
+      "score": 4.476296851206513,
+      "breakdown": {
+        "hnPoints": 1.217445523292164,
+        "hnComments": 0.7047812040004495,
+        "mentions": 0.0,
+        "recency": 1.3540701239138992,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50913660",
+      "representativeId": "hackernews:50913660",
+      "items": [
+        {
+          "id": "hackernews:50913660",
+          "title": "Way faster lossless compression with LLMs",
+          "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T01:42:12.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 189,
+            "comments": 99,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50913660"
+          }
+        }
+      ],
+      "score": 4.473082751993404,
+      "breakdown": {
+        "hnPoints": 1.688067085751122,
+        "hnComments": 0.8683585548682906,
+        "mentions": 0.0,
+        "recency": 0.7166571113739917,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50924467",
+      "representativeId": "hackernews:50924467",
+      "items": [
+        {
+          "id": "hackernews:50924467",
+          "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T19:15:05.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 59,
+            "comments": 15,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50924467"
+          }
+        }
+      ],
+      "score": 4.448617453507676,
+      "breakdown": {
+        "hnPoints": 1.3172282417918013,
+        "hnComments": 0.5228039440135649,
+        "mentions": 0.0,
+        "recency": 1.4085852677023105,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50906767",
+      "representativeId": "hackernews:50906767",
+      "items": [
+        {
+          "id": "hackernews:50906767",
+          "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+          "url": "https://jo3-l.dev/posts/chonky-sdk",
+          "source": "hackernews",
+          "publishedAt": "2026-12-15T16:19:24.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 243,
+            "comments": 124,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50906767"
+          }
+        }
+      ],
+      "score": 4.378369796922521,
+      "breakdown": {
+        "hnPoints": 1.7685432005524324,
+        "hnComments": 0.9104348742922621,
+        "mentions": 0.0,
+        "recency": 0.49939172207782606,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50913292",
+      "representativeId": "hackernews:50913292",
+      "items": [
+        {
+          "id": "hackernews:50913292",
+          "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+          "url": "https://simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T01:02:34.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 92,
+            "comments": 126,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50913292"
+          }
+        }
+      ],
+      "score": 4.270308689243202,
+      "breakdown": {
+        "hnPoints": 1.4582231588912378,
+        "hnComments": 0.9134279794279235,
+        "mentions": 0.0,
+        "recency": 0.6986575509240405,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "openai:https://openai.com/index/dynamic-weird-machine-programming",
+      "representativeId": "openai:https://openai.com/index/dynamic-weird-machine-programming",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/dynamic-weird-machine-programming",
+          "title": "Dynamic Weird Machine Programming",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "source": "openai",
+          "publishedAt": "2026-12-15T18:00:00.000Z",
+          "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+          "trust": 1.0,
+          "signals": {
+            "points": 97,
+            "comments": 53,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50919046"
+          }
+        }
+      ],
+      "score": 4.259939212234013,
+      "breakdown": {
+        "hnPoints": 1.475070932311586,
+        "hnComments": 0.7521694708713587,
+        "mentions": 0.0,
+        "recency": 0.5326988090510685,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "hackernews:50906936",
+      "representativeId": "hackernews:50906936",
+      "items": [
+        {
+          "id": "hackernews:50906936",
+          "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source": "hackernews",
+          "publishedAt": "2026-12-15T16:30:49.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 155,
+            "comments": 109,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50906936"
+          }
+        }
+      ],
+      "score": 4.214029112376787,
+      "breakdown": {
+        "hnPoints": 1.62463438253496,
+        "hnComments": 0.8863304010013479,
+        "mentions": 0.0,
+        "recency": 0.5030643288404785,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50922922",
+      "representativeId": "hackernews:50922922",
+      "items": [
+        {
+          "id": "hackernews:50922922",
+          "title": "LoomNano: Three tiny transformers you can train from scratch",
+          "url": "https://github.com/kaicianflone/LoomNano",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T17:40:07.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 51,
+            "comments": 5,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50922922"
+          }
+        }
+      ],
+      "score": 4.134343304805669,
+      "breakdown": {
+        "hnPoints": 1.271189988341675,
+        "hnComments": 0.337857147626047,
+        "mentions": 0.0,
+        "recency": 1.3252961688379468,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50914919",
+      "representativeId": "hackernews:50914919",
+      "items": [
+        {
+          "id": "hackernews:50914919",
+          "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+          "url": "https://github.com/yazinsai/localgpt",
+          "source": "hackernews",
+          "publishedAt": "2026-12-16T04:35:52.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 35,
+            "comments": 12,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50914919"
+          }
+        }
+      ],
+      "score": 3.637694353372577,
+      "breakdown": {
+        "hnPoints": 1.1528859574457346,
+        "hnComments": 0.4836511198071519,
+        "mentions": 0.0,
+        "recency": 0.8011572761196905,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50905945",
+      "representativeId": "hackernews:50905945",
+      "items": [
+        {
+          "id": "hackernews:50905945",
+          "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+          "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+          "source": "hackernews",
+          "publishedAt": "2026-12-15T15:15:41.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 91,
+            "comments": 9,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50905945"
+          }
+        }
+      ],
+      "score": 3.5683061120299793,
+      "breakdown": {
+        "hnPoints": 1.4547450822917476,
+        "hnComments": 0.4341792774341453,
+        "mentions": 0.0,
+        "recency": 0.4793817523040862,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50907830",
+      "representativeId": "hackernews:50907830",
+      "items": [
+        {
+          "id": "hackernews:50907830",
+          "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
+          "url": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "source": "hackernews",
+          "publishedAt": "2026-12-15T17:29:55.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 47,
+            "comments": 9,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50907830"
+          }
+        }
+      ],
+      "score": 3.4021303526319793,
+      "breakdown": {
+        "hnPoints": 1.2454387323116143,
+        "hnComments": 0.4341792774341453,
+        "mentions": 0.0,
+        "recency": 0.5225123428862193,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50906326",
+      "representativeId": "hackernews:50906326",
+      "items": [
+        {
+          "id": "hackernews:50906326",
+          "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+          "url": "https://arxiv.org/abs/2612.19018",
+          "source": "hackernews",
+          "publishedAt": "2026-12-15T15:44:26.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 57,
+            "comments": 3,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50906326"
+          }
+        }
+      ],
+      "score": 3.2560327791235357,
+      "breakdown": {
+        "hnPoints": 1.3063214701146428,
+        "hnComments": 0.26140197200678245,
+        "mentions": 0.0,
+        "recency": 0.4883093370021103,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+          "title": "Muse arrives on Meta AI glasses in the US",
+          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-16T20:38:07.000Z",
+          "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+          "trust": 0.6,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "title": "You can talk to Muse on Meta’s AI smart glasses now",
+          "url": "https://theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-16T18:30:00.000Z",
+          "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 3.2190197253553086,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.8333333333333333,
+        "recency": 1.4856863920219756,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+          "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-16T14:00:00.000Z",
+          "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+          "trust": 0.6,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+          "title": "Photoshop and Lightroom will let you disable generative AI",
+          "url": "https://theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-16T15:45:27.000Z",
+          "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.9645988967418084,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.8333333333333333,
+        "recency": 1.231265563408475,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+          "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+          "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-16T18:47:34.000Z",
+          "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.433927631914898,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.3839276319148979,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "representativeId": "huggingface:https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "title": "Hugging Face Memo Series",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "source": "huggingface",
+          "publishedAt": "2026-12-16T12:20:44.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 2.429669303955772,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.0796693039557719,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+          "title": "State AGs say they don’t need new laws to rein in frontier AI",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-16T20:48:54.000Z",
+          "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.3960041556734706,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.4960041556734707,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+      "representativeId": "mit-tech-review-ai:https://technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+      "items": [
+        {
+          "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+          "title": "Modernizing enterprise infrastructure for AI",
+          "url": "https://technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+          "source": "mit-tech-review-ai",
+          "publishedAt": "2026-12-16T13:30:00.000Z",
+          "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.1787494571975126,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.1287494571975127,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "openai:https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "representativeId": "openai:https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "items": [
+        {
+          "id": "openai:https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "source": "openai",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 2.1711584427773705,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6711584427773707,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "openai:https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "representativeId": "openai:https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "items": [
+        {
+          "id": "openai:https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "source": "openai",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 2.1711584427773705,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6711584427773707,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+      "representativeId": "mit-tech-review-ai:https://technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+      "items": [
+        {
+          "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+          "title": "Making data security an advantage in the AI era",
+          "url": "https://technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+          "source": "mit-tech-review-ai",
+          "publishedAt": "2026-12-16T13:00:00.000Z",
+          "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.157224304004996,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.1072243040049963,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence",
+          "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+          "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-16T12:15:53.000Z",
+          "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.126313794632851,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.0763137946328514,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "openai:https://openai.com/index/the-judgement-bubble",
+      "representativeId": "openai:https://openai.com/index/the-judgement-bubble",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/the-judgement-bubble",
+          "title": "The judgement bubble",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "source": "openai",
+          "publishedAt": "2026-12-15T18:00:00.000Z",
+          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 2.0326988090510687,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5326988090510685,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "google-deepmind:https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "representativeId": "google-deepmind:https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "items": [
+        {
+          "id": "google-deepmind:https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+          "source": "google-deepmind",
+          "publishedAt": "2026-12-15T17:53:30.000Z",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 2.0304811681359967,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5304811681359969,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/tokenizers-v1-release",
+      "representativeId": "huggingface:https://huggingface.co/blog/tokenizers-v1-release",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/tokenizers-v1-release",
+          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "source": "huggingface",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 2.021158442777371,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6711584427773707,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+          "url": "https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-16T13:13:06.000Z",
+          "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.0165726673028916,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.1165726673028917,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+          "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+          "url": "https://theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-16T13:00:00.000Z",
+          "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.007224304004996,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.1072243040049963,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "representativeId": "theverge-ai:https://theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+          "title": "AI shopping is glitchy, messy, and maybe great for business",
+          "url": "https://theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-16T12:00:00.000Z",
+          "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.9653976181021366,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.0653976181021367,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "representativeId": "huggingface:https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "source": "huggingface",
+          "publishedAt": "2026-12-15T18:00:53.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 1.883000895443527,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5330008954435267,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/16/datasette",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/16/datasette",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/16/datasette",
+          "title": "datasette 1.0a49",
+          "url": "https://simonwillison.net/2026/Dec/16/datasette",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-16T05:30:37.000Z",
+          "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permission checks that were performed, so users with the permissions-debug permission can debug permissions policies. This interface was pretty noisy, since a page might run dozens of permission checks just for things like seeing if the user should have a visible \"edit\" button or not. Datasette core now marks permission checks as \"used\" when they gate a real action that the user has performed - like updating or deleting a row. Plugins can then use the new request_permission_checks() hook to take custom actions against the list of checks used during a request. Tags: datasette , annotated-release-notes",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.8798093608977327,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.8298093608977328,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "representativeId": "huggingface:https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "source": "huggingface",
+          "publishedAt": "2026-12-15T15:47:52.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 1.8393865244423315,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.48938652444233155,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/ibm-research/rad-tfm",
+      "representativeId": "huggingface:https://huggingface.co/blog/ibm-research/rad-tfm",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/ibm-research/rad-tfm",
+          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "source": "huggingface",
+          "publishedAt": "2026-12-15T15:13:08.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 1.8285978389723674,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.4785978389723672,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+          "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+          "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-15T23:54:07.000Z",
+          "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries. Today's video is a demo of the brand new datasette-agent-sandbox-sprites plugin, the first backend for my planned general datasette-agent-sandbox abstraction. Disclaimer: Fly.io have sponsored my work in the past, but I am independently excited about Sprites and have not been compensated for this video. I don't do sponsored content. Tags: sandboxing , datasette , fly , datasette-agent",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+          "title": "datasette-agent-sandbox-sprites 0.1a0",
+          "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-15T22:58:14.000Z",
+          "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+          "title": "datasette-agent-sandbox 0.1a0",
+          "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-15T22:50:58.000Z",
+          "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.718628966905077,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6686289669050771,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/15/datasette-secrets",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/15/datasette-secrets",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/15/datasette-secrets",
+          "title": "datasette-secrets 0.3a1",
+          "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-15T22:27:05.000Z",
+          "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.682304478631923,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6323044786319232,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
+          "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+          "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-15T18:49:20.000Z",
+          "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.599835122963457,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5498351229634573,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-15T23:48:41.000Z",
+          "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.5663014317873956,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6663014317873956,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-15T23:35:00.000Z",
+          "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.5604755889236361,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6604755889236362,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/15/hn-50906511",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/15/hn-50906511",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/15/hn-50906511",
+          "title": "Ask HN: How do I stop getting dumber",
+          "url": "https://simonwillison.net/2026/Dec/15/hn-50906511",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-15T15:58:40.000Z",
+          "summary": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to optimize the site, for example. See also \"The Law of Leaky Abstractions\" by Joel Spolsky: https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a... AI makes this easier, because you can accelerate your rate of learning about different topics - IF you apply it thoughtfully and figure out the best way to use it as a learning resource. I'm having a ton of fun getting it to build me interactive explainers for things at the moment, for example. If you're worried about not learning right now that means you're already in a good position, because you're actively thinking about your own development. Lean into that, set yourself challenges, and remind yourself that you will never run out of new things to learn. (Later in my career I've also found that trying to learn things that are way outside my comfort zone helps keep me humble and keep me thinking about how to grow. I've been taking tap dancing classes at community college for example, and I suck at that.) Tags: joel-spolsky , brad-fitzpatrick , ai , hacker-news , careers",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.5427904769101737,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.4927904769101738,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "title": "Gemini’s computer use is now free on Mac",
+          "url": "https://theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-15T21:45:14.000Z",
+          "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.5155471794208522,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6155471794208521,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "representativeId": "theverge-ai:https://theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "title": "The New York Times reaches AI licensing deal with Google",
+          "url": "https://theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-15T21:09:49.000Z",
+          "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.5017132927105261,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6017132927105262,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
+          "title": "Will a cuter robot get physical AI into homes faster?",
+          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-15T20:28:45.000Z",
+          "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.486061285163861,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5860612851638611,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+          "title": "AI is getting smarter — and better at hiding what it’s up to",
+          "url": "https://theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-15T19:00:00.000Z",
+          "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.453612152002498,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5536121520024981,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-15T15:11:14.000Z",
+          "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.378014580210214,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.47801458021021404,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+          "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-15T14:00:00.000Z",
+          "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.3566528487320264,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.45665284873202644,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+          "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-15T12:41:58.000Z",
+          "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.3343459986127946,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.43434599861279455,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
+          "title": "Claude now lets you create widgets on iOS and Android",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-15T12:24:20.000Z",
+          "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.3294581608435476,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.4294581608435476,
+        "sourceTrust": 0.8999999999999999
+      }
+    }
+  ],
+  "selectedIds": [
+    "hackernews:50921426",
+    "google-deepmind:https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+    "hackernews:50921804",
+    "google-deepmind:https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "google-deepmind:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production"
+  ]
+}
