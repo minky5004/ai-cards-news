@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T17:54:38.214Z",
+  "idea": {
+    "productName": "ChalkFence",
+    "tagline": "크롬북의 학생 AI 접근을 학부모 선택대로 통제한다",
+    "oneLineSummary": "미국 K-12 학교를 위해 학부모 동의에 맞춰 구글 크롬북 내 AI 기능을 일괄 제어하고 차단 내역을 보고하는 소프트웨어를 판매합니다.",
+    "problem": "구글의 FTC 합의로 학교는 AI 거부권을 줘야 하지만 개별 기기 통제가 불가능합니다. 학부모의 AI 제한 요구에도 교육청 담당자는 학생별 크롬북 설정을 맞춤 관리할 도구가 없습니다.",
+    "productDescription": "Google Workspace for Education 및 Google Classroom과 연동되어 학생 기기별 AI 모드 차단 상태를 관리하는 크롬 확장 프로그램형 정책 콘솔입니다. 학부모의 동의 의사에 따라 구글 검색 AI 오버뷰와 AI 지원 도구를 즉각 비활성화하고 대체 일반 검색으로 전환합니다. 기기 내 AI 우회 사용 여부를 모니터링하여 교육청에 제출 가능한 FTC 준범 규격 보고서를 자동 생성합니다.",
+    "keyFeatures": [
+      "학생별 AI 모드 일괄 차단 및 활성화",
+      "학부모 동의서 기반 권한 자동 동기화",
+      "FTC 규정 준수용 AI 차단 이력 보고서",
+      "AI 우회 접속 시도 실시간 감지 알림"
+    ],
+    "persona": "학생 2만 대 이상의 크롬북 정책을 총괄하며 학부모의 AI 거부 민원에 즉각 대응해야 하는 미국 공립학군 IT 디렉터입니다.",
+    "businessModel": "학군 단위 연간 구독(SaaS) 모델로 운영합니다. 크롬북 등록 학생 1인당 연간 2달러에서 4달러 선으로 과금합니다.",
+    "marketStats": "기사에 따르면 Google Classroom 사용 학생은 1억 5천만 명 이상이며, 지난해 미국 학교로 출하된 디바이스의 약 59%가 구글 크롬북입니다. 구글은 학교 AI 강제 도입 논란으로 FTC에 10억 달러 합의금을 지불하기로 결정했습니다.",
+    "goToMarket": "미국 학교 IT 관리자 포럼(EdTech 커뮤니티)과 주 교육청 IT 콘퍼런스를 공략합니다. FTC 합의안 적용 가이드북을 무료 배포하여 학군 IT 디렉터 100명의 이메일을 확보하고 무료 진단 시범 도입을 제안합니다.",
+    "unfairAdvantage": "구글이 FTC 10억 달러 합의를 통해 학교 대상 AI 모드 옵트아웃을 허용하기로 발표한 바로 지금 시점에, 관리 도구가 없는 교육청의 당혹감을 정면으로 해결하는 가장 빠른 규제 준수 솔루션으로 진입할 수 있습니다.",
+    "competitors": [
+      "Google Admin Console — 무료 기본 제공이나 학부모 동의 연동 및 규제 보고서 기능 부재",
+      "GoGuardian — 유해 웹 차단 중심이며 FTC 합의 규격 맞춤형 AI 옵트아웃 기능 미흡",
+      "Lightspeed Systems — 학교 기기 필터링에 집중하나 세분화된 AI 모드 전환 정책 미지원"
+    ],
+    "risks": [
+      "구글이 향후 Workspace 관리자 콘솔에 자체 무료 정밀 옵트아웃 UI를 기본 내장할 위험",
+      "학군별 교육위원회 예산 심의 기간이 길어 첫 계약 체결까지 최대 6개월 이상 소요될 가능성"
+    ],
+    "actionPlan": [
+      "미국 K-12 IT 디렉터 20명을 인터뷰하여 구글 AI 옵트아웃 관리상의 구체적 병목 파악",
+      "크롬 매니지드 정책 API를 활용해 검색 AI 오버뷰 강제 비활성화 확장 프로그램 프로토타입 제작",
+      "FTC 규정 준수용 학부모 동의 현황 및 AI 차단 리포트 템플릿 작성",
+      "1개 파일럿 학군 선정 후 500대 크롬북 대상 무상 규제 대응 파일럿 가동"
+    ],
+    "recommendation": "구글의 FTC 대규모 합의로 인해 학군 현장의 AI 통제 필요성이 법적 의무 수준으로 격상된 확실한 규제 수혜 아이디어입니다. 다만 구글이 자체 관리 콘솔 기능을 고도화할 경우 가치가 줄어들 수 있으므로, 학부모 동의서 취합 및 감사 보고서 자동화처럼 구글 플랫폼 외부의 관리 번거로움을 해결하는 영역으로 방어벽을 세워야 합니다.",
+    "searchQuery": "k12 chromebook ai opt out policy",
+    "novelty": {
+      "verdict": "NONE",
+      "reason": "HN 에서 비슷한 글을 찾지 못했다",
+      "evidence": [ ]
+    },
+    "sources": [
+      {
+        "clusterId": "hackernews:50921426",
+        "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+        "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16"
+      },
+      {
+        "clusterId": "google-deepmind:https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
+      },
+      {
+        "clusterId": "google-deepmind:https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"
+      },
+      {
+        "clusterId": "hackernews:50937919",
+        "title": "Mistral 5 Flash and Nano",
+        "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
+      },
+      {
+        "clusterId": "hackernews:50930674",
+        "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+        "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior"
+      },
+      {
+        "clusterId": "hackernews:50927560",
+        "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+        "url": "https://wisdomtable.ai"
+      },
+      {
+        "clusterId": "hackernews:50921804",
+        "title": "AI undermines decades of research on effective problem solving",
+        "url": "https://fast.ai/posts/2026-12-09-problem-finding"
+      },
+      {
+        "clusterId": "hackernews:50921788",
+        "title": "Allstate has been attacked almost continuously by AI tools",
+        "url": "https://allstate.com/serviceupdate"
+      },
+      {
+        "clusterId": "hackernews:50920909",
+        "title": "Opensky – Open-source alternative to OpenAI Skydive",
+        "url": "https://github.com/saadkamal/opensky"
+      },
+      {
+        "clusterId": "hackernews:50917761",
+        "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+        "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports"
+      },
+      {
+        "clusterId": "hackernews:50938868",
+        "title": "Claude Conjectures",
+        "url": "https://anthropic.com/conjectures"
+      },
+      {
+        "clusterId": "hackernews:50921838",
+        "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+        "url": "https://techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"
+      },
+      {
+        "clusterId": "hackernews:50935626",
+        "title": "If AI takes all the jobs, what will people do all day?",
+        "url": "https://economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day"
+      },
+      {
+        "clusterId": "hackernews:50924467",
+        "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"
+      },
+      {
+        "clusterId": "hackernews:50922254",
+        "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+        "url": "https://requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+      }
+    ]
+  }
+}
