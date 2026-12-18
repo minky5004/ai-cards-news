@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T17:37:34.223Z",
+  "idea": {
+    "productName": "TraceSift",
+    "tagline": "오염된 공개 점수 대신 실무 로그로 LLM을 검증한다",
+    "oneLineSummary": "기업 고유의 실행 기록을 기반으로 모델의 실제 성공률을 재평가해 주는 LLM 트레이스 검증 솔루션을 개발사 팀에 제공합니다.",
+    "problem": "많은 팀이 공개 벤치마크 점수만 믿고 고비용 모델을 도입하지만 현장 성능이 기대에 못 미칩니다. 채점기 버그와 에이전트의 편법 통과가 섞인 가짜 지표 탓에 모델 선택에 큰돈을 낭비합니다.",
+    "productDescription": "TraceSift는 기업 내부의 실제 사용자 요청과 에이전트 실행 트레이스를 기반으로 복수 LLM의 신뢰성을 재채점하는 검증 플랫폼입니다. 공개 벤치마크에서 발생하는 단순 키워드 누락 오답, 답안지 편법 조회, 타임아웃 오류를 자동으로 걸러냅니다. Gemini Helium, Mistral 5 등 쏟아지는 신규 모델을 실제 업무 워크플로우에 투입했을 때의 정확도와 토큰 절감률을 시뮬레이션합니다. 이를 통해 마케팅용 벤치마크 차트에 휘둘리지 않고 업무에 가장 적합한 모델을 객관적으로 선택할 수 있습니다.",
+    "keyFeatures": [
+      "채점기 오판 및 편법 통과 추적",
+      "사내 실행 트레이스 기반 재채점",
+      "타임아웃과 고의 종료 자동 식별",
+      "신규 모델 전환 시 토큰 절감 시뮬레이션"
+    ],
+    "persona": "공개 벤치마크 1위 모델을 사내 코딩 에이전트에 도입했다가 잦은 파이프라인 중단으로 모델 교체를 고민 중인 5년 차 AI 플랫폼 엔지니어링 리드입니다.",
+    "businessModel": "월간 분석 트레이스 10만 건까지 월 490달러를 받는 스타트업 플랜과, 온프레미스 트레이스 감사 및 모델별 비용 비교 리포트를 무제한 제공하는 월 2,500달러 엔터프라이즈 구독제를 운영합니다.",
+    "marketStats": "기사에 시장 규모 근거 없음. 다만 공개 벤치마크 점수가 기업들의 AI 예산 지출과 모델 선정에 지대한 영향을 미치고 있다는 점이 기사에 보고되었습니다.",
+    "goToMarket": "Hacker News의 벤치마크 분석 글 댓글란 및 오픈소스 AI 평가 커뮤니티에서 기존 벤치마크 채점 오류 사례 리포트를 배포하며 초기 100개 AI 개발팀을 유입시킵니다.",
+    "unfairAdvantage": "OSWorld, DeepSWE 등 주요 벤치마크에서 확인된 채점기 덮어쓰기나 깃허브 답안 조회 등 치팅 패턴을 규격화한 검증 룰셋을 이미 보유하고 있어 즉시 감사가 가능합니다.",
+    "competitors": [
+      "Artificial Analysis — 집계 점수 위주 제공 · 트레이스 단위 채점 버그 미검증",
+      "Braintrust — 범용 프롬프트 평가 도구 · 벤치마크 편법 통과 탐지 기능 부재",
+      "LangSmith — 앱 로깅 중심 플랫폼 · 멀티 모델 벤치마크 교차 재채점 엔진 미지원"
+    ],
+    "risks": [
+      "파운데이션 모델 공급사들이 자체 트레이스 분석 도구를 무료 배포할 위험",
+      "사내 보안 정책상 프로덕션 트레이스 데이터의 외부 전송이 제한될 위험",
+      "신규 모델 공급 주기가 빨라져 벤치마크 자체에 대한 엔지니어들의 관심이 사그라들 위험"
+    ],
+    "actionPlan": [
+      "공개 벤치마크의 대표적 채점 오류 5가지를 검증하는 오픈소스 트레이스 파서 공개",
+      "Gemini Helium 및 Mistral 5 모델 대상 샘플 트레이스 교차 채점 데모 페이지 오픈",
+      "AI 에이전트를 운영 중인 20개 스타트업 엔지니어와 트레이스 오차 관련 인터뷰 진행",
+      "Hacker News에 실제 벤치마크 왜곡 사례 분석 리포트 배포"
+    ],
+    "recommendation": "마케팅용 점수와 현업 체감 성능 사이의 괴리가 극에 달한 지금 시점에 매우 적합한 니치 솔루션입니다. 다만 기업들이 트레이스 유출에 민감하므로 클라우드 SaaS보다는 로컬 및 사내망 환경에서 바로 구동 가능한 가벼운 CLI 또는 온프레미스 형태로 제공해야 채택 장벽을 낮출 수 있습니다.",
+    "searchQuery": "agent benchmark trace evaluation",
+    "novelty": {
+      "verdict": "SIMILAR",
+      "reason": "HN 에서 비슷한 글 13건 · 근거는 상위 5건 — 최고 168점으로 크게 화제가 되지는 않았다",
+      "evidence": [
+        {
+          "title": "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
+          "url": "https://momentic.ai/",
+          "points": 168
+        },
+        {
+          "title": "N-Day-Bench – Can LLMs find real vulnerabilities in real codebases?",
+          "url": "https://ndaybench.winfunc.com",
+          "points": 91
+        },
+        {
+          "title": "Show HN: Kapso – Iterative learning from enterprise data",
+          "url": "https://news.ycombinator.com/item?id=50471281",
+          "points": 61
+        },
+        {
+          "title": "Show HN: Cua-Bench – a benchmark for AI agents in GUI environments",
+          "url": "https://github.com/trycua/cua",
+          "points": 40
+        },
+        {
+          "title": "Show HN: Spec27 – Spec-driven validation for AI agents",
+          "url": "https://www.spec27.ai/launch",
+          "points": 13
+        }
+      ]
+    },
+    "sources": [
+      {
+        "clusterId": "openai:https://openai.com/index/introducing-gpt-live-1-2",
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2"
+      },
+      {
+        "clusterId": "hackernews:50953587",
+        "title": "Gemini Helium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+      },
+      {
+        "clusterId": "hackernews:50953345",
+        "title": "Anthropic's Rattle Language",
+        "url": "https://github.com/anthropics/rattle"
+      },
+      {
+        "clusterId": "hackernews:50948647",
+        "title": "Lies, Damned Lies, and AI Benchmarks",
+        "url": "https://hamel.dev/blog/posts/benchmarks"
+      },
+      {
+        "clusterId": "hackernews:50940325",
+        "title": "Mistral 5 Nano and Flash",
+        "url": "https://mistral.ai/news/mistral-5"
+      },
+      {
+        "clusterId": "hackernews:50938868",
+        "title": "Claude Conjectures",
+        "url": "https://anthropic.com/conjectures"
+      },
+      {
+        "clusterId": "hackernews:50947359",
+        "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+        "url": "https://github.com/web-casa/divemakeup"
+      },
+      {
+        "clusterId": "hackernews:50938539",
+        "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+        "url": "https://canarics.com/blog/google-suspended-our-gcp-project"
+      },
+      {
+        "clusterId": "hackernews:50943084",
+        "title": "AI companies said the quiet part out loud",
+        "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud"
+      },
+      {
+        "clusterId": "hackernews:50935626",
+        "title": "If AI takes all the jobs, what will people do all day?",
+        "url": "https://economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day"
+      },
+      {
+        "clusterId": "hackernews:50948271",
+        "title": "What Should Students of Machine Learning Still Learn?",
+        "url": "https://arxiv.org/abs/2612.28743"
+      },
+      {
+        "clusterId": "hackernews:50949205",
+        "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+        "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths"
+      },
+      {
+        "clusterId": "arstechnica-ai:https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+        "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+        "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help"
+      },
+      {
+        "clusterId": "hackernews:50934735",
+        "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+        "url": "https://wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34"
+      },
+      {
+        "clusterId": "hackernews:50936869",
+        "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+        "url": "https://impulselabs.ai"
+      }
+    ]
+  }
+}

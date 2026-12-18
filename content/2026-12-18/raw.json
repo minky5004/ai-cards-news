@@ -1,0 +1,1157 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T17:29:54.056Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 4
+    },
+    {
+      "name": "google-deepmind",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 4
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 6,
+      "filtered": 10
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 5,
+      "filtered": 0
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 6,
+      "filtered": 1
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 1,
+      "filtered": 0
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 5
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 30,
+      "filtered": 19
+    }
+  ],
+  "clusters": [
+    {
+      "id": "openai:https://openai.com/index/introducing-gpt-live-1-2",
+      "representativeId": "openai:https://openai.com/index/introducing-gpt-live-1-2",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/introducing-gpt-live-1-2",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "source": "openai",
+          "publishedAt": "2026-12-18T08:00:00.000Z",
+          "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+          "trust": 1.0,
+          "signals": {
+            "points": 161,
+            "comments": 51,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50953208"
+          }
+        },
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-18T16:00:00.000Z",
+          "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 6.13106407743755,
+      "breakdown": {
+        "hnPoints": 1.6367761613027223,
+        "hnComments": 0.7450530918139344,
+        "mentions": 0.8333333333333333,
+        "recency": 1.4159014909875598,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "hackernews:50953587",
+      "representativeId": "hackernews:50953587",
+      "items": [
+        {
+          "id": "hackernews:50953587",
+          "title": "Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T16:33:12.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 189,
+            "comments": 140,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50953587"
+          }
+        },
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+          "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-18T16:33:45.000Z",
+          "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 6.101452516880123,
+      "breakdown": {
+        "hnPoints": 1.688067085751122,
+        "hnComments": 0.9331464013803678,
+        "mentions": 0.8333333333333333,
+        "recency": 1.4469056964152998,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50953345",
+      "representativeId": "hackernews:50953345",
+      "items": [
+        {
+          "id": "hackernews:50953345",
+          "title": "Anthropic's Rattle Language",
+          "url": "https://github.com/anthropics/rattle",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T16:15:01.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 178,
+            "comments": 112,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50953345"
+          }
+        }
+      ],
+      "score": 5.189897993514284,
+      "breakdown": {
+        "hnPoints": 1.6688803252100854,
+        "hnComments": 0.8914041151072508,
+        "mentions": 0.0,
+        "recency": 1.4296135531969483,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50948647",
+      "representativeId": "hackernews:50948647",
+      "items": [
+        {
+          "id": "hackernews:50948647",
+          "title": "Lies, Damned Lies, and AI Benchmarks",
+          "url": "https://hamel.dev/blog/posts/benchmarks",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T08:44:07.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 336,
+            "comments": 141,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50948647"
+          }
+        }
+      ],
+      "score": 5.077291575974353,
+      "breakdown": {
+        "hnPoints": 1.872430981057878,
+        "hnComments": 0.9344789981941682,
+        "mentions": 0.0,
+        "recency": 1.0703815967223074,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50940325",
+      "representativeId": "hackernews:50940325",
+      "items": [
+        {
+          "id": "hackernews:50940325",
+          "title": "Mistral 5 Nano and Flash",
+          "url": "https://mistral.ai/news/mistral-5",
+          "source": "hackernews",
+          "publishedAt": "2026-12-17T18:33:57.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1580,
+            "comments": 374,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50940325"
+          }
+        },
+        {
+          "id": "hackernews:50937919",
+          "title": "Mistral 5 Flash and Nano",
+          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+          "source": "hackernews",
+          "publishedAt": "2026-12-17T16:05:10.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 309,
+            "comments": 9,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50937919"
+          }
+        },
+        {
+          "id": "hackernews:50939643",
+          "title": "Mistral 5 Flash",
+          "url": "https://docs.mistral.ai/models/mistral-5-flash",
+          "source": "hackernews",
+          "publishedAt": "2026-12-17T17:56:25.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 83,
+            "comments": 10,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50939643"
+          }
+        }
+      ],
+      "score": 4.8202552122187114,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.6202552122187109,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50938868",
+      "representativeId": "hackernews:50938868",
+      "items": [
+        {
+          "id": "hackernews:50938868",
+          "title": "Claude Conjectures",
+          "url": "https://anthropic.com/conjectures",
+          "source": "hackernews",
+          "publishedAt": "2026-12-17T17:05:34.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 653,
+            "comments": 387,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50938868"
+          }
+        }
+      ],
+      "score": 4.786050722110356,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.5860507221103557,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50947359",
+      "representativeId": "hackernews:50947359",
+      "items": [
+        {
+          "id": "hackernews:50947359",
+          "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+          "url": "https://github.com/web-casa/divemakeup",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T05:30:04.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 221,
+            "comments": 108,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50947359"
+          }
+        }
+      ],
+      "score": 4.767793374494296,
+      "breakdown": {
+        "hnPoints": 1.738143705430992,
+        "hnComments": 0.884608364701041,
+        "mentions": 0.0,
+        "recency": 0.9450413043622625,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50938539",
+      "representativeId": "hackernews:50938539",
+      "items": [
+        {
+          "id": "hackernews:50938539",
+          "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+          "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+          "source": "hackernews",
+          "publishedAt": "2026-12-17T16:45:43.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 451,
+            "comments": 196,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50938539"
+          }
+        }
+      ],
+      "score": 4.741729029316209,
+      "breakdown": {
+        "hnPoints": 1.9668874239161875,
+        "hnComments": 0.9962096881718906,
+        "mentions": 0.0,
+        "recency": 0.5786319172281309,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50943084",
+      "representativeId": "hackernews:50943084",
+      "items": [
+        {
+          "id": "hackernews:50943084",
+          "title": "AI companies said the quiet part out loud",
+          "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+          "source": "hackernews",
+          "publishedAt": "2026-12-17T21:33:07.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 140,
+            "comments": 204,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50943084"
+          }
+        }
+      ],
+      "score": 4.487950521706782,
+      "breakdown": {
+        "hnPoints": 1.5921098457611964,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.6958406759455859,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50935626",
+      "representativeId": "hackernews:50935626",
+      "items": [
+        {
+          "id": "hackernews:50935626",
+          "title": "If AI takes all the jobs, what will people do all day?",
+          "url": "https://economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+          "source": "hackernews",
+          "publishedAt": "2026-12-17T13:40:46.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 162,
+            "comments": 447,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50935626"
+          }
+        }
+      ],
+      "score": 4.3526232961612275,
+      "breakdown": {
+        "hnPoints": 1.6387559764862207,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.5138673196750067,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50948271",
+      "representativeId": "hackernews:50948271",
+      "items": [
+        {
+          "id": "hackernews:50948271",
+          "title": "What Should Students of Machine Learning Still Learn?",
+          "url": "https://arxiv.org/abs/2612.28743",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T07:55:04.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 59,
+            "comments": 55,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50948271"
+          }
+        }
+      ],
+      "score": 4.313465636747396,
+      "breakdown": {
+        "hnPoints": 1.3172282417918013,
+        "hnComments": 0.7590270143845762,
+        "mentions": 0.0,
+        "recency": 1.0372103805710182,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50949205",
+      "representativeId": "hackernews:50949205",
+      "items": [
+        {
+          "id": "hackernews:50949205",
+          "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+          "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T09:50:47.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 55,
+            "comments": 32,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50949205"
+          }
+        }
+      ],
+      "score": 4.271512986992287,
+      "breakdown": {
+        "hnPoints": 1.295031927479749,
+        "hnComments": 0.6593072851898583,
+        "mentions": 0.0,
+        "recency": 1.1171737743226802,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+          "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+          "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-18T17:00:22.000Z",
+          "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "url": "https://theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-18T13:00:03.000Z",
+          "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 3.3551683438593365,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.8333333333333333,
+        "recency": 1.4718350105260034,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "hackernews:50934735",
+      "representativeId": "hackernews:50934735",
+      "items": [
+        {
+          "id": "hackernews:50934735",
+          "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+          "url": "https://wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
+          "source": "hackernews",
+          "publishedAt": "2026-12-17T12:24:57.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 41,
+            "comments": 6,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50934735"
+          }
+        }
+      ],
+      "score": 3.258864675738771,
+      "breakdown": {
+        "hnPoints": 1.2024791526138692,
+        "hnComments": 0.3669240563744024,
+        "mentions": 0.0,
+        "recency": 0.4894614667504995,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50936869",
+      "representativeId": "hackernews:50936869",
+      "items": [
+        {
+          "id": "hackernews:50936869",
+          "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+          "url": "https://impulselabs.ai",
+          "source": "hackernews",
+          "publishedAt": "2026-12-17T15:08:05.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 31,
+            "comments": 3,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50936869"
+          }
+        }
+      ],
+      "score": 3.1198815717062143,
+      "breakdown": {
+        "hnPoints": 1.1149929226479118,
+        "hnComments": 0.26140197200678245,
+        "mentions": 0.0,
+        "recency": 0.5434866770515195,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50935789",
+      "representativeId": "hackernews:50935789",
+      "items": [
+        {
+          "id": "hackernews:50935789",
+          "title": "Claude started blocking family history DNA research",
+          "url": "https://reddit.com/r/claude/s/7DUn5Mtcie",
+          "source": "hackernews",
+          "publishedAt": "2026-12-17T13:55:55.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 32,
+            "comments": 2,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50935789"
+          }
+        }
+      ],
+      "score": 3.050937093506056,
+      "breakdown": {
+        "hnPoints": 1.1248927484262843,
+        "hnComments": 0.2071561616226558,
+        "mentions": 0.0,
+        "recency": 0.5188881834571158,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "openai:https://openai.com/index/how-we-built-intelligent-ui",
+      "representativeId": "openai:https://openai.com/index/how-we-built-intelligent-ui",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/how-we-built-intelligent-ui",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "source": "openai",
+          "publishedAt": "2026-12-18T08:00:00.000Z",
+          "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 2.540499629484432,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.0404996294844322,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them",
+          "title": "Open models had a moment this year: Here's what you need to know about them.",
+          "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-17T12:00:05.000Z",
+          "summary": "Experts explain why open models don’t work quite like open source software.",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+          "title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-17T18:29:37.000Z",
+          "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.5018659217353707,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.8333333333333333,
+        "recency": 0.6185325884020375,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "representativeId": "huggingface:https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "source": "huggingface",
+          "publishedAt": "2026-12-18T05:00:13.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 2.277108698406678,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.9271086984066778,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "openai:https://openai.com/index/market-beyond-your-means",
+      "representativeId": "openai:https://openai.com/index/market-beyond-your-means",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/market-beyond-your-means",
+          "title": "Market beyond your means",
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "source": "openai",
+          "publishedAt": "2026-12-18T00:00:00.000Z",
+          "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 2.2646290973266257,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7646290973266255,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/qwen4-harness-adapters",
+      "representativeId": "huggingface:https://huggingface.co/blog/qwen4-harness-adapters",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/qwen4-harness-adapters",
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "source": "huggingface",
+          "publishedAt": "2026-12-18T00:00:00.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 2.1146290973266257,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7646290973266255,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/18/hang-xu",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/18/hang-xu",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/18/hang-xu",
+          "title": "Quoting Hang Xu",
+          "url": "https://simonwillison.net/2026/Dec/18/hang-xu",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-18T08:03:51.000Z",
+          "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.0930738220608966,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.0430738220608968,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "openai:https://openai.com/index/global-post-election-report",
+      "representativeId": "openai:https://openai.com/index/global-post-election-report",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/global-post-election-report",
+          "title": "Global post-election report",
+          "url": "https://openai.com/index/global-post-election-report",
+          "source": "openai",
+          "publishedAt": "2026-12-17T17:00:00.000Z",
+          "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 2.0839606726881197,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5839606726881198,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+          "title": "llm-openai-via-codex 0.1a1",
+          "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-18T07:10:13.000Z",
+          "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.05778002917952,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.00778002917952,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/allenai/molmo3-vllm",
+      "representativeId": "huggingface:https://huggingface.co/blog/allenai/molmo3-vllm",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/allenai/molmo3-vllm",
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "source": "huggingface",
+          "publishedAt": "2026-12-17T19:24:18.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 1.9906259877834023,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6406259877834022,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "representativeId": "huggingface:https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "source": "huggingface",
+          "publishedAt": "2026-12-17T17:52:43.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 1.9540562671859387,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6040562671859386,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/18/gilad-edelman",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/18/gilad-edelman",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/18/gilad-edelman",
+          "title": "Quoting Gilad Edelman",
+          "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-18T00:27:27.000Z",
+          "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary establishment itself, which may discover that readers’ trust, once undermined, will not be so easily regained. — Gilad Edelman , The Literary Industry Is Destroying Its Own Credibility Tags: ai-ethics , ai , llms , writing , ai-misuse , generative-ai",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.8282193046160553,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7782193046160555,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+          "title": "UK mountains in the Grand Canyon",
+          "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-17T22:32:19.000Z",
+          "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first. Download the video (MP4) Tags: gpt , vibe-coding , tools , geospatial , ai , llms , generative-ai",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.7727876372492992,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7227876372492993,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+          "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+          "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-17T21:45:45.000Z",
+          "summary": "OpenAI canceled plans to unveil the gadget this year.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.7515055637966543,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7015055637966545,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/17/datasette-paper",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/17/datasette-paper",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/17/datasette-paper",
+          "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+          "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-17T21:14:21.000Z",
+          "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table and that table will be embedded in the document, or use slash commands to add custom SQL queries. The video ends by showing a custom embed plugin that adds a custom Leaflet-powered view of a row stored in the earthquakes table: Tags: youtube , markdown , datasette , alex-garcia",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.737509892360049,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6875098923600491,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+          "url": "https://theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-18T02:01:55.000Z",
+          "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.7268616187861523,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.8268616187861524,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+          "title": "Thinking Machines launches its real-time AI model in limited preview",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-18T01:32:25.000Z",
+          "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.711353763052002,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.8113537630520019,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors",
+          "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+          "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-17T19:18:22.000Z",
+          "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.6881911032862615,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6381911032862616,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-17T22:16:36.000Z",
+          "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.6155335238578314,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7155335238578315,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+          "url": "https://theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-17T18:53:08.000Z",
+          "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.527938948375624,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6279389483756241,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "title": "You can use Claude to dictate text in other apps and websites now",
+          "url": "https://theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-17T18:12:25.000Z",
+          "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.5117421493901424,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6117421493901425,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
+          "title": "Claude will now let you trigger tasks and write emails by voice",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-17T18:00:08.000Z",
+          "summary": "Claude can also now live translate a conversation with another person",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.5069384524935194,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6069384524935195,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+      "representativeId": "mit-tech-review-ai:https://technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+      "items": [
+        {
+          "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+          "title": "These 10 charts show what changed in AI in 2026",
+          "url": "https://technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+          "source": "mit-tech-review-ai",
+          "publishedAt": "2026-12-17T09:40:09.000Z",
+          "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.4903353580245966,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.44033535802459667,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
+          "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+          "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-17T15:21:16.000Z",
+          "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.448104682505074,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5481046825050743,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "representativeId": "theverge-ai:https://theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+          "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+          "url": "https://theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-17T15:00:00.000Z",
+          "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.4406744198122055,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5406744198122055,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "representativeId": "theverge-ai:https://theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+          "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+          "url": "https://theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-17T13:30:00.000Z",
+          "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.410328696384819,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5103286963848189,
+        "sourceTrust": 0.8999999999999999
+      }
+    }
+  ],
+  "selectedIds": [
+    "openai:https://openai.com/index/introducing-gpt-live-1-2",
+    "hackernews:50953587",
+    "hackernews:50953345",
+    "hackernews:50948647",
+    "hackernews:50940325"
+  ]
+}
