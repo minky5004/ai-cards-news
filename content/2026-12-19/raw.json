@@ -1,0 +1,930 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T16:41:41.054Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 3
+    },
+    {
+      "name": "google-deepmind",
+      "ok": false,
+      "itemCount": 0,
+      "error": "Invalid XML: Error on line 1: Content is not allowed in prolog."
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 1
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 4,
+      "filtered": 0
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 3,
+      "filtered": 1
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 4,
+      "filtered": 2
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 7
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 25,
+      "filtered": 18
+    }
+  ],
+  "clusters": [
+    {
+      "id": "openai:https://openai.com/index/human-oversight-of-ai-research",
+      "representativeId": "openai:https://openai.com/index/human-oversight-of-ai-research",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/human-oversight-of-ai-research",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "source": "openai",
+          "publishedAt": "2026-12-18T11:30:00.000Z",
+          "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+          "trust": 1.0,
+          "signals": { }
+        },
+        {
+          "id": "hackernews:50960304",
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "hackernews",
+          "publishedAt": "2026-12-19T01:45:19.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 634,
+            "comments": 669,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50960304"
+          }
+        }
+      ],
+      "score": 6.177144761284519,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.8333333333333333,
+        "recency": 0.8438114279511857,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "openai:https://openai.com/index/introducing-gpt-live-1-2",
+      "representativeId": "openai:https://openai.com/index/introducing-gpt-live-1-2",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/introducing-gpt-live-1-2",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "source": "openai",
+          "publishedAt": "2026-12-18T08:00:00.000Z",
+          "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+          "trust": 1.0,
+          "signals": {
+            "points": 462,
+            "comments": 204,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50953208"
+          }
+        },
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-18T16:00:00.000Z",
+          "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 5.887517543020584,
+      "breakdown": {
+        "hnPoints": 1.9746231156627843,
+        "hnComments": 1.0,
+        "mentions": 0.8333333333333333,
+        "recency": 0.579561094024466,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "hackernews:50953587",
+      "representativeId": "hackernews:50953587",
+      "items": [
+        {
+          "id": "hackernews:50953587",
+          "title": "Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T16:33:12.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 775,
+            "comments": 629,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50953587"
+          }
+        },
+        {
+          "id": "hackernews:50953462",
+          "title": "Gemini Helium",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T16:24:46.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 91,
+            "comments": 22,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50953462"
+          }
+        },
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+          "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-18T16:33:45.000Z",
+          "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 5.625585162787796,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.8333333333333333,
+        "recency": 0.5922518294544622,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50965083",
+      "representativeId": "hackernews:50965083",
+      "items": [
+        {
+          "id": "hackernews:50965083",
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "source": "hackernews",
+          "publishedAt": "2026-12-19T14:06:24.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 513,
+            "comments": 183,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50965083"
+          }
+        }
+      ],
+      "score": 5.541052088365774,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 0.9833369659142545,
+        "mentions": 0.0,
+        "recency": 1.3577151224515198,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50964854",
+      "representativeId": "hackernews:50964854",
+      "items": [
+        {
+          "id": "hackernews:50964854",
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "url": "https://npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "hackernews",
+          "publishedAt": "2026-12-19T13:39:22.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 158,
+            "comments": 111,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50964854"
+          }
+        }
+      ],
+      "score": 5.054852390664602,
+      "breakdown": {
+        "hnPoints": 1.6307625478589205,
+        "hnComments": 0.8897280003879673,
+        "mentions": 0.0,
+        "recency": 1.3343618424177142,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50953345",
+      "representativeId": "hackernews:50953345",
+      "items": [
+        {
+          "id": "hackernews:50953345",
+          "title": "Anthropic's Rattle Language",
+          "url": "https://github.com/anthropics/rattle",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T16:15:01.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 752,
+            "comments": 413,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50953345"
+          }
+        },
+        {
+          "id": "hackernews:50958822",
+          "title": "Three bugs in Anthropic's verified Rattle parser",
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T23:17:24.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 535,
+            "comments": 139,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50958822"
+          }
+        }
+      ],
+      "score": 4.9673904174944195,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.7673904174944195,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50956530",
+      "representativeId": "hackernews:50956530",
+      "items": [
+        {
+          "id": "hackernews:50956530",
+          "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+          "url": "https://github.com/V3sr/chonk.cpp",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T19:57:18.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 380,
+            "comments": 109,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50956530"
+          }
+        }
+      ],
+      "score": 4.673145900505679,
+      "breakdown": {
+        "hnPoints": 1.9119111870670458,
+        "hnComments": 0.8863304010013479,
+        "mentions": 0.0,
+        "recency": 0.6749043124372847,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50948647",
+      "representativeId": "hackernews:50948647",
+      "items": [
+        {
+          "id": "hackernews:50948647",
+          "title": "Lies, damned lies, and AI benchmarks",
+          "url": "https://hamel.dev/blog/posts/benchmarks",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T08:44:07.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 536,
+            "comments": 189,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50948647"
+          }
+        }
+      ],
+      "score": 4.627519434535865,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 0.9893875919121559,
+        "mentions": 0.0,
+        "recency": 0.4381318426237082,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50966598",
+      "representativeId": "hackernews:50966598",
+      "items": [
+        {
+          "id": "hackernews:50966598",
+          "title": "Mitnc – MIT for everyone except Anthropic license",
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "hackernews",
+          "publishedAt": "2026-12-19T16:14:51.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 79,
+            "comments": 10,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50966598"
+          }
+        }
+      ],
+      "score": 4.53631988912574,
+      "breakdown": {
+        "hnPoints": 1.409781016657681,
+        "hnComments": 0.4521511235672025,
+        "mentions": 0.0,
+        "recency": 1.474387748900856,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50956920",
+      "representativeId": "hackernews:50956920",
+      "items": [
+        {
+          "id": "hackernews:50956920",
+          "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T20:30:37.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 154,
+            "comments": 239,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50956920"
+          }
+        }
+      ],
+      "score": 4.512056451541059,
+      "breakdown": {
+        "hnPoints": 1.6225654432373042,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.6894910083037548,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50947359",
+      "representativeId": "hackernews:50947359",
+      "items": [
+        {
+          "id": "hackernews:50947359",
+          "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+          "url": "https://github.com/web-casa/divemakeup",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T05:30:04.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 292,
+            "comments": 123,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50947359"
+          }
+        }
+      ],
+      "score": 4.323166667611298,
+      "breakdown": {
+        "hnPoints": 1.8274191791002543,
+        "hnComments": 0.90892031462871,
+        "mentions": 0.0,
+        "recency": 0.38682717388233434,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50955160",
+      "representativeId": "hackernews:50955160",
+      "items": [
+        {
+          "id": "hackernews:50955160",
+          "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T18:16:57.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 117,
+            "comments": 63,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50955160"
+          }
+        }
+      ],
+      "score": 4.151832901394787,
+      "breakdown": {
+        "hnPoints": 1.5348196578300592,
+        "hnComments": 0.7842059160203474,
+        "mentions": 0.0,
+        "recency": 0.6328073275443798,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50964415",
+      "representativeId": "hackernews:50964415",
+      "items": [
+        {
+          "id": "hackernews:50964415",
+          "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+          "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+          "source": "hackernews",
+          "publishedAt": "2026-12-19T12:36:06.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 37,
+            "comments": 5,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50964415"
+          }
+        }
+      ],
+      "score": 3.9894032630767784,
+      "breakdown": {
+        "hnPoints": 1.1702804072117703,
+        "hnComments": 0.337857147626047,
+        "mentions": 0.0,
+        "recency": 1.281265708238961,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50949205",
+      "representativeId": "hackernews:50949205",
+      "items": [
+        {
+          "id": "hackernews:50949205",
+          "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+          "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T09:50:47.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 72,
+            "comments": 42,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50949205"
+          }
+        }
+      ],
+      "score": 3.746825227594573,
+      "breakdown": {
+        "hnPoints": 1.3803221151166902,
+        "hnComments": 0.7092181537550141,
+        "mentions": 0.0,
+        "recency": 0.4572849587228686,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50948271",
+      "representativeId": "hackernews:50948271",
+      "items": [
+        {
+          "id": "hackernews:50948271",
+          "title": "What Should Students of Machine Learning Still Learn?",
+          "url": "https://arxiv.org/abs/2612.28743",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T07:55:04.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 61,
+            "comments": 62,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50948271"
+          }
+        }
+      ],
+      "score": 3.7335678286370584,
+      "breakdown": {
+        "hnPoints": 1.327777349227535,
+        "hnComments": 0.781236379619714,
+        "mentions": 0.0,
+        "recency": 0.4245540997898092,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50949692",
+      "representativeId": "hackernews:50949692",
+      "items": [
+        {
+          "id": "hackernews:50949692",
+          "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
+          "url": "https://verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand",
+          "source": "hackernews",
+          "publishedAt": "2026-12-18T10:52:02.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 49,
+            "comments": 42,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50949692"
+          }
+        }
+      ],
+      "score": 3.643409121740504,
+      "breakdown": {
+        "hnPoints": 1.2585719416082857,
+        "hnComments": 0.7092181537550141,
+        "mentions": 0.0,
+        "recency": 0.4756190263772042,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+          "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+          "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-18T17:00:22.000Z",
+          "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "url": "https://theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-18T13:00:03.000Z",
+          "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.485789305273161,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.8333333333333333,
+        "recency": 0.602455971939828,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "representativeId": "theverge-ai:https://theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "title": "The year AI got better, and the backlash got worse",
+          "url": "https://theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-19T15:00:00.000Z",
+          "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.3052340431936713,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.4052340431936714,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "representativeId": "theverge-ai:https://theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "title": "Of course AI can’t make GTA VI",
+          "url": "https://theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-19T14:00:00.000Z",
+          "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.2521496927760873,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.3521496927760874,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "openai:https://openai.com/index/how-we-built-intelligent-ui",
+      "representativeId": "openai:https://openai.com/index/how-we-built-intelligent-ui",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/how-we-built-intelligent-ui",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "source": "openai",
+          "publishedAt": "2026-12-18T08:00:00.000Z",
+          "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 1.9259004651343696,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.4259004651343696,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+          "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+          "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-18T21:59:31.000Z",
+          "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.7799747452979722,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7299747452979723,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+          "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+          "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-18T21:31:00.000Z",
+          "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette , datasette-lite",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+          "title": "datasette-import-from-url 0.1a1",
+          "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-18T19:58:31.000Z",
+          "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
+          "title": "datasette-open-data-search 0.1a0",
+          "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-18T19:54:46.000Z",
+          "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all",
+          "title": "datasette-unsafe-root-for-all 0.1a0",
+          "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-18T15:33:37.000Z",
+          "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette Tags: datasette , uv",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.7667362045954371,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7167362045954373,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "representativeId": "huggingface:https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "source": "huggingface",
+          "publishedAt": "2026-12-18T05:00:13.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 1.7294869452064825,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.3794869452064824,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-18T23:43:27.000Z",
+          "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.6803282445247925,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7803282445247925,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+          "title": "ijson-pyodide 3.6.0.post1",
+          "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-18T17:30:39.000Z",
+          "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel. Tags: pyodide , webassembly , python , projects , json , datasette-lite",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.6642797968792902,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6142797968792904,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "title": "ChatGPT’s Skydive voice control is now on Windows",
+          "url": "https://theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-18T23:04:08.000Z",
+          "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.6608841444089877,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7608841444089878,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-18T22:19:44.000Z",
+          "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.6395079660218852,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7395079660218852,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-18T20:48:26.000Z",
+          "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.597420441894972,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6974204418949721,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/18/hang-xu",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/18/hang-xu",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/18/hang-xu",
+          "title": "Quoting Hang Xu",
+          "url": "https://simonwillison.net/2026/Dec/18/hang-xu",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-18T08:03:51.000Z",
+          "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.476954141449665,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.42695414144966526,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+          "title": "llm-openai-via-codex 0.1a1",
+          "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-18T07:10:13.000Z",
+          "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.4625075790688764,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.4125075790688765,
+        "sourceTrust": 1.0499999999999998
+      }
+    }
+  ],
+  "selectedIds": [
+    "openai:https://openai.com/index/human-oversight-of-ai-research",
+    "openai:https://openai.com/index/introducing-gpt-live-1-2",
+    "hackernews:50953587",
+    "hackernews:50965083",
+    "hackernews:50964854"
+  ]
+}
