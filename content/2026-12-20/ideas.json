@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T17:06:57.488Z",
+  "idea": {
+    "productName": "LabFence",
+    "tagline": "독점 AI 랩 크롤러를 네트워크 단에서 쳐낸다",
+    "oneLineSummary": "웹사이트와 오픈소스 저장소에 최신 AI 크롤러 IP 차단 규칙과 선택적 오픈 라이선스를 자동 동기화해 주는 보안 프록시 서비스입니다.",
+    "problem": "특정 빅테크 AI의 불공정 데이터 수집을 막으려는 개발자가 늘고 있습니다. 하지만 수시로 바뀌는 크롤러 IP 대역과 방화벽 규칙을 개별 사이트마다 수동 관리하기는 버겁습니다.",
+    "productDescription": "LabFence는 대형 AI 기업의 데이터 무단 스크래핑과 연구 독점에 반발하는 개발자를 위한 자동화 보안 솔루션입니다. 앤스로픽 등 공개 연구를 제한하는 AI 기업의 최신 ASN 및 크롤러 IP 주소를 실시간 감시해 사용자의 Cloudflare WAF와 nftables에 즉시 동기화합니다. 아울러 웹 페이지와 코드 저장소에 MITNC-1.0 라이선스 규약 및 EU DSM 텍스트·데이터 마이닝 금지 헤더를 원클릭으로 주입합니다.",
+    "keyFeatures": [
+      "최신 AI 크롤러 IP 자동 갱신",
+      "클라우드플레어 WAF 규칙 즉시 배포",
+      "공개 R&D 제한 기업 접속 정밀 차단",
+      "MITNC 라이선스 헤더 자동 주입"
+    ],
+    "persona": "앤스로픽의 공개 연구 차단 결정에 반발해 개인 블로그와 오픈소스 코드의 크롤링을 전면 차단하려는 독립 소프트웨어 엔지니어입니다.",
+    "businessModel": "도메인 5개까지 실시간 차단 룰셋을 동기화하는 개인 플랜은 월 9달러, 무제한 WAF 배포와 침해 추적 로그를 지원하는 퍼블리셔 플랜은 월 39달러에 구독형으로 제공합니다.",
+    "marketStats": "기사에 구체적인 시장 규모 근거는 없습니다. 다만 앤스로픽의 R&D 차단 발표 이후 깃허브를 중심으로 차단 스크립트와 전용 라이선스(MITNC), 해지 서명 사이트가 동시에 급부상하며 반발 수요가 즉각 형성되었습니다.",
+    "goToMarket": "깃허브 LEXUGE/robotic 및 the-shop/mitnc 저장소의 이슈 토론장과 해커뉴스 차단 관련 스레드에서 수동 nftables 및 Cloudflare 스크립트 관리에 지친 오픈소스 기여자 100명을 먼저 모읍니다.",
+    "unfairAdvantage": "수동으로 텍스트 파일과 룰셋을 복사해야 하는 기존 오픈소스 스크립트와 달리, 주요 AI 랩의 네트워크 인프라 변경을 실시간 감지해 엣지 방화벽 API로 자동 푸시하는 파이프라인을 최초로 상용화했습니다.",
+    "competitors": [
+      "Cloudflare WAF 수동 규칙 — 룰셋 수동 복사 필요 · IP 변경 시 미갱신",
+      "일반 robots.txt — 법적 강제력 부재 · 크롤러가 무시하면 방어 불가",
+      "nftables 정적 스크립트 — 로컬 리눅스 전용 · CDN 엣지 프록시 환경 미지원"
+    ],
+    "risks": [
+      "AI 기업이 공개 IP 대신 주거용 프록시나 위장 IP로 크롤링 우회",
+      "과도한 IP 대역 차단으로 일반 사용자나 합법적 트래픽 오차단",
+      "대형 CDN 업체가 자체 무료 AI 크롤러 원클릭 차단 토글 기본 제공"
+    ],
+    "actionPlan": [
+      "LEXUGE 및 mitnc 리포지토리의 IP 목록을 매일 파싱하는 자동화 스크립트 작성",
+      "Cloudflare API와 연동해 단일 토글로 차단 룰셋을 갱신하는 MVP 배포",
+      "해커뉴스 및 트위터의 AI 차단 스레드 참여자 20명 대상 비공개 테스트"
+    ],
+    "recommendation": "빅테크 AI의 폐쇄적 정책과 연구 제한에 반발하는 개발자 진영의 감정적 분노와 실질적 방어 수요를 정확히 포착한 시의적절한 도구입니다. 다만 기술적으로 IP를 우회하거나 CDN 기업이 유사한 무료 토글을 기본 탑재할 위험이 크므로, 단순 네트워크 차단을 넘어 불법 크롤링 탐지 및 법적 라이선스 집행 증적 보관 서비스로 빠르게 확장해야 합니다.",
+    "searchQuery": "ai crawler block firewall",
+    "novelty": {
+      "verdict": "NONE",
+      "reason": "HN 에서 비슷한 글을 찾지 못했다",
+      "evidence": [ ]
+    },
+    "sources": [
+      {
+        "clusterId": "hackernews:50976255",
+        "title": "Block Anthropic traffic from your websites",
+        "url": "https://github.com/LEXUGE/robotic"
+      },
+      {
+        "clusterId": "hackernews:50971112",
+        "title": "Don't pay Claude API rates",
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+      },
+      {
+        "clusterId": "hackernews:50970379",
+        "title": "Cancel Claude and Keep AI Research Open",
+        "url": "https://dumpclaude.com"
+      },
+      {
+        "clusterId": "hackernews:50966598",
+        "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+        "url": "https://github.com/the-shop/mitnc"
+      },
+      {
+        "clusterId": "hackernews:50972693",
+        "title": "Claudnt: A chatbot that refuses every request",
+        "url": "https://daniellitt.com/research-preview"
+      },
+      {
+        "clusterId": "hackernews:50965083",
+        "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+        "url": "https://twitter.com/mark_k/status/2134189805395120497"
+      },
+      {
+        "clusterId": "hackernews:50964854",
+        "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "url": "https://npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+      },
+      {
+        "clusterId": "hackernews:50969502",
+        "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+        "url": "https://reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19"
+      },
+      {
+        "clusterId": "hackernews:50966878",
+        "title": "Why Anthropic is in panic now",
+        "url": "https://twitter.com/AryehDubois/status/2134304218479788331"
+      },
+      {
+        "clusterId": "hackernews:50973966",
+        "title": "Claude Sabotaged Latest Strata Release",
+        "url": "https://twitter.com/coldniko/status/2134318279757865235"
+      },
+      {
+        "clusterId": "hackernews:50966500",
+        "title": "Linux in the Land of LLMs [video]",
+        "url": "https://youtube.com/watch?v=YGoV73qx12c"
+      },
+      {
+        "clusterId": "hackernews:50967788",
+        "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+        "url": "https://manifold.security/blog/chicane-open-source-web-decoy"
+      },
+      {
+        "clusterId": "hackernews:50964415",
+        "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+        "url": "https://twitter.com/Jwestrob/status/2133940936669581496"
+      },
+      {
+        "clusterId": "hackernews:50972351",
+        "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+        "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026"
+      },
+      {
+        "clusterId": "hackernews:50962553",
+        "title": "Show HN: ML News – Hacker News for machine learning related content",
+        "url": "https://mlnews.fyi"
+      }
+    ]
+  }
+}

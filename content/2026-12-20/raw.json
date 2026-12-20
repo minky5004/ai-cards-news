@@ -1,0 +1,703 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T16:59:36.646Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "google-deepmind",
+      "ok": false,
+      "itemCount": 0,
+      "error": "Invalid XML: Error on line 1: Content is not allowed in prolog."
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 3,
+      "filtered": 0
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 3,
+      "filtered": 1
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 2
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 21,
+      "filtered": 12
+    }
+  ],
+  "clusters": [
+    {
+      "id": "hackernews:50976255",
+      "representativeId": "hackernews:50976255",
+      "items": [
+        {
+          "id": "hackernews:50976255",
+          "title": "Block Anthropic traffic from your websites",
+          "url": "https://github.com/LEXUGE/robotic",
+          "source": "hackernews",
+          "publishedAt": "2026-12-20T12:37:23.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 918,
+            "comments": 393,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50976255"
+          }
+        }
+      ],
+      "score": 5.467652505472518,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 1.2676525054725183,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50971112",
+      "representativeId": "hackernews:50971112",
+      "items": [
+        {
+          "id": "hackernews:50971112",
+          "title": "Don't pay Claude API rates",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+          "source": "hackernews",
+          "publishedAt": "2026-12-19T22:47:07.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 923,
+            "comments": 410,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50971112"
+          }
+        }
+      ],
+      "score": 4.944009985679829,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.7440099856798281,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50970379",
+      "representativeId": "hackernews:50970379",
+      "items": [
+        {
+          "id": "hackernews:50970379",
+          "title": "Cancel Claude and Keep AI Research Open",
+          "url": "https://dumpclaude.com",
+          "source": "hackernews",
+          "publishedAt": "2026-12-19T21:29:21.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 271,
+            "comments": 63,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50970379"
+          }
+        },
+        {
+          "id": "hackernews:50974465",
+          "title": "Can Archives Remain Open in the Age of AI?",
+          "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+          "source": "hackernews",
+          "publishedAt": "2026-12-20T07:51:46.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 47,
+            "comments": 15,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50974465"
+          }
+        }
+      ],
+      "score": 4.843032520425268,
+      "breakdown": {
+        "hnPoints": 1.8034927660344202,
+        "hnComments": 0.7842059160203474,
+        "mentions": 0.0,
+        "recency": 1.0553338383705,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50966598",
+      "representativeId": "hackernews:50966598",
+      "items": [
+        {
+          "id": "hackernews:50966598",
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "hackernews",
+          "publishedAt": "2026-12-19T16:14:51.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 2040,
+            "comments": 484,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50966598"
+          }
+        }
+      ],
+      "score": 4.778417863369567,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.5784178633695668,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50972693",
+      "representativeId": "hackernews:50972693",
+      "items": [
+        {
+          "id": "hackernews:50972693",
+          "title": "Claudnt: A chatbot that refuses every request",
+          "url": "https://daniellitt.com/research-preview",
+          "source": "hackernews",
+          "publishedAt": "2026-12-20T02:16:33.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 365,
+            "comments": 67,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50972693"
+          }
+        }
+      ],
+      "score": 4.745675133685158,
+      "breakdown": {
+        "hnPoints": 1.8989890102161349,
+        "hnComments": 0.7956373956104249,
+        "mentions": 0.0,
+        "recency": 0.8510487278585983,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50965083",
+      "representativeId": "hackernews:50965083",
+      "items": [
+        {
+          "id": "hackernews:50965083",
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "source": "hackernews",
+          "publishedAt": "2026-12-19T14:06:24.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 2751,
+            "comments": 896,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50965083"
+          }
+        }
+      ],
+      "score": 4.732645961537874,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.5326459615378738,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50964854",
+      "representativeId": "hackernews:50964854",
+      "items": [
+        {
+          "id": "hackernews:50964854",
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "url": "https://npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "hackernews",
+          "publishedAt": "2026-12-19T13:39:22.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 343,
+            "comments": 216,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50964854"
+          }
+        }
+      ],
+      "score": 4.60252933665777,
+      "breakdown": {
+        "hnPoints": 1.8790451131700763,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.5234842234876933,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50969502",
+      "representativeId": "hackernews:50969502",
+      "items": [
+        {
+          "id": "hackernews:50969502",
+          "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+          "url": "https://reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19",
+          "source": "hackernews",
+          "publishedAt": "2026-12-19T20:04:52.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 70,
+            "comments": 29,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50969502"
+          }
+        }
+      ],
+      "score": 3.8831521058017238,
+      "breakdown": {
+        "hnPoints": 1.3713849028644205,
+        "hnComments": 0.6413354390568011,
+        "mentions": 0.0,
+        "recency": 0.6704317638805022,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50966878",
+      "representativeId": "hackernews:50966878",
+      "items": [
+        {
+          "id": "hackernews:50966878",
+          "title": "Why Anthropic is in panic now",
+          "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
+          "source": "hackernews",
+          "publishedAt": "2026-12-19T16:39:31.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 53,
+            "comments": 65,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50966878"
+          }
+        }
+      ],
+      "score": 3.8609877824411716,
+      "breakdown": {
+        "hnPoints": 1.2833317671094373,
+        "hnComments": 0.7900082711932495,
+        "mentions": 0.0,
+        "recency": 0.5876477441384845,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50973966",
+      "representativeId": "hackernews:50973966",
+      "items": [
+        {
+          "id": "hackernews:50973966",
+          "title": "Claude Sabotaged Latest Strata Release",
+          "url": "https://twitter.com/coldniko/status/2134318279757865235",
+          "source": "hackernews",
+          "publishedAt": "2026-12-20T06:17:48.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 34,
+            "comments": 10,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50973966"
+          }
+        }
+      ],
+      "score": 3.7895438065422753,
+      "breakdown": {
+        "hnPoints": 1.1438228524303533,
+        "hnComments": 0.4521511235672025,
+        "mentions": 0.0,
+        "recency": 0.9935698305447194,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50966500",
+      "representativeId": "hackernews:50966500",
+      "items": [
+        {
+          "id": "hackernews:50966500",
+          "title": "Linux in the Land of LLMs [video]",
+          "url": "https://youtube.com/watch?v=YGoV73qx12c",
+          "source": "hackernews",
+          "publishedAt": "2026-12-19T16:08:32.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 88,
+            "comments": 15,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50966500"
+          }
+        }
+      ],
+      "score": 3.7429610051301347,
+      "breakdown": {
+        "hnPoints": 1.4440793888964025,
+        "hnComments": 0.5228039440135649,
+        "mentions": 0.0,
+        "recency": 0.5760776722201674,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50967788",
+      "representativeId": "hackernews:50967788",
+      "items": [
+        {
+          "id": "hackernews:50967788",
+          "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "url": "https://manifold.security/blog/chicane-open-source-web-decoy",
+          "source": "hackernews",
+          "publishedAt": "2026-12-19T17:41:33.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 88,
+            "comments": 9,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50967788"
+          }
+        }
+      ],
+      "score": 3.689774513362275,
+      "breakdown": {
+        "hnPoints": 1.4440793888964025,
+        "hnComments": 0.4341792774341453,
+        "mentions": 0.0,
+        "recency": 0.6115158470317268,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50964415",
+      "representativeId": "hackernews:50964415",
+      "items": [
+        {
+          "id": "hackernews:50964415",
+          "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+          "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+          "source": "hackernews",
+          "publishedAt": "2026-12-19T12:36:06.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 93,
+            "comments": 15,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50964415"
+          }
+        }
+      ],
+      "score": 3.687122030187617,
+      "breakdown": {
+        "hnPoints": 1.4616640360974937,
+        "hnComments": 0.5228039440135649,
+        "mentions": 0.0,
+        "recency": 0.502654050076558,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50972351",
+      "representativeId": "hackernews:50972351",
+      "items": [
+        {
+          "id": "hackernews:50972351",
+          "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+          "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+          "source": "hackernews",
+          "publishedAt": "2026-12-20T01:22:26.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 83,
+            "comments": 1,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50972351"
+          }
+        }
+      ],
+      "score": 3.5781760560636697,
+      "breakdown": {
+        "hnPoints": 1.4254777371434515,
+        "hnComments": 0.13070098600339122,
+        "mentions": 0.0,
+        "recency": 0.8219973329168268,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50962553",
+      "representativeId": "hackernews:50962553",
+      "items": [
+        {
+          "id": "hackernews:50962553",
+          "title": "Show HN: ML News – Hacker News for machine learning related content",
+          "url": "https://mlnews.fyi",
+          "source": "hackernews",
+          "publishedAt": "2026-12-19T07:25:36.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 34,
+            "comments": 26,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50962553"
+          }
+        }
+      ],
+      "score": 3.3771261569804,
+      "breakdown": {
+        "hnPoints": 1.1438228524303533,
+        "hnComments": 0.6214684848679675,
+        "mentions": 0.0,
+        "recency": 0.411834819682079,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50964502",
+      "representativeId": "hackernews:50964502",
+      "items": [
+        {
+          "id": "hackernews:50964502",
+          "title": "Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality",
+          "url": "https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local",
+          "source": "hackernews",
+          "publishedAt": "2026-12-19T12:49:47.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 39,
+            "comments": 5,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50964502"
+          }
+        }
+      ],
+      "score": 3.2317273796311325,
+      "breakdown": {
+        "hnPoints": 1.1867824321280986,
+        "hnComments": 0.337857147626047,
+        "mentions": 0.0,
+        "recency": 0.5070877998769868,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+          "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-20T16:10:00.000Z",
+          "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.352991844873652,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.452991844873652,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "url": "https://theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-20T11:59:15.000Z",
+          "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.13700444096146,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.23700444096146,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/19/datasette-io",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/19/datasette-io",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/19/datasette-io",
+          "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-19T23:56:01.000Z",
+          "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.827648544064091,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7776485440640912,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+          "title": "Quoting Maciej Cegłowski",
+          "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-19T21:53:24.000Z",
+          "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.768796971404421,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7187969714044211,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-19T20:43:28.000Z",
+          "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.587248209829942,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6872482098299423,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-19T20:05:57.000Z",
+          "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.5708980681397438,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6708980681397437,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "representativeId": "theverge-ai:https://theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "title": "The year AI got better, and the backlash got worse",
+          "url": "https://theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-19T15:00:00.000Z",
+          "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.4512881352983338,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5512881352983339,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "representativeId": "theverge-ai:https://theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "title": "Of course AI can’t make GTA VI",
+          "url": "https://theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-19T14:00:00.000Z",
+          "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.4304625847809813,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5304625847809814,
+        "sourceTrust": 0.8999999999999999
+      }
+    }
+  ],
+  "selectedIds": [
+    "hackernews:50976255",
+    "hackernews:50971112",
+    "hackernews:50970379",
+    "hackernews:50966598",
+    "hackernews:50972693"
+  ]
+}
