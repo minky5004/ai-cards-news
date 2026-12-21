@@ -1,0 +1,1246 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T20:54:12.345Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 3
+    },
+    {
+      "name": "google-deepmind",
+      "ok": false,
+      "itemCount": 0,
+      "error": "Invalid XML: Error on line 1: Content is not allowed in prolog."
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 2
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 12,
+      "filtered": 2
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 1,
+      "filtered": 1
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 6,
+      "filtered": 0
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 1,
+      "filtered": 0
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 2
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 40,
+      "filtered": 8
+    }
+  ],
+  "clusters": [
+    {
+      "id": "hackernews:50995718",
+      "representativeId": "hackernews:50995718",
+      "items": [
+        {
+          "id": "hackernews:50995718",
+          "title": "Opus 5.6 and Sonnet 5.6",
+          "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T19:36:02.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 463,
+            "comments": 409,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50995718"
+          }
+        },
+        {
+          "id": "hackernews:50995436",
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+          "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T19:20:53.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 157,
+            "comments": 77,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50995436"
+          }
+        },
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T19:30:00.000Z",
+          "summary": "Pricing will remain the same for both models.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 6.4352503145358995,
+      "breakdown": {
+        "hnPoints": 1.97531722370339,
+        "hnComments": 1.0,
+        "mentions": 0.8333333333333333,
+        "recency": 1.4265997574991758,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50984048",
+      "representativeId": "hackernews:50984048",
+      "items": [
+        {
+          "id": "hackernews:50984048",
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "url": "https://cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T01:30:52.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 561,
+            "comments": 127,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50984048"
+          }
+        },
+        {
+          "id": "hackernews:50976255",
+          "title": "Block Anthropic traffic from your websites",
+          "url": "https://github.com/LEXUGE/robotic",
+          "source": "hackernews",
+          "publishedAt": "2026-12-20T12:37:23.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1619,
+            "comments": 654,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50976255"
+          }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "url": "https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-21T19:00:00.000Z",
+          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 6.427319684869008,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.8333333333333333,
+        "recency": 1.3939863515356745,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50984133",
+      "representativeId": "hackernews:50984133",
+      "items": [
+        {
+          "id": "hackernews:50984133",
+          "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+          "url": "https://reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T01:45:19.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 190,
+            "comments": 134,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50984133"
+          }
+        },
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T16:42:11.000Z",
+          "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 5.924018396287851,
+      "breakdown": {
+        "hnPoints": 1.6897559030256242,
+        "hnComments": 0.9249467762987215,
+        "mentions": 0.8333333333333333,
+        "recency": 1.2759823836301711,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "openai:https://openai.com/index/voyager",
+      "representativeId": "openai:https://openai.com/index/voyager",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/voyager",
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "source": "openai",
+          "publishedAt": "2026-12-21T14:00:00.000Z",
+          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "trust": 1.0,
+          "signals": {
+            "points": 454,
+            "comments": 345,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50990681"
+          }
+        }
+      ],
+      "score": 5.61886008213588,
+      "breakdown": {
+        "hnPoints": 1.9690156717128635,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 1.1498444104230165,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "hackernews:50991352",
+      "representativeId": "hackernews:50991352",
+      "items": [
+        {
+          "id": "hackernews:50991352",
+          "title": "I hope Anthropic don’t bring an end to our luck",
+          "url": "https://simmsreeve.com/blog/lucky",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T14:47:45.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 831,
+            "comments": 432,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50991352"
+          }
+        }
+      ],
+      "score": 5.385628161891129,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 1.1856281618911286,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50994725",
+      "representativeId": "hackernews:50994725",
+      "items": [
+        {
+          "id": "hackernews:50994725",
+          "title": "Claude sabotaged latest Strata release?",
+          "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T18:40:23.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 381,
+            "comments": 69,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50994725"
+          }
+        }
+      ],
+      "score": 5.290403854205298,
+      "breakdown": {
+        "hnPoints": 1.9127544875552065,
+        "hnComments": 0.8011033338085477,
+        "mentions": 0.0,
+        "recency": 1.3765460328415435,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "openai:https://openai.com/index/gpt-ada-physics",
+      "representativeId": "openai:https://openai.com/index/gpt-ada-physics",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/gpt-ada-physics",
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "openai",
+          "publishedAt": "2026-12-21T06:00:00.000Z",
+          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+          "trust": 1.0,
+          "signals": {
+            "points": 285,
+            "comments": 117,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50990663"
+          }
+        }
+      ],
+      "score": 5.064190986280575,
+      "breakdown": {
+        "hnPoints": 1.8196397580450918,
+        "hnComments": 0.8995682328609801,
+        "mentions": 0.0,
+        "recency": 0.8449829953745036,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "hackernews:50989948",
+      "representativeId": "hackernews:50989948",
+      "items": [
+        {
+          "id": "hackernews:50989948",
+          "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+          "url": "https://cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T12:54:46.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 276,
+            "comments": 103,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50989948"
+          }
+        }
+      ],
+      "score": 4.987804862801484,
+      "breakdown": {
+        "hnPoints": 1.8093530182669566,
+        "hnComments": 0.8757540778173256,
+        "mentions": 0.0,
+        "recency": 1.1026977667172018,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50983734",
+      "representativeId": "hackernews:50983734",
+      "items": [
+        {
+          "id": "hackernews:50983734",
+          "title": "Anthropic's developer backlash has officially broken a GitHub record",
+          "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T00:50:08.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 565,
+            "comments": 266,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50983734"
+          }
+        }
+      ],
+      "score": 4.892593442602775,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.6925934426027742,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50983657",
+      "representativeId": "hackernews:50983657",
+      "items": [
+        {
+          "id": "hackernews:50983657",
+          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T00:41:17.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 592,
+            "comments": 217,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50983657"
+          }
+        }
+      ],
+      "score": 4.888670693347304,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.6886706933473046,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50983207",
+      "representativeId": "hackernews:50983207",
+      "items": [
+        {
+          "id": "hackernews:50983207",
+          "title": "Goodbye, Anthropic",
+          "url": "https://verne.sh/goodbye-anthropic",
+          "source": "hackernews",
+          "publishedAt": "2026-12-20T23:50:36.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1670,
+            "comments": 882,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50983207"
+          }
+        }
+      ],
+      "score": 4.866629550762737,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.6666295507627372,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50982847",
+      "representativeId": "hackernews:50982847",
+      "items": [
+        {
+          "id": "hackernews:50982847",
+          "title": "Unexpected goal drift during use of an internal model",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
+          "source": "hackernews",
+          "publishedAt": "2026-12-20T23:00:07.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 551,
+            "comments": 580,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50982847"
+          }
+        }
+      ],
+      "score": 4.8453766781472645,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.6453766781472646,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50980867",
+      "representativeId": "hackernews:50980867",
+      "items": [
+        {
+          "id": "hackernews:50980867",
+          "title": "I got a live feed of everyone's Gemini chat titles",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "source": "hackernews",
+          "publishedAt": "2026-12-20T19:52:05.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 840,
+            "comments": 236,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50980867"
+          }
+        }
+      ],
+      "score": 4.772008468522134,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.5720084685221332,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50984235",
+      "representativeId": "hackernews:50984235",
+      "items": [
+        {
+          "id": "hackernews:50984235",
+          "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+          "url": "https://ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T01:58:31.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 308,
+            "comments": 212,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50984235"
+          }
+        }
+      ],
+      "score": 4.768191870703287,
+      "breakdown": {
+        "hnPoints": 1.844524547211449,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.723667323491838,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50984921",
+      "representativeId": "hackernews:50984921",
+      "items": [
+        {
+          "id": "hackernews:50984921",
+          "title": "Anthropic designed Rattle to prevent ML research",
+          "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T03:09:08.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 299,
+            "comments": 96,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50984921"
+          }
+        }
+      ],
+      "score": 4.654849991958992,
+      "breakdown": {
+        "hnPoints": 1.835014920331153,
+        "hnComments": 0.8626151160103018,
+        "mentions": 0.0,
+        "recency": 0.757219955617537,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50993159",
+      "representativeId": "hackernews:50993159",
+      "items": [
+        {
+          "id": "hackernews:50993159",
+          "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+          "url": "https://cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T16:49:21.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 59,
+            "comments": 87,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50993159"
+          }
+        }
+      ],
+      "score": 4.643347218160919,
+      "breakdown": {
+        "hnPoints": 1.3172282417918013,
+        "hnComments": 0.8442540815773762,
+        "mentions": 0.0,
+        "recency": 1.2818648947917417,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "openai:https://openai.com/index/next-generation-game-development",
+      "representativeId": "openai:https://openai.com/index/next-generation-game-development",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/next-generation-game-development",
+          "title": "The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "source": "openai",
+          "publishedAt": "2026-12-21T05:44:00.000Z",
+          "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+          "trust": 1.0,
+          "signals": {
+            "points": 44,
+            "comments": 69,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50990964"
+          }
+        }
+      ],
+      "score": 4.362129194203873,
+      "breakdown": {
+        "hnPoints": 1.2246754669259217,
+        "hnComments": 0.8011033338085477,
+        "mentions": 0.0,
+        "recency": 0.8363503934694034,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "hackernews:50979897",
+      "representativeId": "hackernews:50979897",
+      "items": [
+        {
+          "id": "hackernews:50979897",
+          "title": "3FS: High Performance Distributed Filesystem",
+          "url": "https://github.com/deepseek-ai/3fs",
+          "source": "hackernews",
+          "publishedAt": "2026-12-20T18:22:56.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 294,
+            "comments": 64,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50979897"
+          }
+        }
+      ],
+      "score": 4.356935878741266,
+      "breakdown": {
+        "hnPoints": 1.8296077518398284,
+        "hnComments": 0.7871294112379059,
+        "mentions": 0.0,
+        "recency": 0.5401987156635315,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50988148",
+      "representativeId": "hackernews:50988148",
+      "items": [
+        {
+          "id": "hackernews:50988148",
+          "title": "Epic Games Prohibits AI Models to Train on Their Content",
+          "url": "https://legal.epicgames.com/epicgames/tos/preview",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T09:38:13.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 62,
+            "comments": 63,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50988148"
+          }
+        }
+      ],
+      "score": 4.289143318212128,
+      "breakdown": {
+        "hnPoints": 1.3329249622775716,
+        "hnComments": 0.7842059160203474,
+        "mentions": 0.0,
+        "recency": 0.9720124399142085,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50992860",
+      "representativeId": "hackernews:50992860",
+      "items": [
+        {
+          "id": "hackernews:50992860",
+          "title": "Cancel your Pro, Max, or Ultra subscription",
+          "url": "https://support.claude.com/en/articles/8325617-cancel-your-pro-max-or-ultra-subscription",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T16:28:38.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 35,
+            "comments": 2,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50992860"
+          }
+        }
+      ],
+      "score": 3.824976121706089,
+      "breakdown": {
+        "hnPoints": 1.1528859574457346,
+        "hnComments": 0.2071561616226558,
+        "mentions": 0.0,
+        "recency": 1.2649340026376985,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50979555",
+      "representativeId": "hackernews:50979555",
+      "items": [
+        {
+          "id": "hackernews:50979555",
+          "title": "Please consider making Rattle private",
+          "url": "https://github.com/anthropics/rattle/issues/1307",
+          "source": "hackernews",
+          "publishedAt": "2026-12-20T17:55:52.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 104,
+            "comments": 17,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50979555"
+          }
+        }
+      ],
+      "score": 3.7731762650862066,
+      "breakdown": {
+        "hnPoints": 1.4972672466236383,
+        "hnComments": 0.5450133092487028,
+        "mentions": 0.0,
+        "recency": 0.5308957092138653,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50981622",
+      "representativeId": "hackernews:50981622",
+      "items": [
+        {
+          "id": "hackernews:50981622",
+          "title": "The Chefs Won: Why AI Made Generalists the Winners in Engineering",
+          "url": "https://tangenteffect.com/posts/the-chefs-won",
+          "source": "hackernews",
+          "publishedAt": "2026-12-20T20:59:09.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 30,
+            "comments": 23,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50981622"
+          }
+        }
+      ],
+      "score": 3.501205227275611,
+      "breakdown": {
+        "hnPoints": 1.1047787646979528,
+        "hnComments": 0.5992591196328295,
+        "mentions": 0.0,
+        "recency": 0.5971673429448285,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50980473",
+      "representativeId": "hackernews:50980473",
+      "items": [
+        {
+          "id": "hackernews:50980473",
+          "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+          "url": "https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+          "source": "hackernews",
+          "publishedAt": "2026-12-20T19:14:21.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 45,
+            "comments": 11,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50980473"
+          }
+        }
+      ],
+      "score": 3.458626952451775,
+      "breakdown": {
+        "hnPoints": 1.231746497762165,
+        "hnComments": 0.46855813362943827,
+        "mentions": 0.0,
+        "recency": 0.5583223210601715,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50977005",
+      "representativeId": "hackernews:50977005",
+      "items": [
+        {
+          "id": "hackernews:50977005",
+          "title": "Is Anthropic OK?",
+          "url": "https://twitter.com/edwinarbus/status/2134350677040374067",
+          "source": "hackernews",
+          "publishedAt": "2026-12-20T13:57:40.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 36,
+            "comments": 7,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50977005"
+          }
+        }
+      ],
+      "score": 3.2094369011715473,
+      "breakdown": {
+        "hnPoints": 1.1617007267081247,
+        "hnComments": 0.3921029580101737,
+        "mentions": 0.0,
+        "recency": 0.45563321645324895,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50982629",
+      "representativeId": "hackernews:50982629",
+      "items": [
+        {
+          "id": "hackernews:50982629",
+          "title": "'Strict liability': The legal standard states are using to try to rein in AI",
+          "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+          "source": "hackernews",
+          "publishedAt": "2026-12-20T22:35:00.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 32,
+            "comments": 1,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50982629"
+          }
+        }
+      ],
+      "score": 3.090650375105219,
+      "breakdown": {
+        "hnPoints": 1.1248927484262843,
+        "hnComments": 0.13070098600339122,
+        "mentions": 0.0,
+        "recency": 0.6350566406755433,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T18:05:35.000Z",
+          "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+          "trust": 0.6,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+          "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+          "url": "https://theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-21T02:03:04.000Z",
+          "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 3.07947536170398,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.8333333333333333,
+        "recency": 1.3461420283706471,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T14:52:36.000Z",
+          "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+          "trust": 0.6,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "url": "https://theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-21T14:00:00.000Z",
+          "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.9226578023521617,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.8333333333333333,
+        "recency": 1.1893244690188283,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+          "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+          "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T14:34:10.000Z",
+          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "trust": 0.6,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+          "title": "When we look at AI all we see is ourselves",
+          "url": "https://theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-21T12:00:00.000Z",
+          "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.9086703218605905,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.8333333333333333,
+        "recency": 1.175336988527257,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "representativeId": "huggingface:https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "source": "huggingface",
+          "publishedAt": "2026-12-21T18:12:39.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 2.7022611969644847,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.3522611969644847,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "representativeId": "huggingface:https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "source": "huggingface",
+          "publishedAt": "2026-12-21T17:08:49.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 2.6479806760136575,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.2979806760136574,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
+          "title": "Robots build solar farms as US solar power growth faces labor shortage",
+          "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-21T20:29:59.000Z",
+          "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.5268612958426355,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.4768612958426357,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/21/datasette-files",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/21/datasette-files",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/21/datasette-files",
+          "title": "Datasette Files (Datasette Advent Day 21)",
+          "url": "https://simonwillison.net/2026/Dec/21/datasette-files",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-21T20:27:51.000Z",
+          "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+          "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+          "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-20T22:50:17.000Z",
+          "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. Tags: youtube , datasette , web-components , datasette-lite",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.524840591130353,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.4748405911303533,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+      "representativeId": "mit-tech-review-ai:https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+      "items": [
+        {
+          "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+          "title": "Why biologists sense an AI reckoning ahead",
+          "url": "https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+          "source": "mit-tech-review-ai",
+          "publishedAt": "2026-12-21T19:26:41.000Z",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.4680645704280737,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.4180645704280739,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T20:14:47.000Z",
+          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.36252396306879,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.46252396306879,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+          "title": "Another AI employee leaves Google over frontier pacing concerns",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T18:13:37.000Z",
+          "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.2531004129776506,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.3531004129776507,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+          "title": "Earendil releases Pi Roam, an open source agentic operating system",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T17:00:00.000Z",
+          "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.1906567121605023,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.2906567121605024,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "representativeId": "theverge-ai:https://theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+          "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+          "url": "https://theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-21T15:00:00.000Z",
+          "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.0949864120332653,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.1949864120332654,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T01:00:00.000Z",
+          "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.5969931757678373,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6969931757678374,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+          "title": "‘Dune’ director says ‘there’s no AI in the film’",
+          "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-20T21:48:42.000Z",
+          "summary": "\"If it replaces human creativity, then there's a problem.\"",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.516463253917771,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.616463253917771,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-20T17:26:34.000Z",
+          "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.4210055900565626,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5210055900565627,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+          "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-20T16:10:00.000Z",
+          "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.3960218901005463,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.49602189010054654,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "url": "https://theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-20T11:59:15.000Z",
+          "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.3222881794094505,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.42228817940945057,
+        "sourceTrust": 0.8999999999999999
+      }
+    }
+  ],
+  "selectedIds": [
+    "hackernews:50995718",
+    "hackernews:50984048",
+    "hackernews:50984133",
+    "openai:https://openai.com/index/voyager",
+    "hackernews:50991352"
+  ]
+}
