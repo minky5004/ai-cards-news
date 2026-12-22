@@ -1,0 +1,1453 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T18:55:13.833Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 2
+    },
+    {
+      "name": "google-deepmind",
+      "ok": true,
+      "itemCount": 1
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 2
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 12,
+      "filtered": 3
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 2,
+      "filtered": 3
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 5,
+      "filtered": 2
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 2,
+      "filtered": 0
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 3
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 39,
+      "filtered": 16
+    }
+  ],
+  "clusters": [
+    {
+      "id": "hackernews:50999634",
+      "representativeId": "hackernews:50999634",
+      "items": [
+        {
+          "id": "hackernews:50999634",
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T00:09:39.000Z",
+          "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...] Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They're framing this as a safety issue, but it's hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can't use Claude to help them catch up. This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for \"MIT + NO CLAUDE\" has started circulating that provides software on permissive terms for everyone except Anthropic , and has apparently shown up in 11,000 repos already. Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic's self-reported benchmarks have them beating the competition, but what are they actually like to use? Turning SFO into a stomping mech I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mech projects for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2). I ran this prompt in the Claude iPhone app, using Opus 5.6 at Medium effort level: Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible Here's the transcript and the resulting HTML and JavaScript animation , which I recorded as the following video: It took \"make sure the physics of the animation are credible\" very seriously, adding a mode to the animation that illustrates the center of mass. AI slop video generation I ramped the effort level up to Max and ran this prompt (used previously with GPT-6.3 Astra ): Make the most AI-slop video you possibly can Claude cranked for 50 minutes and made this (here's the shared transcript ): Claude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons: Astra had access to ChatGPT's image generation model to create assets; Claude had to generate everything entirely with code. Astra has audio input now, and can evaluate its sound work directly. Claude can write code that generates sound but has no way to listen back to it. This generation of models are creative problem-solvers. At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct! Claude added a bunch of AI in-jokes and, like Astra before it, clearly has a solid understanding of AI slop aesthetics. It's interesting that Claude's Shrimp and Astra's Dolphin both ended up with the name Gary! And some pelicans riding bicycles for good measure I ran \"Generate an SVG of a pelican riding a bicycle\" against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max. Here are the max pelicans for Sonnet and for Opus: Meanwhile, Anthropic's Alex Albert ran his own variant : A pelican riding a bicycle. Take it as far as it can possibly go. Plus undisclosed notes on the tools it had access to, such as Blender. The video Opus 5.6 produced is pretty special: (Coincidentally enough, I helped rescue a pelican with an injured wing from our local docks just last week!) Sonnet 5.6 is likely the new best free model I haven't spent much time with Sonnet 5.6 yet, but it's worth noting that Anthropic have rolled that model out as the free tier for their consumer-facing Claude product. I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models. Is the frontier December model generation complete? December has become a popular month to drop new models. The three big labs have all shown their hands now - it looks like we'll be going into the New Year with Opus 5.6, Gemini 4 Neon, and GPT-6.3 Astra as the frontier models to get our teeth into. Will we get any Chinese model drops before the end of the year? DeepSeek have a track record of releasing models on or after Christmas day - their ground-breaking DeepSeek v3 launched on Christmas day 2024 , and I wouldn't be surprised to see another disruptive model release from them some time in the next few days. Tags: ai , generative-ai , llms , anthropic , claude , pelican-riding-a-bicycle , llm-release",
+          "trust": 0.8,
+          "signals": {
+            "points": 691,
+            "comments": 106,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50999634"
+          }
+        },
+        {
+          "id": "hackernews:50995718",
+          "title": "Opus 5.6 and Sonnet 5.6",
+          "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T19:36:02.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1273,
+            "comments": 1364,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50995718"
+          }
+        },
+        {
+          "id": "hackernews:50995436",
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+          "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T19:20:53.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 176,
+            "comments": 1,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50995436"
+          }
+        },
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T19:30:00.000Z",
+          "summary": "Pricing will remain the same for both models.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 5.761710846117856,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.8333333333333333,
+        "recency": 0.7283775127845225,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51009951",
+      "representativeId": "hackernews:51009951",
+      "items": [
+        {
+          "id": "hackernews:51009951",
+          "title": "Claude Opus 5.6 requires data retention by default",
+          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T17:21:32.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 357,
+            "comments": 186,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51009951"
+          }
+        }
+      ],
+      "score": 5.490721351549595,
+      "breakdown": {
+        "hnPoints": 1.8918789097396678,
+        "hnComments": 0.986386547170845,
+        "mentions": 0.0,
+        "recency": 1.4124558946390826,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51008586",
+      "representativeId": "hackernews:51008586",
+      "items": [
+        {
+          "id": "hackernews:51008586",
+          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "url": "https://mistral.ai/news/mistral-discovery",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T15:58:09.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 684,
+            "comments": 134,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51008586"
+          }
+        }
+      ],
+      "score": 5.463801131701408,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 0.9249467762987215,
+        "mentions": 0.0,
+        "recency": 1.3388543554026864,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51002442",
+      "representativeId": "hackernews:51002442",
+      "items": [
+        {
+          "id": "hackernews:51002442",
+          "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "url": "https://comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T06:05:14.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1523,
+            "comments": 459,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51002442"
+          }
+        }
+      ],
+      "score": 5.115100509618468,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.9151005096184686,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "openai:https://openai.com/index/voyager",
+      "representativeId": "openai:https://openai.com/index/voyager",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/voyager",
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "source": "openai",
+          "publishedAt": "2026-12-21T14:00:00.000Z",
+          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "trust": 1.0,
+          "signals": {
+            "points": 635,
+            "comments": 421,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50990681"
+          }
+        }
+      ],
+      "score": 4.992524551391463,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.49252455139146256,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "hackernews:51000839",
+      "representativeId": "hackernews:51000839",
+      "items": [
+        {
+          "id": "hackernews:51000839",
+          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T02:18:16.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1141,
+            "comments": 576,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51000839"
+          }
+        }
+      ],
+      "score": 4.991053839647546,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.791053839647546,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51000756",
+      "representativeId": "hackernews:51000756",
+      "items": [
+        {
+          "id": "hackernews:51000756",
+          "title": "Kimi K3.2 Flash",
+          "url": "https://kimi.ai/blog/kimi-k3-2-flash",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T02:10:43.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 871,
+            "comments": 167,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51000756"
+          }
+        }
+      ],
+      "score": 4.95341314746452,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 0.9661831760072319,
+        "mentions": 0.0,
+        "recency": 0.7872299714572875,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51010508",
+      "representativeId": "hackernews:51010508",
+      "items": [
+        {
+          "id": "hackernews:51010508",
+          "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+          "url": "https://garygitton.com/notes/rattle-lineage-audit",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T17:56:45.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 125,
+            "comments": 49,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51010508"
+          }
+        }
+      ],
+      "score": 4.938325080500669,
+      "breakdown": {
+        "hnPoints": 1.5559235468071542,
+        "hnComments": 0.7376575688648993,
+        "mentions": 0.0,
+        "recency": 1.4447439648286156,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50999227",
+      "representativeId": "hackernews:50999227",
+      "items": [
+        {
+          "id": "hackernews:50999227",
+          "title": "“I can't give you that tokenizer”",
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T23:34:20.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 2741,
+            "comments": 742,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50999227"
+          }
+        }
+      ],
+      "score": 4.912053560948845,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.7120535609488448,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50996047",
+      "representativeId": "hackernews:50996047",
+      "items": [
+        {
+          "id": "hackernews:50996047",
+          "title": "Upload your agent logs to accelerate open-source LLM research",
+          "url": "https://commontraces.org",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T19:52:37.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 918,
+            "comments": 262,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50996047"
+          }
+        }
+      ],
+      "score": 4.81760847742711,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.61760847742711,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51008187",
+      "representativeId": "hackernews:51008187",
+      "items": [
+        {
+          "id": "hackernews:51008187",
+          "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+          "url": "https://theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T15:33:22.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 74,
+            "comments": 93,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51008187"
+          }
+        }
+      ],
+      "score": 4.763435964772794,
+      "breakdown": {
+        "hnPoints": 1.3890177512719881,
+        "hnComments": 0.8566912257611031,
+        "mentions": 0.0,
+        "recency": 1.3177269877397026,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50991352",
+      "representativeId": "hackernews:50991352",
+      "items": [
+        {
+          "id": "hackernews:50991352",
+          "title": "I hope Anthropic don’t bring an end to our luck",
+          "url": "https://simmsreeve.com/blog/lucky",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T14:47:45.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 912,
+            "comments": 470,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50991352"
+          }
+        }
+      ],
+      "score": 4.7078521696145685,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.5078521696145678,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51001448",
+      "representativeId": "hackernews:51001448",
+      "items": [
+        {
+          "id": "hackernews:51001448",
+          "title": "Sitting Congress members have ties to Anthropic",
+          "url": "https://kevinnbass.github.io/anthropic-network-money-congress",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T03:33:41.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 272,
+            "comments": 75,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51001448"
+          }
+        }
+      ],
+      "score": 4.651568386710713,
+      "breakdown": {
+        "hnPoints": 1.804673387366797,
+        "hnComments": 0.8166102864847931,
+        "mentions": 0.0,
+        "recency": 0.830284712859123,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50994725",
+      "representativeId": "hackernews:50994725",
+      "items": [
+        {
+          "id": "hackernews:50994725",
+          "title": "Claude sabotaged latest Strata release?",
+          "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T18:40:23.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 408,
+            "comments": 92,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50994725"
+          }
+        }
+      ],
+      "score": 4.579030605135735,
+      "breakdown": {
+        "hnPoints": 1.9347261377854854,
+        "hnComments": 0.8546745042445834,
+        "mentions": 0.0,
+        "recency": 0.5896299631056654,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50990663",
+      "representativeId": "hackernews:50990663",
+      "items": [
+        {
+          "id": "hackernews:50990663",
+          "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T13:56:21.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 359,
+            "comments": 170,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50990663"
+          }
+        }
+      ],
+      "score": 4.554563981451944,
+      "breakdown": {
+        "hnPoints": 1.8936712205146689,
+        "hnComments": 0.9695206377233223,
+        "mentions": 0.0,
+        "recency": 0.49137212321395174,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50989948",
+      "representativeId": "hackernews:50989948",
+      "items": [
+        {
+          "id": "hackernews:50989948",
+          "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+          "url": "https://cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T12:54:46.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 366,
+            "comments": 135,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50989948"
+          }
+        }
+      ],
+      "score": 4.4985349566689,
+      "breakdown": {
+        "hnPoints": 1.8998668250909516,
+        "hnComments": 0.9263383816138162,
+        "mentions": 0.0,
+        "recency": 0.47232974996413135,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51005287",
+      "representativeId": "hackernews:51005287",
+      "items": [
+        {
+          "id": "hackernews:51005287",
+          "title": "A Language Model Built by Hand",
+          "url": "https://vals.ai/research/hand-built-language-model",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T11:50:33.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 85,
+            "comments": 30,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51005287"
+          }
+        }
+      ],
+      "score": 4.422706497783994,
+      "breakdown": {
+        "hnPoints": 1.4330479441109116,
+        "hnComments": 0.6475183426219275,
+        "mentions": 0.0,
+        "recency": 1.1421402110511552,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51004292",
+      "representativeId": "hackernews:51004292",
+      "items": [
+        {
+          "id": "hackernews:51004292",
+          "title": "Does Software Architecture Still Matter When AI Writes All the Code",
+          "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T10:00:52.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 55,
+            "comments": 70,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51004292"
+          }
+        }
+      ],
+      "score": 4.363313759903477,
+      "breakdown": {
+        "hnPoints": 1.295031927479749,
+        "hnComments": 0.803778012190777,
+        "mentions": 0.0,
+        "recency": 1.06450382023295,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51006986",
+      "representativeId": "hackernews:51006986",
+      "items": [
+        {
+          "id": "hackernews:51006986",
+          "title": "Please Stop Talking to Me with AI",
+          "url": "https://404media.co/please-stop-talking-to-me-with-ai",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T14:13:17.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 56,
+            "comments": 22,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51006986"
+          }
+        }
+      ],
+      "score": 4.343670146763848,
+      "breakdown": {
+        "hnPoints": 1.300726216875473,
+        "hnComments": 0.5912340079040808,
+        "mentions": 0.0,
+        "recency": 1.2517099219842938,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51001491",
+      "representativeId": "hackernews:51001491",
+      "items": [
+        {
+          "id": "hackernews:51001491",
+          "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+          "url": "https://github.com/day50-dev/unrefuse",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T03:39:25.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 129,
+            "comments": 23,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51001491"
+          }
+        }
+      ],
+      "score": 4.198582716690692,
+      "breakdown": {
+        "hnPoints": 1.5659780823514442,
+        "hnComments": 0.5992591196328295,
+        "mentions": 0.0,
+        "recency": 0.8333455147064179,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50993159",
+      "representativeId": "hackernews:50993159",
+      "items": [
+        {
+          "id": "hackernews:50993159",
+          "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+          "url": "https://cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T16:49:21.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 92,
+            "comments": 132,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50993159"
+          }
+        }
+      ],
+      "score": 4.1294297579859744,
+      "breakdown": {
+        "hnPoints": 1.4582231588912378,
+        "hnComments": 0.9221323708524131,
+        "mentions": 0.0,
+        "recency": 0.5490742282423232,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50998800",
+      "representativeId": "hackernews:50998800",
+      "items": [
+        {
+          "id": "hackernews:50998800",
+          "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+          "url": "https://iacr.org/policy/ai_statement.html",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T22:56:11.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 106,
+            "comments": 22,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50998800"
+          }
+        }
+      ],
+      "score": 3.9894023962955787,
+      "breakdown": {
+        "hnPoints": 1.503337595620365,
+        "hnComments": 0.5912340079040808,
+        "mentions": 0.0,
+        "recency": 0.6948307927711329,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50990964",
+      "representativeId": "hackernews:50990964",
+      "items": [
+        {
+          "id": "hackernews:50990964",
+          "title": "The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T14:21:10.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 55,
+            "comments": 95,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50990964"
+          }
+        }
+      ],
+      "score": 3.854954085925294,
+      "breakdown": {
+        "hnPoints": 1.295031927479749,
+        "hnComments": 0.860661091639612,
+        "mentions": 0.0,
+        "recency": 0.49926106680593285,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51000342",
+      "representativeId": "hackernews:51000342",
+      "items": [
+        {
+          "id": "hackernews:51000342",
+          "title": "With models later than Claude 5.5, structured outputs might never match schema",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T01:24:01.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 66,
+            "comments": 14,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51000342"
+          }
+        }
+      ],
+      "score": 3.8273488062082803,
+      "breakdown": {
+        "hnPoints": 1.3527293031022833,
+        "hnComments": 0.5106344530534098,
+        "mentions": 0.0,
+        "recency": 0.7639850500525871,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50988148",
+      "representativeId": "hackernews:50988148",
+      "items": [
+        {
+          "id": "hackernews:50988148",
+          "title": "Epic Games prohibits AI models to train on their content",
+          "url": "https://legal.epicgames.com/epicgames/tos/preview",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T09:38:13.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 63,
+            "comments": 65,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50988148"
+          }
+        }
+      ],
+      "score": 3.7443517531040404,
+      "breakdown": {
+        "hnPoints": 1.3379915071774942,
+        "hnComments": 0.7900082711932495,
+        "mentions": 0.0,
+        "recency": 0.4163519747332969,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50996897",
+      "representativeId": "hackernews:50996897",
+      "items": [
+        {
+          "id": "hackernews:50996897",
+          "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+          "url": "https://youtube.com/watch?v=-x8V1sE9WLc",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T20:35:49.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 52,
+            "comments": 3,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50996897"
+          }
+        }
+      ],
+      "score": 3.373691940775231,
+      "breakdown": {
+        "hnPoints": 1.2773181536656355,
+        "hnComments": 0.26140197200678245,
+        "mentions": 0.0,
+        "recency": 0.634971815102813,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50992860",
+      "representativeId": "hackernews:50992860",
+      "items": [
+        {
+          "id": "hackernews:50992860",
+          "title": "Cancel your Pro, Max, or Ultra subscription",
+          "url": "https://support.claude.com/en/articles/8325617-cancel-your-pro-max-or-ultra-subscription",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T16:28:38.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 65,
+            "comments": 3,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50992860"
+          }
+        }
+      ],
+      "score": 3.351115351964417,
+      "breakdown": {
+        "hnPoints": 1.3478913329558666,
+        "hnComments": 0.26140197200678245,
+        "mentions": 0.0,
+        "recency": 0.5418220470017677,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:50994192",
+      "representativeId": "hackernews:50994192",
+      "items": [
+        {
+          "id": "hackernews:50994192",
+          "title": "Updating Claude's Constitution",
+          "url": "https://anthropic.com/news/updating-claudes-constitution",
+          "source": "hackernews",
+          "publishedAt": "2026-12-21T18:00:19.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 38,
+            "comments": 4,
+            "discussionUrl": "https://news.ycombinator.com/item?id=50994192"
+          }
+        }
+      ],
+      "score": 3.2567764776578363,
+      "breakdown": {
+        "hnPoints": 1.1786372134757952,
+        "hnComments": 0.303478291430754,
+        "mentions": 0.0,
+        "recency": 0.5746609727512868,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "google-deepmind:https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "representativeId": "google-deepmind:https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "items": [
+        {
+          "id": "google-deepmind:https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+          "title": "Bringing real-time security oversight to AI agents",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+          "source": "google-deepmind",
+          "publishedAt": "2026-12-22T14:02:46.000Z",
+          "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 2.743289794429734,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.2432897944297339,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-22T16:41:50.000Z",
+          "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.2769217360987146,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.3769217360987147,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T14:52:36.000Z",
+          "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+          "trust": 0.6,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "url": "https://theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-21T14:00:00.000Z",
+          "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.2427687797750724,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.8333333333333333,
+        "recency": 0.5094354464417392,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+          "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+          "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T14:34:10.000Z",
+          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "trust": 0.6,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+          "title": "When we look at AI all we see is ourselves",
+          "url": "https://theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-21T12:00:00.000Z",
+          "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.2367773799893627,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.8333333333333333,
+        "recency": 0.5034440466560296,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "openai:https://openai.com/index/opening-an-openai-office-in-canada",
+      "representativeId": "openai:https://openai.com/index/opening-an-openai-office-in-canada",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/opening-an-openai-office-in-canada",
+          "title": "Opening an OpenAI Office in Canada",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "source": "openai",
+          "publishedAt": "2026-12-22T00:00:00.000Z",
+          "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 2.223880321472598,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7238803214725984,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+          "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-22T13:33:18.000Z",
+          "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.119997894647169,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.219997894647169,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "representativeId": "theverge-ai:https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "url": "https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-22T13:27:18.000Z",
+          "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.1153089391480107,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.2153089391480107,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+      "representativeId": "mit-tech-review-ai:https://technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+      "items": [
+        {
+          "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+          "title": "AI in science: 5 existential questions, answered",
+          "url": "https://technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+          "source": "mit-tech-review-ai",
+          "publishedAt": "2026-12-22T10:00:00.000Z",
+          "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.113911876747826,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.0639118767478264,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "representativeId": "huggingface:https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "source": "huggingface",
+          "publishedAt": "2026-12-21T18:12:39.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 1.9292277923532213,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5792277923532212,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "huggingface:https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "representativeId": "huggingface:https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "items": [
+        {
+          "id": "huggingface:https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "source": "huggingface",
+          "publishedAt": "2026-12-21T17:08:49.000Z",
+          "trust": 0.9,
+          "signals": { }
+        }
+      ],
+      "score": 1.9059772647268223,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5559772647268221,
+        "sourceTrust": 1.35
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/21/artificial-analysis",
+          "title": "Quoting Artificial Analysis",
+          "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-21T23:59:32.000Z",
+          "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.773663545960233,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7236635459602331,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special",
+          "title": "When AI can outthink us, what still makes humans special?",
+          "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-21T21:08:03.000Z",
+          "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.6982445781136657,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6482445781136658,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
+          "title": "Robots build solar farms as US solar power growth faces labor shortage",
+          "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-21T20:29:59.000Z",
+          "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.682599020014115,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6325990200141153,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/21/datasette-files",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/21/datasette-files",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/21/datasette-files",
+          "title": "Datasette Files (Datasette Advent Day 21)",
+          "url": "https://simonwillison.net/2026/Dec/21/datasette-files",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-21T20:27:51.000Z",
+          "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.6817334710121021,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6317334710121024,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+      "representativeId": "mit-tech-review-ai:https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+      "items": [
+        {
+          "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+          "title": "Why biologists sense an AI reckoning ahead",
+          "url": "https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+          "source": "mit-tech-review-ai",
+          "publishedAt": "2026-12-21T19:26:41.000Z",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.6574140205954193,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6074140205954195,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T21:55:48.000Z",
+          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.568418283932905,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.668418283932905,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T21:35:40.000Z",
+          "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.5598367912786273,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6598367912786274,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T20:14:47.000Z",
+          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.526457764441989,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6264577644419891,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "url": "https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-21T19:00:00.000Z",
+          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.497100352197517,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5971003521975172,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+          "title": "Another AI employee leaves Google over frontier pacing concerns",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T18:13:37.000Z",
+          "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.479587262283812,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5795872622838121,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T18:05:35.000Z",
+          "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.476606706631319,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5766067066313192,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+          "title": "Earendil releases Pi Roam, an open source agentic operating system",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T17:00:00.000Z",
+          "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.452840116797516,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5528401167975161,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-21T16:42:11.000Z",
+          "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.4465545124054282,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5465545124054284,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "representativeId": "theverge-ai:https://theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+          "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+          "url": "https://theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-21T15:00:00.000Z",
+          "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.4118606840807721,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5118606840807722,
+        "sourceTrust": 0.8999999999999999
+      }
+    }
+  ],
+  "selectedIds": [
+    "hackernews:50999634",
+    "hackernews:51009951",
+    "hackernews:51008586",
+    "hackernews:51002442",
+    "openai:https://openai.com/index/voyager"
+  ]
+}

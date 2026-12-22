@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T19:02:36.962Z",
+  "idea": {
+    "productName": "SchemaMend",
+    "tagline": "깨진 클로드 응답을 스키마 규격대로 고친다",
+    "oneLineSummary": "최신 거대언어모델의 구조화 출력 규격 이탈과 데이터 보존 정책 에러를 런타임에서 교정하는 경량 프록시를 개발팀에 제공합니다.",
+    "problem": "Claude Opus 5.6과 Sonnet 5.6이 스키마 일치 보장을 중단해 기존 앱이 런타임 에러를 냅니다. 제로 데이터 보존 권한이 없는 계정은 API 호출 자체가 거부되어 장애가 발생합니다.",
+    "productDescription": "Anthropic Claude API와 앱 서버 사이에 설치하는 제로 레이턴시 검증 프록시입니다. 모델이 반환한 JSON이 지정된 스키마를 벗어났을 때 Pydantic 규격에 맞춰 누락 필드를 기본값으로 채우거나 형 변환을 거쳐 정상 객체로 즉시 복원합니다. Opus 5.6의 데이터 보존 강제 요구로 인해 발생하는 ZDR 에러를 감지하고, 민감 필드를 즉석 난독화하거나 스키마 준수가 보장되는 대체 엔드포인트로 무중단 라우팅합니다.",
+    "keyFeatures": [
+      "누락된 JSON 필드 즉각 자동 복원",
+      "파싱 에러 시 추가 호출 없는 로컬 수선",
+      "데이터 보존 거부 에러 시 민감정보 마스킹",
+      "기존 SDK 코드 변경 없는 프록시 URL 연동"
+    ],
+    "persona": "Claude 기반 에이전트 워크플로를 프로덕션에 배포했으나 5.6 업데이트 공지를 보고 다운스트림 파이프라인 크래시를 우려하는 핀테크 스타트업 리드 백엔드 개발자입니다.",
+    "businessModel": "월 구독형 SaaS 및 온프레미스 컨테이너 라이선스 모델입니다. 월 50만 건 호출까지는 월 49달러의 스타터 플랜을 제공하고, 무제한 로컬 수선 및 ZDR 난독화 프록시를 포함한 엔터프라이즈 플랜은 월 499달러를 청구합니다.",
+    "marketStats": "기사에 규모 근거 없음. 다만 2026년 12월 21일 자 변경 로그에 따르면 Claude Sonnet 5.6과 Opus 5.6 전반에서 구조화 출력의 스키마 보장이 일괄 제외되었고 ZDR 계정의 에러 발생이 공식화되었습니다.",
+    "goToMarket": "Hacker News의 Claude 5.6 릴리스 스레드 및 Anthropic 공식 변경 로그 링크 댓글란에서 스키마 브레이킹 체인지로 불만을 표출하는 엔지니어들에게 오픈소스 드롭인 프록시 패키지를 배포해 초기 사용자 100명을 확보합니다.",
+    "unfairAdvantage": "공식 변경 로그가 공개된 직후 24시간 안에 깨진 스키마 복원 정규화 엔진을 오픈소스로 먼저 릴리스하여, 모델 브레이킹 체인지 대응 미들웨어 카테고리를 선점합니다.",
+    "competitors": [
+      "Instructor — 파이썬 라이브러리 형태의 스키마 재시도 주도 · 추가 API 비용과 지연 시간 발생",
+      "Outlines — 로컬 생성 유도 전용 · 원격 폐쇄형 API의 런타임 스키마 이탈 사후 수선 미지원",
+      "Braintrust — LLM 관측 대시보드 위주 · 즉각적인 페일오버 및 자동 타입 교정 엔진 부재"
+    ],
+    "risks": [
+      "Anthropic이 후속 패치를 통해 스키마 보장 기능을 원상 복구할 가능성",
+      "모델 응답의 논리적 누락이 너무 심해 프록시 단의 규칙 기반 복원이 불가능한 경우",
+      "프록시 계층 추가로 인한 수 밀리초 단위의 미세 지연 시간 발생"
+    ],
+    "actionPlan": [
+      "Claude Opus 5.6 API를 호출해 스키마 깨짐 유형 20가지를 수집하는 테스트 스위트 구축",
+      "스키마 위반 JSON을 Pydantic 모델로 강제 정규화하는 경량 Go 프록시 MVP 작성",
+      "GitHub에 단 한 줄로 연결 가능한 리버스 프록시 오픈소스를 공개하고 HN 쇼케이스 등록",
+      "에러 보고 개발자 30명과 인터뷰하여 프로덕션 도입 시 필수적인 예외 처리 요구사항 확정"
+    ],
+    "recommendation": "빅테크가 모델 성능을 끌어올리는 과정에서 하위 호환성을 깨뜨릴 때 발생하는 명확한 틈새 수요를 파고듭니다. 다만 Anthropic이 스키마 보장 기능을 복구하면 핵심 가치가 급격히 줄어들 수 있으므로, 단순 스키마 복원에 머무르지 않고 데이터 보존 컴플라이언스 프록시로 사업 범위를 빠르게 확장해야 합니다.",
+    "searchQuery": "llm structured outputs schema validation proxy",
+    "novelty": {
+      "verdict": "NONE",
+      "reason": "HN 에서 비슷한 글을 찾지 못했다",
+      "evidence": [ ]
+    },
+    "sources": [
+      {
+        "clusterId": "hackernews:50999634",
+        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6"
+      },
+      {
+        "clusterId": "hackernews:51009951",
+        "title": "Claude Opus 5.6 requires data retention by default",
+        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+      },
+      {
+        "clusterId": "hackernews:51008586",
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "url": "https://mistral.ai/news/mistral-discovery"
+      },
+      {
+        "clusterId": "hackernews:51002442",
+        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+        "url": "https://comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+      },
+      {
+        "clusterId": "openai:https://openai.com/index/voyager",
+        "title": "Introducing OpenAI Voyager",
+        "url": "https://openai.com/index/voyager"
+      },
+      {
+        "clusterId": "hackernews:51000839",
+        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic"
+      },
+      {
+        "clusterId": "hackernews:51000756",
+        "title": "Kimi K3.2 Flash",
+        "url": "https://kimi.ai/blog/kimi-k3-2-flash"
+      },
+      {
+        "clusterId": "hackernews:51010508",
+        "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+        "url": "https://garygitton.com/notes/rattle-lineage-audit"
+      },
+      {
+        "clusterId": "hackernews:50999227",
+        "title": "“I can't give you that tokenizer”",
+        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+      },
+      {
+        "clusterId": "hackernews:50996047",
+        "title": "Upload your agent logs to accelerate open-source LLM research",
+        "url": "https://commontraces.org"
+      },
+      {
+        "clusterId": "hackernews:51008187",
+        "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+        "url": "https://theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns"
+      },
+      {
+        "clusterId": "hackernews:50991352",
+        "title": "I hope Anthropic don’t bring an end to our luck",
+        "url": "https://simmsreeve.com/blog/lucky"
+      },
+      {
+        "clusterId": "hackernews:51001448",
+        "title": "Sitting Congress members have ties to Anthropic",
+        "url": "https://kevinnbass.github.io/anthropic-network-money-congress"
+      },
+      {
+        "clusterId": "hackernews:50994725",
+        "title": "Claude sabotaged latest Strata release?",
+        "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235"
+      },
+      {
+        "clusterId": "hackernews:50990663",
+        "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+        "url": "https://openai.com/index/gpt-ada-physics"
+      }
+    ]
+  }
+}
