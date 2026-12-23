@@ -1,0 +1,1351 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T18:48:08.900Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 3
+    },
+    {
+      "name": "google-deepmind",
+      "ok": false,
+      "itemCount": 0,
+      "error": "Invalid XML: Error on line 1: Content is not allowed in prolog."
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 5,
+      "filtered": 2
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 2,
+      "filtered": 2
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 6,
+      "filtered": 4
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 1,
+      "filtered": 2
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 5
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 39,
+      "filtered": 28
+    }
+  ],
+  "clusters": [
+    {
+      "id": "hackernews:51022703",
+      "representativeId": "hackernews:51022703",
+      "items": [
+        {
+          "id": "hackernews:51022703",
+          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "url": "https://notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "source": "hackernews",
+          "publishedAt": "2026-12-23T13:19:20.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 507,
+            "comments": 152,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51022703"
+          }
+        }
+      ],
+      "score": 5.3631670206133615,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 0.9485477468489539,
+        "mentions": 0.0,
+        "recency": 1.2146192737644073,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51023701",
+      "representativeId": "hackernews:51023701",
+      "items": [
+        {
+          "id": "hackernews:51023701",
+          "title": "GLM-5.4 Weights Released",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "source": "hackernews",
+          "publishedAt": "2026-12-23T14:42:01.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 286,
+            "comments": 61,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51023701"
+          }
+        }
+      ],
+      "score": 5.079797637964963,
+      "breakdown": {
+        "hnPoints": 1.8207626874644611,
+        "hnComments": 0.7782193286253187,
+        "mentions": 0.0,
+        "recency": 1.280815621875183,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51017772",
+      "representativeId": "hackernews:51017772",
+      "items": [
+        {
+          "id": "hackernews:51017772",
+          "title": "\"Anthropic has officially started worshiping Claude\"",
+          "url": "https://twitter.com/hanoverr56/status/2135361927698071914",
+          "source": "hackernews",
+          "publishedAt": "2026-12-23T02:59:32.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 34,
+            "comments": 12,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51017772"
+          }
+        },
+        {
+          "id": "hackernews:51012824",
+          "title": "Anthropic makes data retention mandatory on all Claude plans",
+          "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T20:26:33.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 31,
+            "comments": 1,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51012824"
+          }
+        },
+        {
+          "id": "hackernews:51009951",
+          "title": "Claude Opus 5.6 requires data retention by default",
+          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T17:21:32.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 657,
+            "comments": 277,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51009951"
+          }
+        }
+      ],
+      "score": 5.015985419426272,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.8159854194262713,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51019176",
+      "representativeId": "hackernews:51019176",
+      "items": [
+        {
+          "id": "hackernews:51019176",
+          "title": "Moonshot Kimi 3.2 Flash",
+          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "source": "hackernews",
+          "publishedAt": "2026-12-23T06:27:34.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 395,
+            "comments": 128,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51019176"
+          }
+        }
+      ],
+      "score": 4.973249416356492,
+      "breakdown": {
+        "hnPoints": 1.924334311678734,
+        "hnComments": 0.9163743153776699,
+        "mentions": 0.0,
+        "recency": 0.9325407893000883,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51012335",
+      "representativeId": "hackernews:51012335",
+      "items": [
+        {
+          "id": "hackernews:51012335",
+          "title": "Anthropic's Crypto-Notes",
+          "url": "https://github.com/anthropics/crypto-notes",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T19:56:29.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 217,
+            "comments": 84,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51012335"
+          }
+        },
+        {
+          "id": "hackernews:51022452",
+          "title": "Making sense of Anthropic's crypto dump",
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+          "source": "hackernews",
+          "publishedAt": "2026-12-23T12:58:14.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 92,
+            "comments": 26,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51022452"
+          }
+        }
+      ],
+      "score": 4.968289543795777,
+      "breakdown": {
+        "hnPoints": 1.732294108790144,
+        "hnComments": 0.8377137150343965,
+        "mentions": 0.0,
+        "recency": 1.1982817199712361,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51022963",
+      "representativeId": "hackernews:51022963",
+      "items": [
+        {
+          "id": "hackernews:51022963",
+          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "url": "https://github.com/erfanzar/inferrex",
+          "source": "hackernews",
+          "publishedAt": "2026-12-23T13:43:24.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 237,
+            "comments": 59,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51022963"
+          }
+        }
+      ],
+      "score": 4.966095605604832,
+      "breakdown": {
+        "hnPoints": 1.7605331863366749,
+        "hnComments": 0.7720364250601922,
+        "mentions": 0.0,
+        "recency": 1.233525994207965,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51022760",
+      "representativeId": "hackernews:51022760",
+      "items": [
+        {
+          "id": "hackernews:51022760",
+          "title": "The Great AI Freakout Is Coming",
+          "url": "https://fortressofdoors.com/the-great-ai-freakout-is-coming",
+          "source": "hackernews",
+          "publishedAt": "2026-12-23T13:24:42.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 119,
+            "comments": 204,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51022760"
+          }
+        }
+      ],
+      "score": 4.959036877930833,
+      "breakdown": {
+        "hnPoints": 1.5402268263213836,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 1.2188100516094493,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51012173",
+      "representativeId": "hackernews:51012173",
+      "items": [
+        {
+          "id": "hackernews:51012173",
+          "title": "Google got Gemini back to the frontier",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T19:47:35.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 470,
+            "comments": 243,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51012173"
+          }
+        }
+      ],
+      "score": 4.798555649911387,
+      "breakdown": {
+        "hnPoints": 1.98013449587624,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.6184211540351472,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51011848",
+      "representativeId": "hackernews:51011848",
+      "items": [
+        {
+          "id": "hackernews:51011848",
+          "title": "I do not consent to be governed by AI corporations",
+          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T19:28:08.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 480,
+            "comments": 244,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51011848"
+          }
+        }
+      ],
+      "score": 4.797642890631929,
+      "breakdown": {
+        "hnPoints": 1.986893545990635,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.6107493446412936,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51019266",
+      "representativeId": "hackernews:51019266",
+      "items": [
+        {
+          "id": "hackernews:51019266",
+          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+          "source": "hackernews",
+          "publishedAt": "2026-12-23T06:40:37.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 177,
+            "comments": 141,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51019266"
+          }
+        }
+      ],
+      "score": 4.741941082947769,
+      "breakdown": {
+        "hnPoints": 1.667077973425985,
+        "hnComments": 0.9344789981941682,
+        "mentions": 0.0,
+        "recency": 0.9403841113276156,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51008586",
+      "representativeId": "hackernews:51008586",
+      "items": [
+        {
+          "id": "hackernews:51008586",
+          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "url": "https://mistral.ai/news/mistral-discovery",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T15:58:09.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1547,
+            "comments": 324,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51008586"
+          }
+        }
+      ],
+      "score": 4.733745276775745,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.5337452767757453,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51014479",
+      "representativeId": "hackernews:51014479",
+      "items": [
+        {
+          "id": "hackernews:51014479",
+          "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+          "url": "https://mistral.ai/pricing",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T22:02:33.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 393,
+            "comments": 114,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51014479"
+          }
+        }
+      ],
+      "score": 4.691796273906215,
+      "breakdown": {
+        "hnPoints": 1.922705351479482,
+        "hnComments": 0.8947122993348348,
+        "mentions": 0.0,
+        "recency": 0.6743786230918976,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51013474",
+      "representativeId": "hackernews:51013474",
+      "items": [
+        {
+          "id": "hackernews:51013474",
+          "title": "AI is worse for the climate than previously known",
+          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T21:02:33.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 241,
+            "comments": 161,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51013474"
+          }
+        },
+        {
+          "id": "hackernews:51008187",
+          "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+          "url": "https://theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T15:33:22.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 89,
+            "comments": 115,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51008187"
+          }
+        }
+      ],
+      "score": 4.574124111720472,
+      "breakdown": {
+        "hnPoints": 1.7658952929955811,
+        "hnComments": 0.9593256324940144,
+        "mentions": 0.0,
+        "recency": 0.6489031862308761,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51010508",
+      "representativeId": "hackernews:51010508",
+      "items": [
+        {
+          "id": "hackernews:51010508",
+          "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+          "url": "https://garygitton.com/notes/rattle-lineage-audit",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T17:56:45.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 235,
+            "comments": 99,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51010508"
+          }
+        }
+      ],
+      "score": 4.402135835838675,
+      "breakdown": {
+        "hnPoints": 1.7578182423596416,
+        "hnComments": 0.8683585548682906,
+        "mentions": 0.0,
+        "recency": 0.5759590386107429,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51026332",
+      "representativeId": "hackernews:51026332",
+      "items": [
+        {
+          "id": "hackernews:51026332",
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "url": "https://adriankrebs.ch/hn-lab-sentiment",
+          "source": "hackernews",
+          "publishedAt": "2026-12-23T17:46:50.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 41,
+            "comments": 13,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51026332"
+          }
+        }
+      ],
+      "score": 4.342222330885901,
+      "breakdown": {
+        "hnPoints": 1.2024791526138692,
+        "hnComments": 0.4976250423777937,
+        "mentions": 0.0,
+        "recency": 1.4421181358942379,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51021197",
+      "representativeId": "hackernews:51021197",
+      "items": [
+        {
+          "id": "hackernews:51021197",
+          "title": "Are We Starting to Talk Like Chatbots?",
+          "url": "https://nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+          "source": "hackernews",
+          "publishedAt": "2026-12-23T10:46:08.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 47,
+            "comments": 57,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51021197"
+          }
+        }
+      ],
+      "score": 4.31195888315837,
+      "breakdown": {
+        "hnPoints": 1.2454387323116143,
+        "hnComments": 0.7656438920523007,
+        "mentions": 0.0,
+        "recency": 1.1008762587944547,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51025439",
+      "representativeId": "hackernews:51025439",
+      "items": [
+        {
+          "id": "hackernews:51025439",
+          "title": "OSS Scanner: Early results and updates",
+          "url": "https://anthropic.com/research/oss-scanner-dec-2026",
+          "source": "hackernews",
+          "publishedAt": "2026-12-23T16:41:44.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 35,
+            "comments": 18,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51025439"
+          }
+        }
+      ],
+      "score": 4.291200125453436,
+      "breakdown": {
+        "hnPoints": 1.1528859574457346,
+        "hnComments": 0.5552083144780106,
+        "mentions": 0.0,
+        "recency": 1.383105853529691,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51021662",
+      "representativeId": "hackernews:51021662",
+      "items": [
+        {
+          "id": "hackernews:51021662",
+          "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+          "url": "https://endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+          "source": "hackernews",
+          "publishedAt": "2026-12-23T11:41:05.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 37,
+            "comments": 46,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51021662"
+          }
+        }
+      ],
+      "score": 4.236664323880922,
+      "breakdown": {
+        "hnPoints": 1.1702804072117703,
+        "hnComments": 0.7259902397577118,
+        "mentions": 0.0,
+        "recency": 1.1403936769114402,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51023248",
+      "representativeId": "hackernews:51023248",
+      "items": [
+        {
+          "id": "hackernews:51023248",
+          "title": "What Claude 3D Builds produces",
+          "url": "https://compilecad.com/claude-3d-builds",
+          "source": "hackernews",
+          "publishedAt": "2026-12-23T14:08:29.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 32,
+            "comments": 29,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51023248"
+          }
+        }
+      ],
+      "score": 4.2197728741618326,
+      "breakdown": {
+        "hnPoints": 1.1248927484262843,
+        "hnComments": 0.6413354390568011,
+        "mentions": 0.0,
+        "recency": 1.2535446866787472,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "openai:https://openai.com/index/openai-safety-cases-update",
+      "representativeId": "openai:https://openai.com/index/openai-safety-cases-update",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/openai-safety-cases-update",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "source": "openai",
+          "publishedAt": "2026-12-22T12:00:00.000Z",
+          "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+          "trust": 1.0,
+          "signals": {
+            "points": 79,
+            "comments": 26,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51015090"
+          }
+        }
+      ],
+      "score": 3.989343016312143,
+      "breakdown": {
+        "hnPoints": 1.409781016657681,
+        "hnComments": 0.6214684848679675,
+        "mentions": 0.0,
+        "recency": 0.45809351478649474,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "hackernews:51004292",
+      "representativeId": "hackernews:51004292",
+      "items": [
+        {
+          "id": "hackernews:51004292",
+          "title": "Does software architecture still matter when AI writes all the code?",
+          "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T10:00:52.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 58,
+            "comments": 100,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51004292"
+          }
+        }
+      ],
+      "score": 3.8064290634472897,
+      "breakdown": {
+        "hnPoints": 1.3118210733004767,
+        "hnComments": 0.8702348058147612,
+        "mentions": 0.0,
+        "recency": 0.4243731843320515,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51018567",
+      "representativeId": "hackernews:51018567",
+      "items": [
+        {
+          "id": "hackernews:51018567",
+          "title": "JP Morgan AI Tracker report [pdf]",
+          "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+          "source": "hackernews",
+          "publishedAt": "2026-12-23T05:03:17.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 46,
+            "comments": 12,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51018567"
+          }
+        }
+      ],
+      "score": 3.8057532347650582,
+      "breakdown": {
+        "hnPoints": 1.2386654515679114,
+        "hnComments": 0.4836511198071519,
+        "mentions": 0.0,
+        "recency": 0.8834366633899949,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51005287",
+      "representativeId": "hackernews:51005287",
+      "items": [
+        {
+          "id": "hackernews:51005287",
+          "title": "A Language Model Built by Hand",
+          "url": "https://vals.ai/research/hand-built-language-model",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T11:50:33.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 95,
+            "comments": 35,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51005287"
+          }
+        }
+      ],
+      "score": 3.799475180787852,
+      "breakdown": {
+        "hnPoints": 1.4684373168411968,
+        "hnComments": 0.675714295252094,
+        "mentions": 0.0,
+        "recency": 0.4553235686945609,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51006986",
+      "representativeId": "hackernews:51006986",
+      "items": [
+        {
+          "id": "hackernews:51006986",
+          "title": "Please Stop Talking to Me with AI",
+          "url": "https://404media.co/please-stop-talking-to-me-with-ai",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T14:13:17.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 79,
+            "comments": 32,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51006986"
+          }
+        }
+      ],
+      "score": 3.768092735045586,
+      "breakdown": {
+        "hnPoints": 1.409781016657681,
+        "hnComments": 0.6593072851898583,
+        "mentions": 0.0,
+        "recency": 0.49900443319804666,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51013783",
+      "representativeId": "hackernews:51013783",
+      "items": [
+        {
+          "id": "hackernews:51013783",
+          "title": "Making AI represent knowledge more accurately using less space",
+          "url": "https://arxiv.org/abs/2612.32595",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T21:20:14.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 66,
+            "comments": 14,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51013783"
+          }
+        }
+      ],
+      "score": 3.7196734338619275,
+      "breakdown": {
+        "hnPoints": 1.3527293031022833,
+        "hnComments": 0.5106344530534098,
+        "mentions": 0.0,
+        "recency": 0.656309677706234,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51019267",
+      "representativeId": "hackernews:51019267",
+      "items": [
+        {
+          "id": "hackernews:51019267",
+          "title": "Update: Google took down the blog post on AI search and traffic declines",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+          "source": "hackernews",
+          "publishedAt": "2026-12-23T06:40:41.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 31,
+            "comments": 4,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51019267"
+          }
+        }
+      ],
+      "score": 3.5588955623532184,
+      "breakdown": {
+        "hnPoints": 1.1149929226479118,
+        "hnComments": 0.303478291430754,
+        "mentions": 0.0,
+        "recency": 0.9404243482745522,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51013961",
+      "representativeId": "hackernews:51013961",
+      "items": [
+        {
+          "id": "hackernews:51013961",
+          "title": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
+          "url": "https://twitter.com/VaibhavLab/status/2134883562709303615",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T21:31:13.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 58,
+            "comments": 4,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51013961"
+          }
+        }
+      ],
+      "score": 3.476251802902171,
+      "breakdown": {
+        "hnPoints": 1.3118210733004767,
+        "hnComments": 0.303478291430754,
+        "mentions": 0.0,
+        "recency": 0.66095243817094,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51007925",
+      "representativeId": "hackernews:51007925",
+      "items": [
+        {
+          "id": "hackernews:51007925",
+          "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
+          "url": "https://twitter.com/alexmichael/status/2135050860703129608",
+          "source": "hackernews",
+          "publishedAt": "2026-12-22T15:18:47.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 55,
+            "comments": 9,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51007925"
+          }
+        }
+      ],
+      "score": 3.449639997430092,
+      "breakdown": {
+        "hnPoints": 1.295031927479749,
+        "hnComments": 0.4341792774341453,
+        "mentions": 0.0,
+        "recency": 0.5204287925161978,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-22T21:13:30.000Z",
+          "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+          "trust": 0.6,
+          "signals": { }
+        },
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+          "title": "Friend’s AI pendant is now $999 per month",
+          "url": "https://theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-23T14:03:21.000Z",
+          "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.982754901882927,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.8333333333333333,
+        "recency": 1.2494215685495937,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+          "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+          "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-23T18:30:32.000Z",
+          "summary": "Without good prompts, AI writes too many words too quickly.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.5331374598221723,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.4831374598221725,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+      "representativeId": "mit-tech-review-ai:https://technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+      "items": [
+        {
+          "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+          "title": "AI in science: 5 existential questions, answered",
+          "url": "https://technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+          "source": "mit-tech-review-ai",
+          "publishedAt": "2026-12-22T10:00:00.000Z",
+          "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+          "title": "AI agents are asking questions about their consciousness",
+          "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-22T20:43:51.000Z",
+          "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.52449511639524,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.8333333333333333,
+        "recency": 0.6411617830619067,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+      "representativeId": "arstechnica-ai:https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+      "items": [
+        {
+          "id": "arstechnica-ai:https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+          "title": "US AI regulations, from principles to (a lack of) actions",
+          "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+          "source": "arstechnica-ai",
+          "publishedAt": "2026-12-23T16:01:07.000Z",
+          "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.3975170712331546,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.3475170712331548,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-23T16:43:29.000Z",
+          "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.2846601687023282,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.3846601687023286,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "url": "https://theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-23T16:07:21.000Z",
+          "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.252918707492796,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.3529187074927962,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "openai:https://openai.com/index/animating-worlds",
+      "representativeId": "openai:https://openai.com/index/animating-worlds",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/animating-worlds",
+          "title": "Animating worlds",
+          "url": "https://openai.com/index/animating-worlds",
+          "source": "openai",
+          "publishedAt": "2026-12-23T00:00:00.000Z",
+          "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 2.2271781272718916,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7271781272718917,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "title": "Claude is refusing to do a ton of math now",
+          "url": "https://theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-23T15:13:22.000Z",
+          "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.2068473085487614,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.3068473085487617,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/23/boris-cherny",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/23/boris-cherny",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/23/boris-cherny",
+          "title": "Quoting Boris Cherny",
+          "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-23T10:29:47.000Z",
+          "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next. — Boris Cherny , We are entering the software singularity Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms , ai-assisted-programming",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.139384636816817,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.0893846368168167,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "openai:https://openai.com/index/chatgpt-financial-services-updates",
+      "representativeId": "openai:https://openai.com/index/chatgpt-financial-services-updates",
+      "items": [
+        {
+          "id": "openai:https://openai.com/index/chatgpt-financial-services-updates",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "source": "openai",
+          "publishedAt": "2026-12-22T19:00:00.000Z",
+          "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+          "trust": 1.0,
+          "signals": { }
+        }
+      ],
+      "score": 2.0998205822491247,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5998205822491248,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+          "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+          "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-22T23:58:27.000Z",
+          "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , opentelemetry",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.7764550941176713,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7264550941176714,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/22/datasette-export-database",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/22/datasette-export-database",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/22/datasette-export-database",
+          "title": "datasette-export-database 0.3a3",
+          "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-22T23:57:20.000Z",
+          "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.7759346448334195,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7259346448334196,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/22/llm-anthropic",
+          "title": "llm-anthropic 0.32",
+          "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-22T23:53:09.000Z",
+          "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.7739882147104375,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7239882147104378,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/22/asgi-gzip",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/22/asgi-gzip",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/22/asgi-gzip",
+          "title": "asgi-gzip 0.4",
+          "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-22T23:49:26.000Z",
+          "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.7722632947734884,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7222632947734886,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+          "url": "https://theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-22T22:54:35.000Z",
+          "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.5972798628655291,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6972798628655291,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+          "title": "Mathematicians challenge OpenAI to show its receipts",
+          "url": "https://theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-22T19:43:10.000Z",
+          "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.5166706412809763,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6166706412809764,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-22T16:41:50.000Z",
+          "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.448921150509687,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5489211505096872,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+          "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-22T13:33:18.000Z",
+          "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.386362173239096,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.48636217323909625,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "representativeId": "theverge-ai:https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "url": "https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-22T13:27:18.000Z",
+          "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.3844928826470402,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.48449288264704027,
+        "sourceTrust": 0.8999999999999999
+      }
+    }
+  ],
+  "selectedIds": [
+    "hackernews:51022703",
+    "hackernews:51023701",
+    "hackernews:51017772",
+    "hackernews:51019176",
+    "hackernews:51012335"
+  ]
+}

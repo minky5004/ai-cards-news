@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T18:55:39.777Z",
+  "cards": [
+    {
+      "clusterId": "hackernews:51022703",
+      "headline": "클로드 5.6, JSON 실패해도 요금 청구한다",
+      "highlight": [
+        "요금 청구한다"
+      ],
+      "body": "앤트로픽이 클로드 5.6부터 JSON 형식의 출력 보장을 철회했습니다. 형식을 맞추지 못해 규격 오류가 발생하거나 빈 답변이 나와도 이용자에게 그대로 요금이 청구됩니다. 개발자들은 이제 성공 여부를 직접 점검하고 오류에 대비해 예산을 늘려야 합니다.",
+      "sourceUrl": "https://notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "sourceName": "Notebookcheck",
+      "imageUrl": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
+      "publishedAt": "2026-12-23T13:19:20.000Z"
+    },
+    {
+      "clusterId": "hackernews:51023701",
+      "headline": "3조 파라미터급 지능 달성한 AI 등장",
+      "highlight": [
+        "3조 파라미터급"
+      ],
+      "body": "Z.ai 연구진이 루프 트랜스포머 기반 플래그십 모델 'GLM-5.4'를 공개했습니다. 2조~3조 개 파라미터 모델 수준의 지능을 갖춰 코딩 기반의 광범위한 문제 해결이 가능합니다. SGLang이나 vLLM 등 지원 프레임워크를 통해 로컬 환경에 바로 배포할 수 있습니다.",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.4",
+      "sourceName": "hackernews",
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png",
+      "publishedAt": "2026-12-23T14:42:01.000Z"
+    },
+    {
+      "clusterId": "hackernews:51017772",
+      "headline": "기업용 클로드 대화도 30일간 보관된다",
+      "highlight": [
+        "30일간 보관된다"
+      ],
+      "body": "앤트로픽이 클로드 오퍼스 5.6 등 고성능 모델의 안전 점검을 위해 입력과 출력 데이터를 30일간 보관합니다. 데이터 무저장(ZDR) 옵션을 쓰던 기업도 사이버 악용 패턴 분석을 위해 적용 대상에 포함됩니다. 보관된 데이터는 30일 뒤 자동 삭제됩니다.",
+      "sourceUrl": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models",
+      "sourceName": "hackernews",
+      "imageUrl": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+      "publishedAt": "2026-12-23T02:59:32.000Z"
+    },
+    {
+      "clusterId": "hackernews:51019176",
+      "headline": "키미 K3.2 플래시 API 도구 호출",
+      "highlight": [
+        "키미 K3.2 플래시",
+        "도구 호출"
+      ],
+      "body": "Kimi API 플랫폼이 kimi-k3.2-flash 모델의 도구 호출 기능을 지원합니다. 개발자는 날씨 조회 같은 외부 함수를 전달하여 모델이 상황에 맞는 도구를 실행하게 만듭니다. 이로써 복잡한 외부 서비스 연동 작업을 효율적으로 처리할 수 있습니다.",
+      "sourceUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "sourceName": "Kimi API Platform",
+      "imageUrl": "https://platform.kimi.ai/og.png?v=1",
+      "publishedAt": "2026-12-23T06:27:34.000Z"
+    },
+    {
+      "clusterId": "hackernews:51012335",
+      "headline": "앤트로픽이 암호학 연구 노트를 공개했다",
+      "highlight": [
+        "앤트로픽이",
+        "암호학 연구"
+      ],
+      "body": "앤트로픽이 깃허브에 'crypto-notes' 저장소를 열고 암호학 연구 아이디어를 공개했습니다. 연구 논의를 발전시키기 위해 정리되지 않은 초안 노트를 공유한 것입니다. 해당 콘텐츠는 MIT와 CC0 1.0 라이선스가 적용됩니다.",
+      "sourceUrl": "https://github.com/anthropics/crypto-notes",
+      "sourceName": "GitHub",
+      "imageUrl": "https://opengraph.githubassets.com/01c96a93165fe3c99e7381bc3842ba1483feddeb2b3478faa82819b8d898aad6/anthropics/crypto-notes",
+      "publishedAt": "2026-12-22T19:56:29.000Z"
+    }
+  ]
+}

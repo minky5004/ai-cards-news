@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T19:12:58.212Z",
+  "idea": {
+    "productName": "Schemox",
+    "tagline": "깨진 JSON 응답을 과금 전에 온전하게 되살린다",
+    "oneLineSummary": "클로드 5.6의 스키마 실패 응답을 가로채 즉시 복구하고 유효한 구조화 데이터만 전달하는 API 프록시입니다.",
+    "problem": "클로드 최신 모델이 구조화 JSON 보장을 중단해 반쪽짜리 응답에도 비용이 청구됩니다. 개발자가 일일이 수동 검증하지 않으면 후속 파이프라인 전체가 중단됩니다.",
+    "productDescription": "Schemox는 LLM 호출과 서비스 사이에 위치하는 인라인 검증 프록시입니다. 응답 본문의 스키마 실패 플래그나 잘린 구문을 감지하면 로컬 복구 파서로 즉시 교정하고, 실패 시 규격 보장 하위 모델로 자동 대체합니다. 기업은 기존 엔드포인트 URL 한 줄만 바꿔 스키마 파손과 불필요한 API 과금을 차단할 수 있습니다.",
+    "keyFeatures": [
+      "깨진 JSON 구문 실시간 로컬 보정",
+      "숨은 실패 플래그 감지 시 무과금 재시도",
+      "구조 보장 하위 모델로 무중단 우회",
+      "규격 미달 호출 차단 모니터링 로그"
+    ],
+    "persona": "클로드 API를 이용해 에이전트 도구 호출 파이프라인을 운영하다 스키마 오류로 백엔드 장애를 겪은 B2B AI 솔루션 엔지니어링 리드입니다.",
+    "businessModel": "월 구독형 SaaS로 제공합니다. 프록시 호출 10만 건당 기본 30달러를 부과하며, 복구 트래픽이 커질 경우 100만 건당 199달러의 프로 플랜으로 전환합니다.",
+    "marketStats": "기사에 직접적인 시장 규모 근거가 없습니다. 다만 클로드 5.6 도입 기업 전체가 스키마 파손 및 실패 호출 과금 위험에 노출되어 있습니다.",
+    "goToMarket": "클로드 5.6 릴리스 이후 해커뉴스 및 디스코드에서 schema_enforcement_failed 오류로 고통받는 개발자 스레드에 오픈소스 복구 래퍼를 배포해 초기 100개 팀을 유입시킵니다.",
+    "unfairAdvantage": "앤스로픽의 스키마 보장 철회 직후 발생한 SDK 오류 감지 사각지대와 과금 규칙을 가장 빠르게 프록시 계층에서 방어합니다.",
+    "competitors": [
+      "앤스로픽 공식 SDK — 실패 감지 및 자동 재시도 미지원",
+      "LiteLLM — 다중 LLM 라우팅 중심 · 심층 JSON 복구 미비",
+      "BAML — 자체 DSL 도입 필요 · 기존 호출 코드 전면 수정 부담"
+    ],
+    "risks": [
+      "앤스로픽이 다음 마이너 패치에서 스키마 보장 기능을 복원할 위험",
+      "프록시 경유에 따른 네트워크 레이턴시 추가",
+      "심각하게 왜곡된 파손 출력의 복구 정확도 한계"
+    ],
+    "actionPlan": [
+      "클로드 5.6 실패 플래그 감지 및 오픈소스 파서 기반 복구 프록시 PoC 개발",
+      "해커뉴스 기사 댓글 작성자 20명에게 콜드 메시지로 무료 데모 테스트 제안",
+      "엔드포인트 변경만으로 작동하는 파이썬 패키지 배포 후 전환율 측정"
+    ],
+    "recommendation": "클로드 5.6의 정책 변경으로 즉시 발생한 실제 개발자 고통을 직접 타격하는 훌륭한 틈새 사업입니다. 다만 플랫폼 공급자가 자체 SDK를 개선하거나 보장 기능을 재도입하면 효용이 급감하므로 범용 LLM 게이트웨이 기능으로 빠르게 확장해야 합니다.",
+    "searchQuery": "llm structured output proxy",
+    "novelty": {
+      "verdict": "SIMILAR",
+      "reason": "HN 에서 비슷한 글 10건 · 근거는 상위 5건 — 최고 76점으로 크게 화제가 되지는 않았다",
+      "evidence": [
+        {
+          "title": "Show HN: Browser AI agent platform designed for reliability",
+          "url": "https://github.com/nottelabs/notte",
+          "points": 76
+        },
+        {
+          "title": "Show HN: Memento – Self-hosted agentic search and LLM wiki over your email",
+          "url": "https://news.ycombinator.com/item?id=48557937",
+          "points": 12
+        },
+        {
+          "title": "$38k AWS Bedrock bill caused by a simple prompt caching miss",
+          "url": "https://news.ycombinator.com/item?id=47933355",
+          "points": 8
+        },
+        {
+          "title": "Show HN: xmllm – Structured LLM streaming output using lenient XML parsing",
+          "url": "https://github.com/padolsey/xmllm",
+          "points": 5
+        },
+        {
+          "title": "Show HN: Murl – Curl for MCP Servers",
+          "url": "https://github.com/turlockmike/murl",
+          "points": 5
+        }
+      ]
+    },
+    "sources": [
+      {
+        "clusterId": "hackernews:51022703",
+        "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+        "url": "https://notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
+      },
+      {
+        "clusterId": "hackernews:51023701",
+        "title": "GLM-5.4 Weights Released",
+        "url": "https://huggingface.co/zai-org/GLM-5.4"
+      },
+      {
+        "clusterId": "hackernews:51017772",
+        "title": "\"Anthropic has officially started worshiping Claude\"",
+        "url": "https://twitter.com/hanoverr56/status/2135361927698071914"
+      },
+      {
+        "clusterId": "hackernews:51019176",
+        "title": "Moonshot Kimi 3.2 Flash",
+        "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+      },
+      {
+        "clusterId": "hackernews:51012335",
+        "title": "Anthropic's Crypto-Notes",
+        "url": "https://github.com/anthropics/crypto-notes"
+      },
+      {
+        "clusterId": "hackernews:51022963",
+        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+        "url": "https://github.com/erfanzar/inferrex"
+      },
+      {
+        "clusterId": "hackernews:51022760",
+        "title": "The Great AI Freakout Is Coming",
+        "url": "https://fortressofdoors.com/the-great-ai-freakout-is-coming"
+      },
+      {
+        "clusterId": "hackernews:51012173",
+        "title": "Google got Gemini back to the frontier",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson"
+      },
+      {
+        "clusterId": "hackernews:51011848",
+        "title": "I do not consent to be governed by AI corporations",
+        "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations"
+      },
+      {
+        "clusterId": "hackernews:51019266",
+        "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+        "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment"
+      },
+      {
+        "clusterId": "hackernews:51008586",
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "url": "https://mistral.ai/news/mistral-discovery"
+      },
+      {
+        "clusterId": "hackernews:51014479",
+        "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+        "url": "https://mistral.ai/pricing"
+      },
+      {
+        "clusterId": "hackernews:51013474",
+        "title": "AI is worse for the climate than previously known",
+        "url": "https://skepticalscience.com/ai-worse-for-climate.html"
+      },
+      {
+        "clusterId": "hackernews:51010508",
+        "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+        "url": "https://garygitton.com/notes/rattle-lineage-audit"
+      },
+      {
+        "clusterId": "hackernews:51026332",
+        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+        "url": "https://adriankrebs.ch/hn-lab-sentiment"
+      }
+    ]
+  }
+}
