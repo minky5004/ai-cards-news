@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T18:35:30.632Z",
+  "idea": {
+    "productName": "MidiWire",
+    "tagline": "빅테크가 막아버린 음악 코드를 내 DAW로 되살린다",
+    "oneLineSummary": "빅테크 API 검열 없이 오픈 모델로 REAPER 등 전문 DAW를 제어해 MIDI와 가상악기를 다루는 오디오 프로듀서용 실행 프록시를 판매합니다.",
+    "problem": "오픈AI가 정책을 바꿔 MIDI와 악보 코드 생성을 거부하면서 DAW 기반 자동화 파이프라인이 멈췄습니다. 일방적인 상용 모델 제재에 막힌 음악 프로듀서는 작업 도구를 잃었습니다.",
+    "productDescription": "상용 LLM의 검열과 정책 변경으로부터 음악 제작 파이프라인을 보호하는 로컬 프록시 소프트웨어입니다. Mistral 및 Nemotron 등 오픈 가중치 모델을 로컬 GPU나 비검열 추론 서버에 연결하여 REAPER 같은 전문 DAW로 MIDI 트랙을 생성하고 편집합니다. 신디사이저 패치 설정과 VST 가상악기 제어 매크로를 안정적으로 이어붙여 프로듀서가 수정 가능한 프로젝트 파일로 출력해 줍니다.",
+    "keyFeatures": [
+      "오픈 모델 기반 REAPER 연동 제어",
+      "MIDI 및 VST 가상악기 자동 편집",
+      "상용 API 검열 없는 로컬 프록시 전환",
+      "신디사이저 패치 자동 설계 지원"
+    ],
+    "persona": "오픈AI Codex나 Claude API로 REAPER 연동 매크로를 짜서 신디사이저 패치와 MIDI 편곡을 자동화하다가 하룻밤 사이에 계정 차단이나 생성 거부 정책으로 작업이 멈춘 전문 작곡가 겸 사운드 엔지니어입니다.",
+    "businessModel": "로컬 실행 클라이언트 영구 라이선스는 카피당 149달러에 판매하며, 자체 GPU가 없는 음악가를 위한 전용 오픈 추론 서버 연결 구독 플랜은 월 29달러를 받습니다.",
+    "marketStats": "기사에 구체적인 음악 AI 시장 규모 근거는 없습니다. 다만 깃허브 이슈(70477번)를 통해 Codex의 정책 차단으로 전문 워크플로가 파괴된 서드파티 도구 Ascolta 사례가 직접 확인됩니다.",
+    "goToMarket": "깃허브의 Codex MIDI 거부 이슈 스레드와 REAPER 공식 포럼, 일렉트로닉 뮤직 프로덕션 서브레딧에 Codex 대체용 오픈 모델 연동 데모 영상을 올리고 초기 100명의 파이프라인 복구 유저를 모읍니다.",
+    "unfairAdvantage": "빅테크가 저작권과 안전성 가이드라인을 이유로 MIDI 및 오디오 코드 생성을 전면 차단하기 시작한 시점에, 오픈 모델 진영(Mistral, Nemotron)의 가중치를 DAW 실무 워크플로와 즉시 연결해 주는 대안이 전무합니다.",
+    "competitors": [
+      "Ascolta — 오픈소스 DAW 연동 툴킷 · OpenAI Codex 정책 변경으로 현재 생성 거부됨",
+      "OpenAI Codex — 상용 코드 생성 API · MIDI 및 악보 작곡 생성 일방 차단"
+    ],
+    "risks": [
+      "오픈 가중치 모델의 음악 이론 및 DAW API 제어 능력 미흡",
+      "소형 로컬 모델 구동 시 음악가의 고사양 GPU 하드웨어 부담",
+      "주요 DAW 벤더의 자체 AI 플러그인 독점 탑재"
+    ],
+    "actionPlan": [
+      "Codex 거부 이슈에 올라온 REAPER 제어 실패 프롬프트 50건 수집",
+      "Mistral 5 Flash 및 오픈 모델 대상 MIDI 코드 생성 성공률 벤치마크",
+      "REAPER API 연동 파이썬 브릿지 및 로컬 프록시 프로토타입 패키징",
+      "해당 깃허브 이슈 참여자 10명에게 알파 테스트 버전 전달 및 피드백 수집"
+    ],
+    "recommendation": "빅테크의 정책 변경으로 실제 프로덕션 워크플로가 깨진 구체적인 고통 지점을 정확히 공략합니다. 다만 400B 이상의 초거대 오픈 모델이 아니면 Codex Astra 수준의 정밀한 MIDI 편곡 성능을 내기 어려워 로컬 인프라 비용 부담이 큰 점을 해결해야 합니다.",
+    "searchQuery": "daw llm midi automation",
+    "novelty": {
+      "verdict": "SIMILAR",
+      "reason": "HN 에서 비슷한 글 1건 · 근거는 상위 1건 — 최고 2점으로 크게 화제가 되지는 않았다",
+      "evidence": [
+        {
+          "title": "Show HN: System to have Claude compose and perform a techno track end-to-end",
+          "url": "https://github.com/hughes7370/AbletonComposer",
+          "points": 2
+        }
+      ]
+    },
+    "sources": [
+      {
+        "clusterId": "hackernews:51042083",
+        "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "url": "https://github.com/openai/codex/issues/70477"
+      },
+      {
+        "clusterId": "hackernews:51050669",
+        "title": "Inference Cooperative is AI under users' control",
+        "url": "https://docs.inference.coop"
+      },
+      {
+        "clusterId": "hackernews:51036170",
+        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+      },
+      {
+        "clusterId": "hackernews:51050198",
+        "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+        "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a"
+      },
+      {
+        "clusterId": "hackernews:51043481",
+        "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+        "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf"
+      },
+      {
+        "clusterId": "hackernews:51040212",
+        "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+        "url": "https://404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell"
+      },
+      {
+        "clusterId": "hackernews:51041330",
+        "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+        "url": "https://theatlantic.com/technology/2026/12/ai-handover-coevolution/689797"
+      },
+      {
+        "clusterId": "hackernews:51038697",
+        "title": "I'm an AI Researcher. I Had AI Psychosis",
+        "url": "https://thewalrus.ca/ai-psychosis"
+      },
+      {
+        "clusterId": "hackernews:51049824",
+        "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+        "url": "https://reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23"
+      },
+      {
+        "clusterId": "hackernews:51034514",
+        "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+        "url": "https://twitter.com/choblin29/status/2135375741286338975"
+      }
+    ]
+  }
+}

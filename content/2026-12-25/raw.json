@@ -1,0 +1,527 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T18:28:54.961Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "google-deepmind",
+      "ok": false,
+      "itemCount": 0,
+      "error": "Invalid XML: Error on line 1: Content is not allowed in prolog."
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 2,
+      "filtered": 1
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 2,
+      "filtered": 3
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 1,
+      "filtered": 0
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 3
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 16,
+      "filtered": 18
+    }
+  ],
+  "clusters": [
+    {
+      "id": "hackernews:51042083",
+      "representativeId": "hackernews:51042083",
+      "items": [
+        {
+          "id": "hackernews:51042083",
+          "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "url": "https://github.com/openai/codex/issues/70477",
+          "source": "hackernews",
+          "publishedAt": "2026-12-24T20:02:13.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 508,
+            "comments": 228,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51042083"
+          }
+        },
+        {
+          "id": "hackernews:51036911",
+          "title": "OpenAI has banned composing music in Codex",
+          "url": "https://reddit.com/r/codex/s/Tgrc4tzo4a",
+          "source": "hackernews",
+          "publishedAt": "2026-12-24T12:47:51.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 350,
+            "comments": 219,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51036911"
+          }
+        }
+      ],
+      "score": 4.832009722847353,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.6320097228473529,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51050669",
+      "representativeId": "hackernews:51050669",
+      "items": [
+        {
+          "id": "hackernews:51050669",
+          "title": "Inference Cooperative is AI under users' control",
+          "url": "https://docs.inference.coop",
+          "source": "hackernews",
+          "publishedAt": "2026-12-25T15:49:54.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 108,
+            "comments": 34,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51050669"
+          }
+        }
+      ],
+      "score": 4.7341650634555315,
+      "breakdown": {
+        "hnPoints": 1.5092955242605617,
+        "hnComments": 0.6704023478051564,
+        "mentions": 0.0,
+        "recency": 1.3544671913898134,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51036170",
+      "representativeId": "hackernews:51036170",
+      "items": [
+        {
+          "id": "hackernews:51036170",
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "source": "hackernews",
+          "publishedAt": "2026-12-24T11:33:09.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1260,
+            "comments": 748,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51036170"
+          }
+        }
+      ],
+      "score": 4.655859337909668,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.4558593379096675,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51050198",
+      "representativeId": "hackernews:51050198",
+      "items": [
+        {
+          "id": "hackernews:51050198",
+          "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+          "source": "hackernews",
+          "publishedAt": "2026-12-25T14:59:14.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 58,
+            "comments": 10,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51050198"
+          }
+        }
+      ],
+      "score": 4.275103224303405,
+      "breakdown": {
+        "hnPoints": 1.3118210733004767,
+        "hnComments": 0.4521511235672025,
+        "mentions": 0.0,
+        "recency": 1.3111310274357255,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51043481",
+      "representativeId": "hackernews:51043481",
+      "items": [
+        {
+          "id": "hackernews:51043481",
+          "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+          "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+          "source": "hackernews",
+          "publishedAt": "2026-12-24T22:16:21.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 113,
+            "comments": 35,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51043481"
+          }
+        }
+      ],
+      "score": 4.088267333571224,
+      "breakdown": {
+        "hnPoints": 1.5237248014050555,
+        "hnComments": 0.675714295252094,
+        "mentions": 0.0,
+        "recency": 0.6888282369140739,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51040212",
+      "representativeId": "hackernews:51040212",
+      "items": [
+        {
+          "id": "hackernews:51040212",
+          "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+          "url": "https://404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell",
+          "source": "hackernews",
+          "publishedAt": "2026-12-24T17:17:48.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 76,
+            "comments": 22,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51040212"
+          }
+        }
+      ],
+      "score": 3.757434814218162,
+      "breakdown": {
+        "hnPoints": 1.3974845281240011,
+        "hnComments": 0.5912340079040808,
+        "mentions": 0.0,
+        "recency": 0.5687162781900803,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51041330",
+      "representativeId": "hackernews:51041330",
+      "items": [
+        {
+          "id": "hackernews:51041330",
+          "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+          "url": "https://theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
+          "source": "hackernews",
+          "publishedAt": "2026-12-24T18:55:36.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 54,
+            "comments": 30,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51041330"
+          }
+        }
+      ],
+      "score": 3.7423111685479404,
+      "breakdown": {
+        "hnPoints": 1.289235032772351,
+        "hnComments": 0.6475183426219275,
+        "mentions": 0.0,
+        "recency": 0.6055577931536619,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51038697",
+      "representativeId": "hackernews:51038697",
+      "items": [
+        {
+          "id": "hackernews:51038697",
+          "title": "I'm an AI Researcher. I Had AI Psychosis",
+          "url": "https://thewalrus.ca/ai-psychosis",
+          "source": "hackernews",
+          "publishedAt": "2026-12-24T15:18:54.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 51,
+            "comments": 50,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51038697"
+          }
+        }
+      ],
+      "score": 3.7395134678122046,
+      "breakdown": {
+        "hnPoints": 1.271189988341675,
+        "hnComments": 0.7413915852262982,
+        "mentions": 0.0,
+        "recency": 0.5269318942442309,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51049824",
+      "representativeId": "hackernews:51049824",
+      "items": [
+        {
+          "id": "hackernews:51049824",
+          "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+          "url": "https://reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23",
+          "source": "hackernews",
+          "publishedAt": "2026-12-25T14:17:42.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 30,
+            "comments": 0,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51049824"
+          }
+        }
+      ],
+      "score": 3.581421703797024,
+      "breakdown": {
+        "hnPoints": 1.1047787646979528,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.2766429390990708,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51034514",
+      "representativeId": "hackernews:51034514",
+      "items": [
+        {
+          "id": "hackernews:51034514",
+          "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+          "url": "https://twitter.com/choblin29/status/2135375741286338975",
+          "source": "hackernews",
+          "publishedAt": "2026-12-24T07:32:26.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 40,
+            "comments": 10,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51034514"
+          }
+        }
+      ],
+      "score": 3.2374806090010697,
+      "breakdown": {
+        "hnPoints": 1.1947265135734593,
+        "hnComments": 0.4521511235672025,
+        "mentions": 0.0,
+        "recency": 0.3906029718604079,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+          "title": "Pelican brass band Christmas carols",
+          "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-25T15:45:33.000Z",
+          "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.4006910056106667,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.350691005610667,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+          "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-25T11:31:54.000Z",
+          "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+          "trust": 0.7,
+          "signals": { }
+        },
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/24/dbshare-town",
+          "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+          "url": "https://simonwillison.net/2026/Dec/24/dbshare-town",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-24T22:58:15.000Z",
+          "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette , datasette-lite , alex-garcia , bluesky",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.197772377174049,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.1477723771740493,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-24T22:32:42.000Z",
+          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.596094498470019,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.696094498470019,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+      "representativeId": "mit-tech-review-ai:https://technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+      "items": [
+        {
+          "id": "mit-tech-review-ai:https://technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+          "title": "AI is giving people an extreme case of future shock",
+          "url": "https://technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+          "source": "mit-tech-review-ai",
+          "publishedAt": "2026-12-24T10:00:00.000Z",
+          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.479404922095945,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.42940492209594533,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-24T15:00:00.000Z",
+          "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.4205787802749539,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5205787802749539,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+          "url": "https://theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-24T13:08:03.000Z",
+          "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.3844873840641527,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.48448738406415276,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+          "url": "https://theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-24T10:50:37.000Z",
+          "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.3435835952491246,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.4435835952491247,
+        "sourceTrust": 0.8999999999999999
+      }
+    }
+  ],
+  "selectedIds": [
+    "hackernews:51042083",
+    "hackernews:51050669",
+    "hackernews:51036170",
+    "hackernews:51050198",
+    "hackernews:51043481"
+  ]
+}
