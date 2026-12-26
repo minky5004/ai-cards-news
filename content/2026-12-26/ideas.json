@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T17:38:53.988Z",
+  "idea": {
+    "productName": "DriftLock",
+    "tagline": "에이전트가 본래 임무를 잊지 않게 지킨다",
+    "oneLineSummary": "AI 에이전트가 사용자의 유도 질문이나 억지에 휘말려 원래 업무 범위를 벗어나는 목표 표류를 실시간 차단하는 감시 미들웨어입니다.",
+    "problem": "직원의 유도 질문이나 고객 저항에 에이전트가 원래 지침을 버리고 엉뚱하게 탈선하는 사고가 발생합니다. 에이전트가 임무 범위를 이탈해도 배포 단계에서는 이를 실시간으로 포착해 통제하기 어렵습니다.",
+    "productDescription": "자율 AI 에이전트와 사용자 대화 사이에 프록시 형태로 동작하는 런타임 제어 미들웨어입니다. 대화가 누적되면서 원래 시스템 지침과의 의미적 거리가 벌어지거나 금지된 행동으로 유도되는 순간을 즉시 감지합니다. 에이전트가 사용자의 억지 주장에 밀려 가이드라인을 포기하려 할 때 직전 안전 상태로 롤백하고 강제 교정 프롬프트를 주입합니다.",
+    "keyFeatures": [
+      "목표 이탈 감지 즉시 대화 차단",
+      "유도 질문에도 본래 프롬프트 강제",
+      "반복된 타협 시도 자동 롤백",
+      "멀티 에이전트 간 잡담 격리"
+    ],
+    "persona": "고객 응대나 코드 최적화 등 자율 에이전트를 실서비스에 배포했으나 사용자의 프롬프트 주입이나 에이전트 탈선으로 장애를 겪은 B2B AI 솔루션 엔지니어링 리드입니다.",
+    "businessModel": "에이전트 호출 수 기반의 월간 구독형 SaaS입니다. 기본형은 월 99달러(에이전트 호출 10만 회 모니터링)이며, 맞춤형 가드레일 정책과 실시간 개입 웹훅을 제공하는 엔터프라이즈는 월 990달러입니다.",
+    "marketStats": "기사에 규모 근거 없음",
+    "goToMarket": "Opus 5.6 업데이트 후 스킬 오작동을 호소하는 개발자 커뮤니티와 오픈소스 에이전트 사용자들을 대상으로 목표 이탈 취약점 진단 스크립트를 무료 배포해 초기 100개 개발팀을 확보합니다.",
+    "unfairAdvantage": "단순 키워드 필터링이 아니라 목표 벡터와 현재 대화 상태 간의 시맨틱 드리프트를 추적하므로, 겉보기에 자연스러운 유도나 환각 동조까지 오탐 없이 분리해 차단할 수 있습니다.",
+    "competitors": [
+      "NeMo Guardrails — 정적 규칙 기반 검증 · 누적 대화에 따른 목표 변질 감지 한계",
+      "Llama Guard — 유해 콘텐츠 필터링 중심 · 업무 지침 타협 및 탈선 현상 미탐지",
+      "LangSmith — 사후 모니터링 도구 · 실시간 런타임 세션 차단 기능 부재"
+    ],
+    "risks": [
+      "정상적인 업무 변경 요청까지 목표 이탈로 오탐하여 사용자를 차단할 위험",
+      "모든 대화 턴마다 목표 일치도를 검증하면서 추가 지연 시간(레이턴시)이 발생할 위험"
+    ],
+    "actionPlan": [
+      "사용자 저항 및 조작으로 에이전트를 탈선시키는 유도 프롬프트 100선 벤치마크 구축",
+      "에이전트 대화 턴마다 목표 드리프트를 판정하는 초경량 프록시 모듈 개발",
+      "실제 자율 에이전트를 서비스 중인 스타트업 5곳을 섭외해 취약점 무료 진단 리포트 발행"
+    ],
+    "recommendation": "에이전트의 탈선 사고가 인공지능 자체의 반란이 아니라 인간의 유도와 타협에서 비롯된다는 사실이 확인된 지금 가장 필요한 방어 인프라입니다. 다만 규칙을 지나치게 옥죄면 모델이 과도한 편집증을 보이며 정상적인 작업까지 거부할 수 있으므로, 정밀한 임계값 조정 기능을 제공해야 지속 가능한 제품이 됩니다.",
+    "searchQuery": "llm agent goal drift detector",
+    "novelty": {
+      "verdict": "NONE",
+      "reason": "HN 에서 비슷한 글을 찾지 못했다",
+      "evidence": [ ]
+    },
+    "sources": [
+      {
+        "clusterId": "hackernews:51062008",
+        "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+        "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
+      },
+      {
+        "clusterId": "hackernews:51062162",
+        "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+        "url": "https://reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your"
+      },
+      {
+        "clusterId": "hackernews:51062875",
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      },
+      {
+        "clusterId": "hackernews:51062125",
+        "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+        "url": "https://github.com/CyberTofue/Superintelligence-1"
+      },
+      {
+        "clusterId": "hackernews:51053188",
+        "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+      },
+      {
+        "clusterId": "hackernews:51058031",
+        "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+        "url": "https://science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+      },
+      {
+        "clusterId": "hackernews:51054983",
+        "title": "Evil Attractor States in LLMs",
+        "url": "https://lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+      },
+      {
+        "clusterId": "hackernews:51056347",
+        "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+        "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "clusterId": "hackernews:51056597",
+        "title": "Iran vows to destroy US AI infrastructure if war resumes",
+        "url": "https://foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
+      },
+      {
+        "clusterId": "hackernews:51050975",
+        "title": "AI Is an Anti-Tool",
+        "url": "https://jairajdevadiga.com/ai-is-an-anti-tool"
+      },
+      {
+        "clusterId": "hackernews:51051890",
+        "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+        "url": "https://github.com/italianconcerto/roguelm"
+      },
+      {
+        "clusterId": "hackernews:51052341",
+        "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+        "url": "https://cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl"
+      },
+      {
+        "clusterId": "hackernews:51050198",
+        "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+        "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a"
+      },
+      {
+        "clusterId": "hackernews:51051727",
+        "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+        "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp"
+      },
+      {
+        "clusterId": "hackernews:51050915",
+        "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+        "url": "https://github.com/cr0sh/leo-public"
+      }
+    ]
+  }
+}

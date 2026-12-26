@@ -1,0 +1,618 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T17:28:53.667Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "google-deepmind",
+      "ok": false,
+      "itemCount": 0,
+      "error": "Invalid XML: Error on line 1: Content is not allowed in prolog."
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 1,
+      "filtered": 0
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 1
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 4
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 19,
+      "filtered": 21
+    }
+  ],
+  "clusters": [
+    {
+      "id": "hackernews:51062008",
+      "representativeId": "hackernews:51062008",
+      "items": [
+        {
+          "id": "hackernews:51062008",
+          "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+          "source": "hackernews",
+          "publishedAt": "2026-12-26T15:20:23.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 180,
+            "comments": 78,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51062008"
+          }
+        }
+      ],
+      "score": 5.077611797099202,
+      "breakdown": {
+        "hnPoints": 1.672455017009565,
+        "hnComments": 0.8239103593359427,
+        "mentions": 0.0,
+        "recency": 1.3812464207536936,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51062162",
+      "representativeId": "hackernews:51062162",
+      "items": [
+        {
+          "id": "hackernews:51062162",
+          "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+          "url": "https://reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
+          "source": "hackernews",
+          "publishedAt": "2026-12-26T15:33:02.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 196,
+            "comments": 59,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51062162"
+          }
+        }
+      ],
+      "score": 5.064249332120793,
+      "breakdown": {
+        "hnPoints": 1.6997067669498997,
+        "hnComments": 0.7720364250601922,
+        "mentions": 0.0,
+        "recency": 1.3925061401107015,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51062875",
+      "representativeId": "hackernews:51062875",
+      "items": [
+        {
+          "id": "hackernews:51062875",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "source": "hackernews",
+          "publishedAt": "2026-12-26T16:19:19.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 144,
+            "comments": 59,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51062875"
+          }
+        }
+      ],
+      "score": 5.007636701431895,
+      "breakdown": {
+        "hnPoints": 1.6011095641244122,
+        "hnComments": 0.7720364250601922,
+        "mentions": 0.0,
+        "recency": 1.434490712247291,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51062125",
+      "representativeId": "hackernews:51062125",
+      "items": [
+        {
+          "id": "hackernews:51062125",
+          "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+          "url": "https://github.com/CyberTofue/Superintelligence-1",
+          "source": "hackernews",
+          "publishedAt": "2026-12-26T15:29:30.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 122,
+            "comments": 85,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51062125"
+          }
+        }
+      ],
+      "score": 4.977441974018237,
+      "breakdown": {
+        "hnPoints": 1.548170907766744,
+        "hnComments": 0.8399191397584053,
+        "mentions": 0.0,
+        "recency": 1.389351926493088,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51053188",
+      "representativeId": "hackernews:51053188",
+      "items": [
+        {
+          "id": "hackernews:51053188",
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "source": "hackernews",
+          "publishedAt": "2026-12-25T19:58:31.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 440,
+            "comments": 277,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51053188"
+          }
+        }
+      ],
+      "score": 4.814234256043125,
+      "breakdown": {
+        "hnPoints": 1.9589611361685735,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.6552731198745522,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51058031",
+      "representativeId": "hackernews:51058031",
+      "items": [
+        {
+          "id": "hackernews:51058031",
+          "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+          "url": "https://science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "source": "hackernews",
+          "publishedAt": "2026-12-26T06:21:09.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 131,
+            "comments": 154,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51058031"
+          }
+        }
+      ],
+      "score": 4.699055959025804,
+      "breakdown": {
+        "hnPoints": 1.570889917485449,
+        "hnComments": 0.9509966340526815,
+        "mentions": 0.0,
+        "recency": 0.977169407487674,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51054983",
+      "representativeId": "hackernews:51054983",
+      "items": [
+        {
+          "id": "hackernews:51054983",
+          "title": "Evil Attractor States in LLMs",
+          "url": "https://lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "source": "hackernews",
+          "publishedAt": "2026-12-25T23:17:07.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 236,
+            "comments": 163,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51054983"
+          }
+        }
+      ],
+      "score": 4.6651699909091215,
+      "breakdown": {
+        "hnPoints": 1.7591785782216107,
+        "hnComments": 0.9616393015748114,
+        "mentions": 0.0,
+        "recency": 0.7443521111126995,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51056347",
+      "representativeId": "hackernews:51056347",
+      "items": [
+        {
+          "id": "hackernews:51056347",
+          "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "source": "hackernews",
+          "publishedAt": "2026-12-26T01:55:21.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 91,
+            "comments": 104,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51056347"
+          }
+        }
+      ],
+      "score": 4.356219778634016,
+      "breakdown": {
+        "hnPoints": 1.4547450822917476,
+        "hnComments": 0.8775585094278122,
+        "mentions": 0.0,
+        "recency": 0.8239161869144563,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51056597",
+      "representativeId": "hackernews:51056597",
+      "items": [
+        {
+          "id": "hackernews:51056597",
+          "title": "Iran vows to destroy US AI infrastructure if war resumes",
+          "url": "https://foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+          "source": "hackernews",
+          "publishedAt": "2026-12-26T02:32:50.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 37,
+            "comments": 37,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51056597"
+          }
+        }
+      ],
+      "score": 3.9001671132301903,
+      "breakdown": {
+        "hnPoints": 1.1702804072117703,
+        "hnComments": 0.6859093004814019,
+        "mentions": 0.0,
+        "recency": 0.8439774055370182,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51050975",
+      "representativeId": "hackernews:51050975",
+      "items": [
+        {
+          "id": "hackernews:51050975",
+          "title": "AI Is an Anti-Tool",
+          "url": "https://jairajdevadiga.com/ai-is-an-anti-tool",
+          "source": "hackernews",
+          "publishedAt": "2026-12-25T16:21:01.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 59,
+            "comments": 43,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51050975"
+          }
+        }
+      ],
+      "score": 3.800680812067466,
+      "breakdown": {
+        "hnPoints": 1.3172282417918013,
+        "hnComments": 0.7135530955739849,
+        "mentions": 0.0,
+        "recency": 0.5698994747016795,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51051890",
+      "representativeId": "hackernews:51051890",
+      "items": [
+        {
+          "id": "hackernews:51051890",
+          "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+          "url": "https://github.com/italianconcerto/roguelm",
+          "source": "hackernews",
+          "publishedAt": "2026-12-25T17:48:18.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 87,
+            "comments": 13,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51051890"
+          }
+        }
+      ],
+      "score": 3.7408047858864926,
+      "breakdown": {
+        "hnPoints": 1.4404441078217465,
+        "hnComments": 0.4976250423777937,
+        "mentions": 0.0,
+        "recency": 0.6027356356869521,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51052341",
+      "representativeId": "hackernews:51052341",
+      "items": [
+        {
+          "id": "hackernews:51052341",
+          "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+          "url": "https://cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+          "source": "hackernews",
+          "publishedAt": "2026-12-25T18:29:40.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 39,
+            "comments": 31,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51052341"
+          }
+        }
+      ],
+      "score": 3.6592394913333,
+      "breakdown": {
+        "hnPoints": 1.1867824321280986,
+        "hnComments": 0.6535049300169562,
+        "mentions": 0.0,
+        "recency": 0.6189521291882452,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51050198",
+      "representativeId": "hackernews:51050198",
+      "items": [
+        {
+          "id": "hackernews:51050198",
+          "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+          "source": "hackernews",
+          "publishedAt": "2026-12-25T14:59:14.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 74,
+            "comments": 14,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51050198"
+          }
+        }
+      ],
+      "score": 3.6404098484687077,
+      "breakdown": {
+        "hnPoints": 1.3890177512719881,
+        "hnComments": 0.5106344530534098,
+        "mentions": 0.0,
+        "recency": 0.5407576441433094,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51051727",
+      "representativeId": "hackernews:51051727",
+      "items": [
+        {
+          "id": "hackernews:51051727",
+          "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+          "source": "hackernews",
+          "publishedAt": "2026-12-25T17:35:19.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 78,
+            "comments": 8,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51051727"
+          }
+        }
+      ],
+      "score": 3.6177805700216354,
+      "breakdown": {
+        "hnPoints": 1.4057341840283257,
+        "hnComments": 0.41431232324531164,
+        "mentions": 0.0,
+        "recency": 0.5977340627479979,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51050915",
+      "representativeId": "hackernews:51050915",
+      "items": [
+        {
+          "id": "hackernews:51050915",
+          "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+          "url": "https://github.com/cr0sh/leo-public",
+          "source": "hackernews",
+          "publishedAt": "2026-12-25T16:15:17.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 42,
+            "comments": 8,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51050915"
+          }
+        }
+      ],
+      "score": 3.392167968887888,
+      "breakdown": {
+        "hnPoints": 1.2100493595813293,
+        "hnComments": 0.41431232324531164,
+        "mentions": 0.0,
+        "recency": 0.5678062860612465,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51049824",
+      "representativeId": "hackernews:51049824",
+      "items": [
+        {
+          "id": "hackernews:51049824",
+          "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+          "url": "https://reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23",
+          "source": "hackernews",
+          "publishedAt": "2026-12-25T14:17:42.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 34,
+            "comments": 0,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51049824"
+          }
+        }
+      ],
+      "score": 2.8703563671695935,
+      "breakdown": {
+        "hnPoints": 1.1438228524303533,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5265335147392403,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/26/sholto-douglas",
+          "title": "Quoting Sholto Douglas, Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-26T05:10:47.000Z",
+          "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\" Tags: ai-ethics , anthropic , claude , generative-ai , ai , llms",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.9840206047108568,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.934020604710857,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-25T23:25:29.000Z",
+          "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.648359847477407,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.7483598474774071,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+          "title": "Pelican brass band Christmas carols",
+          "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-25T15:45:33.000Z",
+          "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.6070736035345539,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.557073603534554,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+          "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-25T11:31:54.000Z",
+          "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.5233826549031395,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.4733826549031397,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/25/datasette-sparklines",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/25/datasette-sparklines",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/25/datasette-sparklines",
+          "title": "datasette-sparklines 0.1",
+          "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-25T08:57:27.000Z",
+          "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.4787086677777972,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.42870866777779726,
+        "sourceTrust": 1.0499999999999998
+      }
+    }
+  ],
+  "selectedIds": [
+    "hackernews:51062008",
+    "hackernews:51062162",
+    "hackernews:51062875",
+    "hackernews:51062125",
+    "hackernews:51053188"
+  ]
+}
