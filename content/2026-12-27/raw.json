@@ -1,0 +1,549 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T17:52:33.534Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "google-deepmind",
+      "ok": true,
+      "itemCount": 1
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 2,
+      "filtered": 1
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 3
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 16,
+      "filtered": 11
+    }
+  ],
+  "clusters": [
+    {
+      "id": "hackernews:51058031",
+      "representativeId": "hackernews:51058031",
+      "items": [
+        {
+          "id": "hackernews:51058031",
+          "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+          "url": "https://science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "source": "hackernews",
+          "publishedAt": "2026-12-26T06:21:09.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 215,
+            "comments": 222,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51058031"
+          }
+        },
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-26T18:25:12.000Z",
+          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 5.370539720292675,
+      "breakdown": {
+        "hnPoints": 1.7293289361686022,
+        "hnComments": 1.0,
+        "mentions": 0.8333333333333333,
+        "recency": 0.6078774507907394,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "google-deepmind:https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "representativeId": "google-deepmind:https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "items": [
+        {
+          "id": "google-deepmind:https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "google-deepmind",
+          "publishedAt": "2026-12-27T14:50:31.000Z",
+          "trust": 1.0,
+          "signals": {
+            "points": 110,
+            "comments": 126,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51074534"
+          }
+        }
+      ],
+      "score": 5.2631707583217056,
+      "breakdown": {
+        "hnPoints": 1.5151451209014097,
+        "hnComments": 0.9134279794279235,
+        "mentions": 0.0,
+        "recency": 1.3345976579923724,
+        "sourceTrust": 1.5
+      }
+    },
+    {
+      "id": "hackernews:51072023",
+      "representativeId": "hackernews:51072023",
+      "items": [
+        {
+          "id": "hackernews:51072023",
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "url": "https://nippon.com/en/articles/-/58275",
+          "source": "hackernews",
+          "publishedAt": "2026-12-27T09:16:39.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 369,
+            "comments": 213,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51072023"
+          }
+        }
+      ],
+      "score": 5.179673251747237,
+      "breakdown": {
+        "hnPoints": 1.9024859897770585,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 1.0771872619701777,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51073598",
+      "representativeId": "hackernews:51073598",
+      "items": [
+        {
+          "id": "hackernews:51073598",
+          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "hackernews",
+          "publishedAt": "2026-12-27T13:29:24.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 178,
+            "comments": 103,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51073598"
+          }
+        }
+      ],
+      "score": 5.011529309427045,
+      "breakdown": {
+        "hnPoints": 1.6688803252100854,
+        "hnComments": 0.8757540778173256,
+        "mentions": 0.0,
+        "recency": 1.2668949063996338,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51062875",
+      "representativeId": "hackernews:51062875",
+      "items": [
+        {
+          "id": "hackernews:51062875",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "source": "hackernews",
+          "publishedAt": "2026-12-26T16:19:19.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1136,
+            "comments": 446,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51062875"
+          }
+        }
+      ],
+      "score": 4.76069719833815,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.5606971983381496,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51062162",
+      "representativeId": "hackernews:51062162",
+      "items": [
+        {
+          "id": "hackernews:51062162",
+          "title": "If using Opus 5.6, check your projects and skills with a different provider",
+          "url": "https://reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
+          "source": "hackernews",
+          "publishedAt": "2026-12-26T15:33:02.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 612,
+            "comments": 318,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51062162"
+          }
+        }
+      ],
+      "score": 4.74428675261729,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.5442867526172899,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51062008",
+      "representativeId": "hackernews:51062008",
+      "items": [
+        {
+          "id": "hackernews:51062008",
+          "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+          "source": "hackernews",
+          "publishedAt": "2026-12-26T15:20:23.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 268,
+            "comments": 147,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51062008"
+          }
+        }
+      ],
+      "score": 4.48209302864065,
+      "breakdown": {
+        "hnPoints": 1.7999246819339259,
+        "hnComments": 0.9422826634331711,
+        "mentions": 0.0,
+        "recency": 0.539885683273552,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51062125",
+      "representativeId": "hackernews:51062125",
+      "items": [
+        {
+          "id": "hackernews:51062125",
+          "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+          "url": "https://github.com/CyberTofue/Superintelligence-1",
+          "source": "hackernews",
+          "publishedAt": "2026-12-26T15:29:30.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 243,
+            "comments": 158,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51062125"
+          }
+        }
+      ],
+      "score": 4.467398083283513,
+      "breakdown": {
+        "hnPoints": 1.7685432005524324,
+        "hnComments": 0.9558010127830588,
+        "mentions": 0.0,
+        "recency": 0.5430538699480216,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51070459",
+      "representativeId": "hackernews:51070459",
+      "items": [
+        {
+          "id": "hackernews:51070459",
+          "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "hackernews",
+          "publishedAt": "2026-12-27T04:46:00.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 114,
+            "comments": 56,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51070459"
+          }
+        }
+      ],
+      "score": 4.394324178296172,
+      "breakdown": {
+        "hnPoints": 1.5265345917719344,
+        "hnComments": 0.7623644761006665,
+        "mentions": 0.0,
+        "recency": 0.9054251104235704,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51068225",
+      "representativeId": "hackernews:51068225",
+      "items": [
+        {
+          "id": "hackernews:51068225",
+          "title": "US bill would require identity checks to download certain AI models",
+          "url": "https://biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "source": "hackernews",
+          "publishedAt": "2026-12-26T23:38:35.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 133,
+            "comments": 73,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51068225"
+          }
+        }
+      ],
+      "score": 4.330612475053331,
+      "breakdown": {
+        "hnPoints": 1.5757278876318657,
+        "hnComments": 0.8115816774297799,
+        "mentions": 0.0,
+        "recency": 0.7433029099916854,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51072320",
+      "representativeId": "hackernews:51072320",
+      "items": [
+        {
+          "id": "hackernews:51072320",
+          "title": "Full Birch and Swinnerton-Dyer Conjecture",
+          "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+          "source": "hackernews",
+          "publishedAt": "2026-12-27T10:10:21.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 74,
+            "comments": 21,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51072320"
+          }
+        }
+      ],
+      "score": 4.286829353615037,
+      "breakdown": {
+        "hnPoints": 1.3890177512719881,
+        "hnComments": 0.5828521095705937,
+        "mentions": 0.0,
+        "recency": 1.1149594927724542,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51067754",
+      "representativeId": "hackernews:51067754",
+      "items": [
+        {
+          "id": "hackernews:51067754",
+          "title": "Can AI do your taxes? Not quite yet",
+          "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
+          "source": "hackernews",
+          "publishedAt": "2026-12-26T22:49:13.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 32,
+            "comments": 69,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51067754"
+          }
+        }
+      ],
+      "score": 3.8461176015795093,
+      "breakdown": {
+        "hnPoints": 1.1248927484262843,
+        "hnComments": 0.8011033338085477,
+        "mentions": 0.0,
+        "recency": 0.720121519344677,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51060978",
+      "representativeId": "hackernews:51060978",
+      "items": [
+        {
+          "id": "hackernews:51060978",
+          "title": "German voice actors who fear being dubbed out of existence by AI",
+          "url": "https://bbc.com/news/articles/c3rrr5gdreveo",
+          "source": "hackernews",
+          "publishedAt": "2026-12-26T13:48:56.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 34,
+            "comments": 71,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51060978"
+          }
+        }
+      ],
+      "score": 3.6593483561501667,
+      "breakdown": {
+        "hnPoints": 1.1438228524303533,
+        "hnComments": 0.8064152812554853,
+        "mentions": 0.0,
+        "recency": 0.5091102224643281,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51061116",
+      "representativeId": "hackernews:51061116",
+      "items": [
+        {
+          "id": "hackernews:51061116",
+          "title": "If AI is so good, why is no one using it?",
+          "url": "https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+          "source": "hackernews",
+          "publishedAt": "2026-12-26T14:04:26.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 34,
+            "comments": 29,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51061116"
+          }
+        }
+      ],
+      "score": 3.499358389701379,
+      "breakdown": {
+        "hnPoints": 1.1438228524303533,
+        "hnComments": 0.6413354390568011,
+        "mentions": 0.0,
+        "recency": 0.5142000982142245,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/27/git-repos-static",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/27/git-repos-static",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/27/git-repos-static",
+          "title": "Publishing Git repos with a static site generator",
+          "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-27T12:25:25.000Z",
+          "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.26592397293635,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.2159239729363505,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+          "title": "Endings and Beginnings",
+          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-27T11:54:04.000Z",
+          "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...] The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first. Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place. And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it. Tags: armin-ronacher , open-source , ai , generative-ai , llms , coding-agents",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.241703429591067,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.1917034295910671,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/27/hn-51072289",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/27/hn-51072289",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/27/hn-51072289",
+          "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+          "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-27T10:05:56.000Z",
+          "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. Tags: technical-debt , hacker-news , coding-agents",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 2.161803470699556,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.1118034706995563,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-26T21:30:32.000Z",
+          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.5846589147524694,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.6846589147524695,
+        "sourceTrust": 0.8999999999999999
+      }
+    }
+  ],
+  "selectedIds": [
+    "hackernews:51058031",
+    "google-deepmind:https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+    "hackernews:51072023",
+    "hackernews:51073598",
+    "hackernews:51062875"
+  ]
+}
