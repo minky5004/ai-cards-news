@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T19:54:39.745Z",
+  "idea": {
+    "productName": "DeClaudeSafe",
+    "tagline": "클로드 계정 정지와 몰래 스캔 걱정 없는 대피소",
+    "oneLineSummary": "클로드의 갑작스러운 계정 정지 및 무단 기기 스캔 사태에 지친 사용자들을 위한 안전한 로컬 AI 전환 도구를 제공합니다.",
+    "problem": "클로드 데스크탑 앱이 사용자의 동의 없이 153개의 시스템 쿼리를 수행하는 숨겨진 스캐너를 구동해 논란이 되었습니다. 또한 크리스마스 기간에 정당한 팀 계정이 명백한 이유 없이 일괄 정지당하고 항소가 거절되는 사태가 발생했습니다.",
+    "productDescription": "엔트로픽의 불투명한 계정 정책과 무단 기기 검사 사태에 반발하여 탈클로드를 선언하는 사용자를 위한 서비스입니다. 애플 M4 Max에서 114.9 tok/s의 속도를 내는 2.6GB 크기의 Marlin-4B 등 가볍고 성능 좋은 오픈웨이트 모델로 쉽게 전환할 수 있는 가이드를 제공합니다. 데스크탑 환경에서 프라이버시 침해 없이 안전하게 AI를 구동하도록 돕습니다.",
+    "keyFeatures": [
+      "로컬 오픈웨이트 모델 원클릭 전환",
+      "개인정보 수집 모듈 차단 검증",
+      "클로드 대체용 경량 모델 벤치마크"
+    ],
+    "persona": "갑작스러운 클로드 팀 계정 정지와 부당한 서비스 중단 통보를 겪은 1인 개발자 및 소규모 스타트업 대표",
+    "businessModel": "오픈소스 가이드는 무료로 제공하며, 기업용 로컬 AI 인프라 구축 컨설팅은 월 500달러부터 시작합니다.",
+    "marketStats": "기기에 규모 근거 없음",
+    "goToMarket": "레딧의 r/ClaudeAI 커뮤니티와 'Fraude – Anthropic Wall of Shame' 사이트를 방문한 이탈 고객들을 대상으로 배포합니다.",
+    "unfairAdvantage": "현재 클로드의 무단 기기 스캔과 이유 없는 계정 정지로 불만이 극에 달한 시점에 정확히 대안을 제시합니다.",
+    "competitors": [
+      "Claude Desktop — 백그라운드 무단 기기 스캔 및 불투명한 계정 정지 위험 존재",
+      "기존 로컬 AI 실행 도구들 — 일반 사용자가 설정하기에 진입 장벽이 높음"
+    ],
+    "risks": [
+      "앤트로픽이 즉각적으로 계정 정책을 완화하고 신뢰를 회복할 경우",
+      "로컬 모델의 성능이 유료 대형 모델의 복잡한 업무 처리 수준에 못 미칠 경우"
+    ],
+    "actionPlan": [
+      "클로드 이탈 관련 기사와 커뮤니티 반응 데이터를 수집합니다.",
+      "Marlin-4B 등 고성능 오픈웨이트 모델의 로컬 구동 가이드를 작성합니다.",
+      "탈클로드 선언 사이트 및 레딧 커뮤니티에 솔루션을 배포합니다.",
+      "초기 사용자들의 피드백을 받아 로컬 전환 도구를 개선합니다."
+    ],
+    "recommendation": "클로드의 개인정보 침해와 강제 정지 사태라는 명확한 시장의 분노를 타깃으로 삼는 아이디어입니다. 다만 오픈웨이트 모델의 성능이 사용자의 기대치를 충족하지 못하면 지속 가능성이 떨어질 수 있습니다.",
+    "searchQuery": "claude account suspension device scanner privacy policy",
+    "novelty": {
+      "verdict": "NONE",
+      "reason": "HN 에서 비슷한 글을 찾지 못했다",
+      "evidence": [ ]
+    },
+    "sources": [
+      {
+        "clusterId": "hackernews:51104148",
+        "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+        "url": "https://twitter.com/dennisivy11/status/2137618379943084101"
+      },
+      {
+        "clusterId": "hackernews:51102198",
+        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+        "url": "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+      },
+      {
+        "clusterId": "hackernews:51101985",
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      },
+      {
+        "clusterId": "hackernews:51105330",
+        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "url": "https://github.com/simeronAI/marlin"
+      },
+      {
+        "clusterId": "hackernews:51107845",
+        "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+        "url": "https://osano.ai/words/anthropic-is-evil"
+      },
+      {
+        "clusterId": "hackernews:51098769",
+        "title": "Every \"rogue AI\" incident was prompted to go rogue",
+        "url": "https://emeraldbook.org/news/dec-2526-2"
+      },
+      {
+        "clusterId": "hackernews:51097445",
+        "title": "Removing a fraud prevention test from Claude",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      },
+      {
+        "clusterId": "hackernews:51093851",
+        "title": "Check if Claude Desktop's hidden device check ran on your computer",
+        "url": "https://github.com/LayoutXML/Umber-Finch-check"
+      },
+      {
+        "clusterId": "hackernews:51093837",
+        "title": "Time to DeClaude",
+        "url": "https://de-claude.net"
+      },
+      {
+        "clusterId": "hackernews:51093131",
+        "title": "The Mind of a DeepSeek Engineer",
+        "url": "https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+      },
+      {
+        "clusterId": "hackernews:51093899",
+        "title": "Fraude – Anthropic Wall of Shame",
+        "url": "https://edison-land.github.io/fraude/?lang=en"
+      },
+      {
+        "clusterId": "hackernews:51104907",
+        "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+        "url": "https://reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening"
+      },
+      {
+        "clusterId": "hackernews:51086611",
+        "title": "Anthropic is stealing researchers' work and banning their accounts?",
+        "url": "https://twitter.com/centendwiz/status/2137249654743941211"
+      },
+      {
+        "clusterId": "hackernews:51101800",
+        "title": "Anthropic has lost the plot",
+        "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot"
+      },
+      {
+        "clusterId": "hackernews:51090253",
+        "title": "Geoffrey Hinton wants open weights banned",
+        "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+      }
+    ]
+  }
+}
