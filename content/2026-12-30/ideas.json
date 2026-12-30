@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T19:28:41.328Z",
+  "idea": {
+    "productName": "HostWard",
+    "tagline": "AI 데스크톱 앱의 은밀한 PC 검사를 봉쇄한다",
+    "oneLineSummary": "AI 데스크톱 클라이언트의 과도한 하드웨어 스캔과 시스템 핑거프린팅을 가상화해 차단하는 로컬 샌드박스 소프트웨어를 엔지니어에게 제공합니다.",
+    "problem": "AI 데스크톱 앱이 수백 개 쿼리로 PC 하드웨어와 활동을 몰래 수집해 보안 불안이 커졌습니다. 개발자들은 보안 정보와 작업 내역 유출을 걱정하면서도 AI 도구를 완전히 끊지 못하고 있습니다.",
+    "productDescription": "HostWard는 Claude Desktop이나 Claude Code 등 AI 에이전트가 로컬 PC에서 실행하는 시스템 쿼리를 실시간 감시하는 개발자용 보안 실드입니다. 하드웨어 스펙, 구동 중인 보안 소프트웨어, 사용자 활동을 읽으려는 시스템 콜을 감지하여 가짜 데이터를 반환하거나 접근을 차단합니다. 기밀 프로젝트를 다루는 엔지니어가 AI 클라이언트의 은밀한 핑거프린팅이나 계정 사찰 걱정 없이 안전하게 도구를 구동하도록 지원합니다.",
+    "keyFeatures": [
+      "은밀한 시스템 정보 수집 즉각 차단",
+      "가짜 PC 사양 주입으로 추적 교란",
+      "AI 앱의 파일 및 프로세스 격리",
+      "비정상 원격 전송 패킷 자동 차단"
+    ],
+    "persona": "사내 보안 규정 준수와 Claude 코딩 도구 활용 사이에서 장치 사찰 위험에 직면한 테크 기업의 시니어 소프트웨어 엔지니어 한 명입니다.",
+    "businessModel": "월 12달러 또는 연 99달러의 개인 개발자 라이선스 구독 모델로 제공하며, 보안 감사 로그 기능이 포함된 엔터프라이즈 팀 플랜은 유저당 월 29달러에 판매합니다.",
+    "marketStats": "기사에 전체 시장 규모 근거 없음. 단, Anthropic에 따르면 이번 장치 스캔 모듈은 Free, Pro, Max, Ultra 계정의 10% 미만에서 실행되었고 153개 쿼리와 136개 필드를 수집한 바 있습니다.",
+    "goToMarket": "Anthropic의 Umber Finch 모듈 및 추가 지문 수집(Sift, Glistening Summit) 폭로가 집중된 Reddit r/ClaudeCode와 Hacker News 스레드에 오픈소스 감시 스크립트를 배포하여 초기 100명의 개발자를 확보합니다.",
+    "unfairAdvantage": "AI 기업들이 사기 방지를 명분으로 장치 지문 수집을 늘리는 전환점에 빠르게 진입하여, 핑거프린팅 공격 시그니처 분석 규칙을 선점할 수 있습니다.",
+    "competitors": [
+      "Little Snitch — 일반 네트워크 트래픽 차단 중심 · AI 클라이언트의 네이티브 쿼리 응답 변조 미지원",
+      "macOS Sandbox — OS 레벨 권한 분리 중심 · 데스크톱 AI 앱의 지능형 하드웨어 핑거프린팅 대응 불가"
+    ],
+    "risks": [
+      "운영체제 메이저 업데이트 시 커널 수준 시스템 콜 후킹 호환성 훼손",
+      "AI 서비스 제공사가 모의 응답 감지 시 이용 약관 위반을 이유로 계정을 차단할 위험"
+    ],
+    "actionPlan": [
+      "Umber Finch 모듈이 호출했던 153개 시스템 쿼리 목록을 분석해 가로채기 명세 작성",
+      "로컬 시스템 쿼리에 가짜 응답을 제공하는 경량 프록시 오픈소스 프로토타입 공개",
+      "Reddit과 트위터의 AI 보안 피해자 커뮤니티에 차단 테스트 결과 공유 및 얼리억세스 수집"
+    ],
+    "recommendation": "빅테크 AI 앱의 무단 사찰에 대한 사용자 불신이 최고조에 달한 현시점에 기술적 필요성이 뚜렷합니다. 다만 공격적인 후킹 기술이 AI 서비스의 계정 제재를 촉발할 수 있으므로 가상화 안정성을 먼저 입증해야 합니다.",
+    "searchQuery": "ai desktop agent sandbox privacy",
+    "novelty": {
+      "verdict": "SIMILAR",
+      "reason": "HN 에서 비슷한 글 1건 · 근거는 상위 1건 — 최고 2점으로 크게 화제가 되지는 않았다",
+      "evidence": [
+        {
+          "title": "Show HN: Appstore for your AI (that also checks for malware)",
+          "url": "https://calyban.com/",
+          "points": 2
+        }
+      ]
+    },
+    "sources": [
+      {
+        "clusterId": "hackernews:51120884",
+        "title": "How LLMs work, an intuitive and visual guide",
+        "url": "https://jonathanlhuang.com/llms"
+      },
+      {
+        "clusterId": "hackernews:51101985",
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      },
+      {
+        "clusterId": "hackernews:51114459",
+        "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+        "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+      },
+      {
+        "clusterId": "hackernews:51115249",
+        "title": "Beating Neural Nets with Code",
+        "url": "https://trinkle23897.github.io/beating-neural-nets"
+      },
+      {
+        "clusterId": "hackernews:51107845",
+        "title": "Why Anthropic is a bad company",
+        "url": "https://osano.ai/words/anthropic-is-evil"
+      },
+      {
+        "clusterId": "hackernews:51104148",
+        "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+        "url": "https://twitter.com/dennisivy11/status/2137618379943084101"
+      },
+      {
+        "clusterId": "hackernews:51105330",
+        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "url": "https://github.com/simeronAI/marlin"
+      },
+      {
+        "clusterId": "hackernews:51102198",
+        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+        "url": "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+      },
+      {
+        "clusterId": "hackernews:51109415",
+        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "url": "https://youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai"
+      },
+      {
+        "clusterId": "hackernews:51120164",
+        "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+        "url": "https://reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30"
+      },
+      {
+        "clusterId": "hackernews:51113632",
+        "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+        "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+      },
+      {
+        "clusterId": "hackernews:51121955",
+        "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+        "url": "https://reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30"
+      },
+      {
+        "clusterId": "hackernews:51119693",
+        "title": "Anthropic is building a program to get right wing medias on board",
+        "url": "https://reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing"
+      },
+      {
+        "clusterId": "hackernews:51117896",
+        "title": "Claude is refusing to do a ton of math now",
+        "url": "https://theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+      },
+      {
+        "clusterId": "hackernews:51111464",
+        "title": "Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit",
+        "url": "https://reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found"
+      }
+    ]
+  }
+}
