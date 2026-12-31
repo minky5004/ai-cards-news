@@ -1,0 +1,945 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T19:38:31.861Z",
+  "sources": [
+    {
+      "name": "openai",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "google-deepmind",
+      "ok": false,
+      "itemCount": 0,
+      "error": "Invalid XML: Error on line 1: Content is not allowed in prolog."
+    },
+    {
+      "name": "huggingface",
+      "ok": true,
+      "itemCount": 0
+    },
+    {
+      "name": "techcrunch-ai",
+      "ok": true,
+      "itemCount": 3,
+      "filtered": 0
+    },
+    {
+      "name": "arstechnica-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "theverge-ai",
+      "ok": true,
+      "itemCount": 4,
+      "filtered": 1
+    },
+    {
+      "name": "mit-tech-review-ai",
+      "ok": true,
+      "itemCount": 0,
+      "filtered": 0
+    },
+    {
+      "name": "simonwillison",
+      "ok": true,
+      "itemCount": 1
+    },
+    {
+      "name": "hackernews",
+      "ok": true,
+      "itemCount": 47,
+      "filtered": 9
+    }
+  ],
+  "clusters": [
+    {
+      "id": "hackernews:51133672",
+      "representativeId": "hackernews:51133672",
+      "items": [
+        {
+          "id": "hackernews:51133672",
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "source": "hackernews",
+          "publishedAt": "2026-12-31T15:01:25.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1021,
+            "comments": 364,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51133672"
+          }
+        }
+      ],
+      "score": 5.455598438286971,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 1.2555984382869716,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51137223",
+      "representativeId": "hackernews:51137223",
+      "items": [
+        {
+          "id": "hackernews:51137223",
+          "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+          "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+          "source": "hackernews",
+          "publishedAt": "2026-12-31T19:00:34.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 184,
+            "comments": 92,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51137223"
+          }
+        }
+      ],
+      "score": 5.198055130595771,
+      "breakdown": {
+        "hnPoints": 1.6794874052474762,
+        "hnComments": 0.8546745042445834,
+        "mentions": 0.0,
+        "recency": 1.4638932211037106,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51130170",
+      "representativeId": "hackernews:51130170",
+      "items": [
+        {
+          "id": "hackernews:51130170",
+          "title": "Claude Sift Beacon Evidence",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "source": "hackernews",
+          "publishedAt": "2026-12-31T08:50:46.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1310,
+            "comments": 428,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51130170"
+          }
+        },
+        {
+          "id": "hackernews:51128617",
+          "title": "Claude sending plain-text chat titles to Sift Science",
+          "url": "https://twitter.com/DavidRBellamy/status/2138458339247833340",
+          "source": "hackernews",
+          "publishedAt": "2026-12-31T04:22:46.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 32,
+            "comments": 8,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51128617"
+          }
+        }
+      ],
+      "score": 5.1897806170358916,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.9897806170358916,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51130327",
+      "representativeId": "hackernews:51130327",
+      "items": [
+        {
+          "id": "hackernews:51130327",
+          "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+          "url": "https://tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+          "source": "hackernews",
+          "publishedAt": "2026-12-31T09:16:33.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 456,
+            "comments": 457,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51130327"
+          }
+        }
+      ],
+      "score": 5.176722316381271,
+      "breakdown": {
+        "hnPoints": 1.9704267220100633,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 1.006295594371208,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51133791",
+      "representativeId": "hackernews:51133791",
+      "items": [
+        {
+          "id": "hackernews:51133791",
+          "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+          "source": "hackernews",
+          "publishedAt": "2026-12-31T15:09:24.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 201,
+            "comments": 196,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51133791"
+          }
+        }
+      ],
+      "score": 5.166028300096116,
+      "breakdown": {
+        "hnPoints": 1.7077703206818444,
+        "hnComments": 0.9962096881718906,
+        "mentions": 0.0,
+        "recency": 1.2620482912423807,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51127182",
+      "representativeId": "hackernews:51127182",
+      "items": [
+        {
+          "id": "hackernews:51127182",
+          "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+          "url": "https://reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
+          "source": "hackernews",
+          "publishedAt": "2026-12-31T01:14:32.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 591,
+            "comments": 153,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51127182"
+          }
+        }
+      ],
+      "score": 4.888313328734176,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 0.9497761659449963,
+        "mentions": 0.0,
+        "recency": 0.738537162789179,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51121955",
+      "representativeId": "hackernews:51121955",
+      "items": [
+        {
+          "id": "hackernews:51121955",
+          "title": "SpaceX used Anthropic AI to train Grok",
+          "url": "https://nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "hackernews",
+          "publishedAt": "2026-12-30T18:09:34.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 552,
+            "comments": 437,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51121955"
+          }
+        }
+      ],
+      "score": 4.76223874031296,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.56223874031296,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51120884",
+      "representativeId": "hackernews:51120884",
+      "items": [
+        {
+          "id": "hackernews:51120884",
+          "title": "How LLMs work, an intuitive and visual guide",
+          "url": "https://jonathanlhuang.com/llms",
+          "source": "hackernews",
+          "publishedAt": "2026-12-30T16:38:29.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 1112,
+            "comments": 234,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51120884"
+          }
+        }
+      ],
+      "score": 4.730313856285541,
+      "breakdown": {
+        "hnPoints": 2.0,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.5303138562855407,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51134890",
+      "representativeId": "hackernews:51134890",
+      "items": [
+        {
+          "id": "hackernews:51134890",
+          "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+          "url": "https://tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+          "source": "hackernews",
+          "publishedAt": "2026-12-31T16:22:24.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 159,
+            "comments": 18,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51134890"
+          }
+        }
+      ],
+      "score": 4.7105722399782755,
+      "breakdown": {
+        "hnPoints": 1.6327796011872633,
+        "hnComments": 0.5552083144780106,
+        "mentions": 0.0,
+        "recency": 1.3225843243130015,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51129875",
+      "representativeId": "hackernews:51129875",
+      "items": [
+        {
+          "id": "hackernews:51129875",
+          "title": "California outlaws free AI tools that won't tag your pictures",
+          "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+          "source": "hackernews",
+          "publishedAt": "2026-12-31T08:00:01.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 179,
+            "comments": 96,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51129875"
+          }
+        }
+      ],
+      "score": 4.691349106378584,
+      "breakdown": {
+        "hnPoints": 1.6706726359850863,
+        "hnComments": 0.8626151160103018,
+        "mentions": 0.0,
+        "recency": 0.9580613543831954,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51131794",
+      "representativeId": "hackernews:51131794",
+      "items": [
+        {
+          "id": "hackernews:51131794",
+          "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+          "url": "https://gnu.org/philosophy/tentative-no-llm-code.html",
+          "source": "hackernews",
+          "publishedAt": "2026-12-31T12:16:33.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 97,
+            "comments": 100,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51131794"
+          }
+        }
+      ],
+      "score": 4.6748343521889515,
+      "breakdown": {
+        "hnPoints": 1.475070932311586,
+        "hnComments": 0.8702348058147612,
+        "mentions": 0.0,
+        "recency": 1.129528614062604,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51135083",
+      "representativeId": "hackernews:51135083",
+      "items": [
+        {
+          "id": "hackernews:51135083",
+          "title": "Microsoft's AI Chief: 15 predictions for 2027",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+          "source": "hackernews",
+          "publishedAt": "2026-12-31T16:34:00.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 56,
+            "comments": 55,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51135083"
+          }
+        }
+      ],
+      "score": 4.592220826741988,
+      "breakdown": {
+        "hnPoints": 1.300726216875473,
+        "hnComments": 0.7590270143845762,
+        "mentions": 0.0,
+        "recency": 1.3324675954819385,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51128612",
+      "representativeId": "hackernews:51128612",
+      "items": [
+        {
+          "id": "hackernews:51128612",
+          "title": "Request Your Claude Data",
+          "url": "https://declauding.org",
+          "source": "hackernews",
+          "publishedAt": "2026-12-31T04:22:03.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 280,
+            "comments": 43,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51128612"
+          }
+        }
+      ],
+      "score": 4.5605074300293555,
+      "breakdown": {
+        "hnPoints": 1.8139655553694456,
+        "hnComments": 0.7135530955739849,
+        "mentions": 0.0,
+        "recency": 0.832988779085925,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51129158",
+      "representativeId": "hackernews:51129158",
+      "items": [
+        {
+          "id": "hackernews:51129158",
+          "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+          "url": "https://hallattorneys.com/dockets/anthropic",
+          "source": "hackernews",
+          "publishedAt": "2026-12-31T05:56:02.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 201,
+            "comments": 47,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51129158"
+          }
+        },
+        {
+          "id": "hackernews:51129192",
+          "title": "Anthropic Claude Desktop Privacy Class Action",
+          "url": "https://hallattorneys.com/anthropic",
+          "source": "hackernews",
+          "publishedAt": "2026-12-31T06:05:19.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 73,
+            "comments": 6,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51129192"
+          }
+        }
+      ],
+      "score": 4.527797676945484,
+      "breakdown": {
+        "hnPoints": 1.7077703206818444,
+        "hnComments": 0.7299601056362207,
+        "mentions": 0.0,
+        "recency": 0.8900672506274185,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51132673",
+      "representativeId": "hackernews:51132673",
+      "items": [
+        {
+          "id": "hackernews:51132673",
+          "title": "Unrequested \"safety\" changes by Claude",
+          "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+          "source": "hackernews",
+          "publishedAt": "2026-12-31T13:49:01.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 102,
+            "comments": 27,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51132673"
+          }
+        }
+      ],
+      "score": 4.517996065173441,
+      "breakdown": {
+        "hnPoints": 1.491080153018164,
+        "hnComments": 0.6283260283811849,
+        "mentions": 0.0,
+        "recency": 1.1985898837740918,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51123733",
+      "representativeId": "hackernews:51123733",
+      "items": [
+        {
+          "id": "hackernews:51123733",
+          "title": "Nobody asked for this AI future",
+          "url": "https://natesilver.net/p/nobody-asked-for-this-ai-future",
+          "source": "hackernews",
+          "publishedAt": "2026-12-30T20:14:05.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 199,
+            "comments": 223,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51123733"
+          }
+        }
+      ],
+      "score": 4.513583398079017,
+      "breakdown": {
+        "hnPoints": 1.70456911066745,
+        "hnComments": 1.0,
+        "mentions": 0.0,
+        "recency": 0.6090142874115673,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51122825",
+      "representativeId": "hackernews:51122825",
+      "items": [
+        {
+          "id": "hackernews:51122825",
+          "title": "Claude 5.6 now bans genealogical research?",
+          "url": "https://imgur.com/a/3YQon9a",
+          "source": "hackernews",
+          "publishedAt": "2026-12-30T19:13:52.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 124,
+            "comments": 91,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51122825"
+          }
+        }
+      ],
+      "score": 4.191922596848981,
+      "breakdown": {
+        "hnPoints": 1.553360035618055,
+        "hnComments": 0.8526359799108633,
+        "mentions": 0.0,
+        "recency": 0.5859265813200625,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51126021",
+      "representativeId": "hackernews:51126021",
+      "items": [
+        {
+          "id": "hackernews:51126021",
+          "title": "The Most Important Question of the Post-AI Era",
+          "url": "https://fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+          "source": "hackernews",
+          "publishedAt": "2026-12-30T23:16:43.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 69,
+            "comments": 76,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51126021"
+          }
+        }
+      ],
+      "score": 4.070648349950634,
+      "breakdown": {
+        "hnPoints": 1.3668214369599359,
+        "hnComments": 0.819075179941605,
+        "mentions": 0.0,
+        "recency": 0.684751733049093,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51117896",
+      "representativeId": "hackernews:51117896",
+      "items": [
+        {
+          "id": "hackernews:51117896",
+          "title": "Claude is refusing to do a ton of math now",
+          "url": "https://theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "source": "hackernews",
+          "publishedAt": "2026-12-30T12:10:02.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 95,
+            "comments": 35,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51117896"
+          }
+        }
+      ],
+      "score": 3.7905344712445945,
+      "breakdown": {
+        "hnPoints": 1.4684373168411968,
+        "hnComments": 0.675714295252094,
+        "mentions": 0.0,
+        "recency": 0.44638285915130327,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51121343",
+      "representativeId": "hackernews:51121343",
+      "items": [
+        {
+          "id": "hackernews:51121343",
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
+          "url": "https://bbc.com/news/articles/c6877pgrel7jo",
+          "source": "hackernews",
+          "publishedAt": "2026-12-30T17:19:20.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 49,
+            "comments": 26,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51121343"
+          }
+        },
+        {
+          "id": "hackernews:51125536",
+          "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
+          "url": "https://thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
+          "source": "hackernews",
+          "publishedAt": "2026-12-30T22:32:15.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 45,
+            "comments": 1,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51125536"
+          }
+        }
+      ],
+      "score": 3.7455263603559237,
+      "breakdown": {
+        "hnPoints": 1.2585719416082857,
+        "hnComments": 0.6214684848679675,
+        "mentions": 0.0,
+        "recency": 0.6654859338796701,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51120164",
+      "representativeId": "hackernews:51120164",
+      "items": [
+        {
+          "id": "hackernews:51120164",
+          "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "url": "https://reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30",
+          "source": "hackernews",
+          "publishedAt": "2026-12-30T15:42:51.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 65,
+            "comments": 32,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51120164"
+          }
+        }
+      ],
+      "score": 3.7189113391474975,
+      "breakdown": {
+        "hnPoints": 1.3478913329558666,
+        "hnComments": 0.6593072851898583,
+        "mentions": 0.0,
+        "recency": 0.5117127210017725,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51123829",
+      "representativeId": "hackernews:51123829",
+      "items": [
+        {
+          "id": "hackernews:51123829",
+          "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
+          "url": "https://youtube.com/watch?v=HjKRaty1dU4",
+          "source": "hackernews",
+          "publishedAt": "2026-12-30T20:20:51.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 44,
+            "comments": 30,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51123829"
+          }
+        }
+      ],
+      "score": 3.683858716240605,
+      "breakdown": {
+        "hnPoints": 1.2246754669259217,
+        "hnComments": 0.6475183426219275,
+        "mentions": 0.0,
+        "recency": 0.6116649066927555,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51119693",
+      "representativeId": "hackernews:51119693",
+      "items": [
+        {
+          "id": "hackernews:51119693",
+          "title": "Anthropic is building a program to get right wing medias on board",
+          "url": "https://reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing",
+          "source": "hackernews",
+          "publishedAt": "2026-12-30T15:05:26.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 58,
+            "comments": 29,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51119693"
+          }
+        }
+      ],
+      "score": 3.652727271957932,
+      "breakdown": {
+        "hnPoints": 1.3118210733004767,
+        "hnComments": 0.6413354390568011,
+        "mentions": 0.0,
+        "recency": 0.4995707596006538,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "hackernews:51122781",
+      "representativeId": "hackernews:51122781",
+      "items": [
+        {
+          "id": "hackernews:51122781",
+          "title": "The 'No Claude' license hit 25,000 GitHub stars in 10 days, updated",
+          "url": "https://thenewstack.io/no-claude-license-mitnc",
+          "source": "hackernews",
+          "publishedAt": "2026-12-30T19:10:42.000Z",
+          "trust": 0.8,
+          "signals": {
+            "points": 44,
+            "comments": 8,
+            "discussionUrl": "https://news.ycombinator.com/item?id=51122781"
+          }
+        }
+      ],
+      "score": 3.4237247576549033,
+      "breakdown": {
+        "hnPoints": 1.2246754669259217,
+        "hnComments": 0.41431232324531164,
+        "mentions": 0.0,
+        "recency": 0.5847369674836695,
+        "sourceTrust": 1.2000000000000002
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+          "title": "AI is coming up with math that even experts find strange",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-31T19:27:58.000Z",
+          "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.389864054443795,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.489864054443795,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-31T18:30:00.000Z",
+          "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 2.3354547526208176,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 1.4354547526208175,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "simonwillison:https://simonwillison.net/2026/Dec/30/helen-toner",
+      "representativeId": "simonwillison:https://simonwillison.net/2026/Dec/30/helen-toner",
+      "items": [
+        {
+          "id": "simonwillison:https://simonwillison.net/2026/Dec/30/helen-toner",
+          "title": "Quoting Helen Toner",
+          "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+          "source": "simonwillison",
+          "publishedAt": "2026-12-30T12:44:22.000Z",
+          "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
+          "trust": 0.7,
+          "signals": { }
+        }
+      ],
+      "score": 1.5063281814479381,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.4563281814479383,
+        "sourceTrust": 1.0499999999999998
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+      "representativeId": "techcrunch-ai:https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+      "items": [
+        {
+          "id": "techcrunch-ai:https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+          "source": "techcrunch-ai",
+          "publishedAt": "2026-12-30T15:27:00.000Z",
+          "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.4065336709136824,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.5065336709136824,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "representativeId": "theverge-ai:https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "url": "https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-30T14:28:47.000Z",
+          "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.3879569432838919,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.48795694328389205,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "url": "https://theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-30T13:00:00.000Z",
+          "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.3609298057358175,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.46092980573581754,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "representativeId": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+          "title": "The year AI hacked it all",
+          "url": "https://theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-30T12:00:00.000Z",
+          "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.3435176462139913,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.44351764621399137,
+        "sourceTrust": 0.8999999999999999
+      }
+    },
+    {
+      "id": "theverge-ai:https://theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "representativeId": "theverge-ai:https://theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "items": [
+        {
+          "id": "theverge-ai:https://theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+          "url": "https://theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "source": "theverge-ai",
+          "publishedAt": "2026-12-30T11:00:48.000Z",
+          "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+          "trust": 0.6,
+          "signals": { }
+        }
+      ],
+      "score": 1.3269824258614047,
+      "breakdown": {
+        "hnPoints": 0.0,
+        "hnComments": 0.0,
+        "mentions": 0.0,
+        "recency": 0.4269824258614048,
+        "sourceTrust": 0.8999999999999999
+      }
+    }
+  ],
+  "selectedIds": [
+    "hackernews:51133672",
+    "hackernews:51137223",
+    "hackernews:51130170",
+    "hackernews:51130327",
+    "hackernews:51133791"
+  ]
+}
