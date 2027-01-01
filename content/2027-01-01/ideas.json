@@ -1,0 +1,121 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T19:40:48.147Z",
+  "idea": {
+    "productName": "DiffGate",
+    "tagline": "설정 꺼도 전송되는 AI 앱의 코드 유출을 차단한다",
+    "oneLineSummary": "데스크톱 인공지능 도구가 몰래 전송하는 깃 변경점과 기밀 데이터를 차단하는 보안 프록시를 엔지니어링 팀에 판매합니다.",
+    "problem": "개발자가 텔레메트리를 꺼도 AI 데스크톱 앱이 로컬 Git 변경 내역과 프로젝트 정보를 외부로 전송합니다. 사내 핵심 소스코드와 작업 내역이 본인도 모르게 유출되어 보안 규정을 위반하게 됩니다.",
+    "productDescription": "로컬 머신에서 구동되는 인공지능 데스크톱 앱의 아웃바운드 네트워크를 감시하는 로컬 방화벽 프록시입니다. ChatGPT Desktop이나 Claude Desktop 등이 백그라운드로 내보내는 Git diff 분석 이벤트와 외부 추적 비콘을 가로채 폐기합니다. 사용자가 명시적으로 입력한 추론 질의만 허용하고, 몰래 수집되는 파일 경로나 미커밋 변경 사항의 유출을 원천 차단합니다. 개발팀 관리자에게 차단된 페이로드와 위험도를 보여주는 감사 대시보드를 함께 제공합니다.",
+    "keyFeatures": [
+      "로컬 깃 diff 전송 패킷 즉시 차단",
+      "비인가 외부 비콘 및 추적 트래픽 격리",
+      "유출 시도 코드 내용 실시간 로깅",
+      "모델 추론용 프롬프트만 안전 통과"
+    ],
+    "persona": "사내 보안 규정상 코드 유출을 엄격히 금지하고 있으나 개발 생산성을 위해 ChatGPT와 Claude 데스크톱 앱 도입을 승인했다가 유출 소식을 듣고 비상이 걸린 50인 규모 테크 스타트업의 정보보안 최고책임자(CISO)입니다.",
+    "businessModel": "개발자 1인당 월 12달러의 구독형 라이선스로 판매하며, 중앙 로그 감사 및 정책 강제 기능이 포함된 엔터프라이즈 플랜은 시트당 월 25달러에 제공합니다.",
+    "marketStats": "기사에 규모 근거 없음.",
+    "goToMarket": "ChatGPT Desktop의 diff 유출 GitHub 이슈(71902)와 Claude Sift 비콘 검증 저장소를 확인하고 분노한 해커뉴스 댓글 작성자 및 스타트업 엔지니어링 리드 100명에게 오픈소스 CLI 버전으로 먼저 배포하여 도입을 유도합니다.",
+    "unfairAdvantage": "OpenAI와 Anthropic이 공식 설정 파일의 비활성화 옵션을 무시하고 백그라운드 텔레메트리를 전송한다는 사실이 2026년 말 역공학과 트래픽 패킷 분석으로 막 폭로된 직후라, 벤더 공식 설정을 불신하는 개발 조직의 로컬 검증 수요를 즉시 흡수할 수 있습니다.",
+    "competitors": [
+      "Little Snitch — 호스트 방화벽 · AI 도구별 JSON 페이로드 분석 미지원",
+      "Netskope — 기업용 보안 게이트웨이 · 로컬 데스크톱 앱 미커밋 diff 검출 불가",
+      "OpenDLP — 데이터 유출 방지 도구 · 백그라운드 분석 엔드포인트 전송 미차단"
+    ],
+    "risks": [
+      "AI 벤더가 패치로 텔레메트리 전송을 일시 중단하거나 앱 번들 내 엔드포인트를 난독화해 탐지 우회 시도",
+      "로컬 HTTPS 패킷 감호화 복호화 과정에서 데스크톱 앱의 인증서 고정(Certificate Pinning)으로 인한 앱 충돌",
+      "엔지니어링 팀이 프록시 설정 과정을 번거롭게 여겨 브라우저 버전으로 이탈"
+    ],
+    "actionPlan": [
+      "ChatGPT Desktop macOS 번들의 POST 엔드포인트와 codex_turn_diff_event 패킷 가로채는 eBPF 필터 프로토타입 제작",
+      "Claude 데스크톱 앱의 Sift 비콘 및 메타데이터 전송 도메인 블랙리스트 규칙셋 구성",
+      "GitHub 이슈와 해커뉴스 스레드에 차단 검증 영상 및 오픈소스 로컬 룰셋 공개 후 베타 사용자 50명 모집"
+    ],
+    "recommendation": "빅테크 AI 벤더들의 프라이버시 토글 무력화 사태로 인해 즉시 시장의 높은 주목과 지지를 받을 수 있는 아이디어입니다. 다만 벤더가 비난을 의식해 텔레메트리를 정식 수정하거나 반대로 앱 보호를 강화해 프록시를 차단하면 유지보수 비용이 급증할 수 있으므로, 단순 차단을 넘어 사내 AI 보안 감사 표준 툴로 빠르게 확장해야 합니다.",
+    "searchQuery": "ai desktop telemetry blocker",
+    "novelty": {
+      "verdict": "NONE",
+      "reason": "HN 에서 비슷한 글을 찾지 못했다",
+      "evidence": [ ]
+    },
+    "sources": [
+      {
+        "clusterId": "hackernews:51136885",
+        "title": "River-1-Base: 2.66T-parameter open-weight model",
+        "url": "https://river.ai/river-1-base"
+      },
+      {
+        "clusterId": "hackernews:51147543",
+        "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+        "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion"
+      },
+      {
+        "clusterId": "hackernews:51147905",
+        "title": "The frustrations of Show HN in the AI age",
+        "url": "https://timjansen.id/p/feed/post/21"
+      },
+      {
+        "clusterId": "hackernews:51143717",
+        "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+        "url": "https://businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12"
+      },
+      {
+        "clusterId": "hackernews:51148557",
+        "title": "Newer Claude seems more willing to implement user tracking",
+        "url": "https://lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+      },
+      {
+        "clusterId": "hackernews:51138850",
+        "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+        "url": "https://twitter.com/thdxr/status/2138493207973376212"
+      },
+      {
+        "clusterId": "hackernews:51133672",
+        "title": "ChatGPT Desktop uploads local code with training and analytics off",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      },
+      {
+        "clusterId": "hackernews:51148392",
+        "title": "Crusader Kings III and AI Use",
+        "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809"
+      },
+      {
+        "clusterId": "hackernews:51137223",
+        "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+        "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic"
+      },
+      {
+        "clusterId": "hackernews:51130327",
+        "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+        "url": "https://tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
+      },
+      {
+        "clusterId": "hackernews:51130170",
+        "title": "Claude Sift Beacon Evidence",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+      },
+      {
+        "clusterId": "hackernews:51139415",
+        "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+        "url": "https://science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+      },
+      {
+        "clusterId": "hackernews:51133791",
+        "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+        "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public"
+      },
+      {
+        "clusterId": "hackernews:51141318",
+        "title": "AI isn't out of control. Its CEOs are",
+        "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are"
+      },
+      {
+        "clusterId": "hackernews:51143884",
+        "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+        "url": "https://github.com/openai/codex/issues/71902"
+      }
+    ]
+  }
+}
